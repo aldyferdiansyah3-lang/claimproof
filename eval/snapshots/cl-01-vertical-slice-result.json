@@ -1,0 +1,69 @@
+{
+  "case_id": "CL-01",
+  "claim": "The average human attention span is 8 seconds, shorter than a goldfish (9 seconds).",
+  "run_at_utc": "2026-12-01T05:14:24.866Z",
+  "snapshot_sha256": "2476bb12a674b4a0b663d75070b2483c8711aac13cfe0902929568ec132b807e,b1dae47608e837c0141b69393012db28f0966d55e6ffb7fa762e6563f788caac,74bd5cff9382f0ca53a8642002d708a0614d0a9f9afbcc7be66779b3c4b0939f,19eb251dfecd79556fcab76acff60de664237176e7f5e94973f6f97573e6c84a,4ca34cae5fabccafa21b0643a57ab2eb66fd1fa64cbba546d024c90bd8f5487a,d121d00d4803409bfc95b69c537c17122cc6e5e5939ada3299655ed045c50a14,28b656948340f140b65711f756b70204fa51c1bf8e5a9a95121edbc0045c2a61,64fd88a892a249b3de65af72906620c10d992af54ac7dd372e18e46e5fac1c5c",
+  "leakage_filtered_l1_count": 0,
+  "leakage_filtered_l2_count": 0,
+  "quotes": {
+    "claimed": 7,
+    "grounded": 7,
+    "blocked": 0,
+    "vgr": 1
+  },
+  "collapse": {
+    "raw_sources": 8,
+    "eis": 2,
+    "eis_sup": 2,
+    "eis_con": 0,
+    "eis_primary": 0,
+    "clusters": [
+      {
+        "root": "https://time.com/3858309/attention-spans-goldfish/",
+        "members": [
+          "https://www.bbc.com/news/health-38896790",
+          "https://www.cnet.com/science/goldfish-the-actual-fish-not-the-crackers-may-have-a-better-attention-span-than-humans/",
+          "https://time.com/3858309/attention-spans-goldfish/",
+          "https://www.usatoday.com/story/news/2015/05/14/attention-span-human-worst-than-goldfish/27293073/",
+          "https://www.csoonline.com/article/551475/microsoft-goldfish-have-higher-attention-spans-than-we-do-thanks-to-digital-lifestyles.html"
+        ]
+      },
+      {
+        "root": "https://medicalxpress.com/news/2015-05-microsoft-human-attention-span-lags.html",
+        "members": [
+          "https://medicalxpress.com/news/2015-05-microsoft-human-attention-span-lags.html"
+        ]
+      },
+      {
+        "root": "https://www.independent.co.uk/news/science/our-attention-span-is-now-less-than-that-of-a-goldfish-microsoft-study-finds-10247553.html",
+        "members": [
+          "https://www.independent.co.uk/news/science/our-attention-span-is-now-less-than-that-of-a-goldfish-microsoft-study-finds-10247553.html"
+        ]
+      },
+      {
+        "root": "https://static1.squarespace.com/static/59bf2bf68fd4d28e59627113/t/5ab01bdff950b70546a08167/1521490918597/265348695-Microsoft-Attention-Spans-Research-Report.pdf",
+        "members": [
+          "https://static1.squarespace.com/static/59bf2bf68fd4d28e59627113/t/5ab01bdff950b70546a08167/1521490918597/265348695-Microsoft-Attention-Spans-Research-Report.pdf"
+        ]
+      }
+    ]
+  },
+  "weights": {
+    "w_sup": 0.75,
+    "w_con": 0,
+    "mean_recency": 0.75
+  },
+  "verdict": {
+    "status": "Unsupported",
+    "confidence": 0.5543193778665391,
+    "p_sup": 0.27715968893326953,
+    "reasons": [
+      "Tidak ada sumber primer pendukung."
+    ]
+  },
+  "notes": [
+    "Quotes extracted deterministically (sentences matching 8/eight seconds); Tahap 2 Researcher (Gemini) lands Day 2.",
+    "publishedAt unavailable from Keenable fetch; recency uses conservative 0.75 for all clusters.",
+    "Polarity by debunk-word heuristic; real polarity from Researcher/Skeptic Day 2-3."
+  ]
+}

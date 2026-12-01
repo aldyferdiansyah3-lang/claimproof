@@ -1,0 +1,108 @@
+# 03 — Spesifikasi Gerbang Keputusan (Gate A & Gate B) & Log Keputusan
+
+- **Proyek:** CLAIMPROOF
+- **Versi:** 1.0 — Dibekukan sebelum eksekusi pertama (1 Desember 2026)
+- **Tujuan:** Menggantikan "Gerbang Hari 2" lama yang cacat urutan waktu (Skeptic & Scorer baru ada di Hari 3) menjadi dua gerbang berurutan berbasis komponen yang benar-benar sudah dibangun pada hari pengujian, dengan aturan lulus tertulis **sebelum data dilihat**.
+
+---
+
+## 1. Aturan Keras Anti-Peeking (*Holdout Lock*)
+
+> **TIDAK ADA SATU PUN AMBANG ($\tau$, $\theta_{\text{VGR}}$, $\rho_{\text{con}}$), BOBOT SCORER, PROMPT, ATAU FILTER KEBOCORAN YANG BOLEH DIUBAH SETELAH MELIHAT DATA PARUH HOLDOUT (`n = 15`).**
+
+- Seluruh eksperimen Gerbang A (uji verbatim), Gerbang B (ablasi Skeptic), dan penyetelan maksimal 3 parameter kalibrasi dijalankan secara eksklusif pada **`calibration_split` (`n = 15`)** yang didefinisikan di `01-market-eval-set.md`.
+- Paruh holdout (`holdout_split`, `n = 15`) dibuka **maksimal 1 kali** pada run evaluasi resmi Hari 5 (pasca *feature freeze*). Jika terjadi kegagalan infrastruktur murni saat run holdout (mis. API key kedaluwarsa atau timeout jaringan), hanya masalah infrastruktur yang boleh diperbaiki dan wajib dicatat pada Log Keputusan dengan `run_id` baru tanpa menyentuh ambang atau logika skor.
+
+---
+
+## 2. Gerbang A — Akhir Hari 2 (Selasa, 2 Desember 2026)
+
+### 2.1 Ruang Lingkup & Pertanyaan Keputusan
+
+Pada akhir Hari 2, komponen yang sudah siap adalah **Tahap 1 Decomposer**, **Tahap 2 Researcher** (Keenable search + fetch markdown penuh), **Tahap 2b Provenance Graph Engine** (*Verbatim Span Grounding* + *Echo-Chamber Collapse*), serta **Baseline** (satu panggilan Gemini + search dengan filter kebocoran dua lapis yang sama).
+
+Gerbang A menjawab dua pertanyaan empiris sebelum UI atau kosmetik dibangun:
+1. Apakah **Verbatim Guard** memblokir mayoritas besar kutipan halusinasi yang lolos pada baseline?
+2. Apakah **Echo-Chamber Collapse** benar-benar menyala pada data web nyata dari Keenable?
+
+### 2.2 Protokol Pengukuran
+
+1. **Uji A1 — Baseline Verbatim-Failure Rate vs Verbatim Guard (`n = 15` paruh kalibrasi):**
+   - Jalankan **Baseline** (1 panggilan Gemini + search) dan **Pipeline Tahap 1–2b dengan Verbatim Guard** pada `calibration_split` (`n = 15`).
+   - Audit seluruh kutipan yang diloloskan Baseline menggunakan Verbatim Matcher yang sama (terhadap teks markdown penuh halaman sumber):
+     - $H_{\text{base}}$ = jumlah kutipan dalam keluaran Baseline yang **gagal** Verbatim Span Grounding (`verbatim-failure count`), dan $r_{\text{base}} = H_{\text{base}} / Q_{\text{base}}$.
+     - $H_{\text{blocked}}$ = jumlah kutipan dari $H_{\text{base}}$ yang berhasil **diblokir** ketika dilewatkan melalui Verbatim Guard (sekaligus verifikasi tingkat kutipan halusinasi yang lolos akhir di pipeline CLAIMPROOF, $r_{\text{guard}}$, target `0%`).
+   - Hitung tingkat blokir:
+     $$\text{Guard Block Rate} = \frac{H_{\text{blocked}}}{H_{\text{base}}} \times 100\%$$
+     *(Kasus batas: bila $H_{\text{base}} = 0$ pada 15 klaim, jalankan uji mutasi deterministik atas 20 kutipan yang dipelintir kata/angkanya dan wajib mencapai recall blokir $\ge 80\%$ serta false-block $\le 10\%$ pada kutipan sah).*
+
+2. **Uji A2 — Pemicuan *Echo-Chamber Collapse* pada 5 Kasus *Citation Laundering* Nyata (dengan Protokol Proteksi Holdout):**
+   - Gunakan parameter awal beku **$\tau = 0.50$** (sesuai `02-scorer-collapse-spec.md`).
+   - Definisi "collapse menyala" pada kasus $i$: $\text{EIS}_i < \text{raw\_source\_count}_i$ (setidaknya 2 halaman sumber yang berhasil di-fetch dan memiliki kutipan ter-grounding menyatu ke dalam 1 klaster akar).
+   - **Protokol Proteksi Holdout (2 langkah berurutan):**
+     - **Langkah 1 (Paruh Kalibrasi dulu — 3 kasus: `CL-01`, `CL-02`, `CL-04`):** Jika $\ge 2$ dari 3 kasus menyala, maka syarat **$\ge 2$ dari 5 kasus** sudah **terpenuhi secara matematis** tanpa pernah membuka 2 kasus holdout (`CL-03`, `CL-05`). Paruh holdout tetap 100% tersegel dan $\tau$ tetap boleh dikalibrasi di paruh kalibrasi.
+     - **Langkah 2 (Hanya jika Langkah 1 memberi `0/3` atau `1/3`):** Jalankan diagnostik beku ($\tau = 0.50$) pada `CL-03` dan `CL-05` untuk mengevaluasi total `k / 5`. **Konsekuensi wajib bila Langkah 2 dipakai:** parameter **$\tau$ dibekukan permanen di `0.50`** dan dicoret dari daftar kalibrasi (hanya tersisa maksimal 2 parameter kalibrasi: $\theta_{\text{VGR}}$ dan $\rho_{\text{con}}$) agar tidak ada penyetelan pasca-melihat data holdout.
+
+### 2.3 Aturan Lulus Tertulis Sebelumnya & Matriks Keputusan Gerbang A
+
+| Kondisi Uji | Ambang Lulus (*Pre-Written Pass Rule*) | Hasil & Aksi Wajib |
+|---|---|---|
+| **A1 LULUS** (`Guard Block Rate >= 80%`) **DAN** **A2 LULUS** (`collapse menyala pada >= 2 dari 5 kasus laundering`) | **LULUS PENUH** | Pertahankan bingkai penuh **CLAIMPROOF — Marketing, Green & Health Claims Compliance Auditor** dengan *Echo-Chamber Collapse* + *Verbatim Grounding* sebagai mekanisme pembeda utama. Lanjut ke Hari 3 (Skeptic, Scorer, Arbiter). |
+| **A1 LULUS** (`>= 80%`) **DAN** **A2 GAGAL** (`collapse menyala pada < 2 dari 5 kasus laundering`) | **PIVOT TERKENDALI DI GERBANG A** | **Pivot segera ke bingkai "Citation Forensics"** (audit forensik sitasi klaim / keluaran AI: apakah kutipan benar-benar ada secara verbatim, apakah sumber dapat di-fetch, dan bagaimana jejak rujukannya) **memakai mesin yang sama persis** (Decomposer + Researcher + Provenance Graph Engine + Verbatim Guard + Scorer + Arbiter). Hanya tagline, copy UI, narasi write-up, dan skrip video yang diubah — **0 tulis ulang mesin**. Keputusan diambil sekali dan tidak dibuka lagi. |
+| **A1 GAGAL** (`Guard Block Rate < 80%`) | **BLOKIR & PERBAIKI GUARD** | Hentikan pembangunan fitur baru; perbaiki normalizer / pencocokan trigram Verbatim Guard (maks 2 jam, diuji hanya pada `calibration_split`), lalu ulangi Uji A1 hingga $\ge 80\%$ sebelum masuk Hari 3. |
+
+---
+
+## 3. Gerbang B — Akhir Hari 3 (Rabu, 3 Desember 2026)
+
+### 3.1 Ruang Lingkup & Pertanyaan Keputusan
+
+Pada akhir Hari 3, seluruh pipeline 5 tahap telah selesai termasuk **Tahap 3 Skeptic** (model lintas-keluarga non-Gemini hasil uji asap Hari 1), **Tahap 4 Deterministic Epistemic Scorer v1.0**, dan **Tahap 5 Arbiter Terkendali**.
+
+Gerbang B menjawab satu pertanyaan kausal: **Apakah tahap Skeptic benar-benar menurunkan *False-Supported Rate* (FSR)?**
+
+### 3.2 Protokol Ablasi Terkontrol (Paruh Kalibrasi `n = 15`)
+
+Semua konfigurasi diputar di atas **snapshot retrieval Tahap 2 yang identik** (di-checkpoint di Neon Postgres) untuk `calibration_split` (`n = 15`) agar varians pencarian tidak mencemari perbandingan:
+
+| Konfigurasi | Tahap yang Dijalankan | Tujuan |
+|---|---|---|
+| **`B0` — Tanpa Skeptic** | Tahap 1 → Tahap 2 → Tahap 2b → Tahap 4 (Scorer v1.0) → Tahap 5 | Kontrol dasar tanpa serangan adversarial. Menghasilkan $\text{FSR}_{\text{no-skeptic}}$. |
+| **`B1` — Dengan Skeptic (Lintas-Keluarga Non-Gemini)** | Tahap 1 → Tahap 2 → Tahap 2b → **Tahap 3 (Skeptic non-Gemini)** → Tahap 2b → Tahap 4 → Tahap 5 | Konfigurasi produksi utama. Menghasilkan $\text{FSR}_{\text{with-skeptic}}$. |
+| **`B2` — Ablasi Sekunder: Sesama Keluarga (`Gemini-as-Skeptic`)** *(opsional murah di atas checkpoint yang sama)* | Sama seperti `B1`, tetapi Tahap 3 memakai model keluarga Gemini | Menguji secara empiris apakah perbedaan keluarga model benar-benar menambah penurunan FSR dibanding sesama keluarga. Dilaporkan jujur apa pun hasilnya. |
+
+> **Kejujuran vendor:** Dokumentasi, diagram, kode, dan tag *Built With* hanya mencantumkan model non-Gemini yang benar-benar lolos uji asap Hari 1 dan dipakai pada `B1` (tidak menyisakan nama vendor lain apabila tidak dipakai di produksi).
+
+### 3.3 Aturan Lulus Tertulis Sebelumnya & Matriks Keputusan Gerbang B
+
+Hitung penurunan relatif *False-Supported Rate* pada `calibration_split` (`n = 15`):
+
+$$\Delta_{\text{rel}}\text{FSR} = \frac{\text{FSR}_{\text{no-skeptic}} - \text{FSR}_{\text{with-skeptic}}}{\text{FSR}_{\text{no-skeptic}}} \times 100\%$$
+
+| Hasil Teramati pada Paruh Kalibrasi | Status Gerbang B | Aksi Wajib |
+|---|---|---|
+| **$\text{FSR}_{\text{no-skeptic}} > 0$** **DAN** **$\Delta_{\text{rel}}\text{FSR} \ge 20\%$** *(yakni $\text{FSR}_{\text{with-skeptic}} \le 0.80 \cdot \text{FSR}_{\text{no-skeptic}}$)* | **LULUS** | Tahap Skeptic tetap menjadi sorotan utama di arsitektur, tab `/benchmarks`, dan momen #2 video demo, didukung angka ablasi `B0` vs `B1` (plus `B2`). |
+| **$\Delta_{\text{rel}}\text{FSR} < 20\%$** *(atau $\text{FSR}_{\text{with-skeptic}} \ge \text{FSR}_{\text{no-skeptic}}$)* | **GAGAL (DEMOSI JUJUR)** | Tahap Skeptic **TETAP dipertahankan di dalam pipeline** (karena masih menambah bukti tandingan ter-grounding pada Audit Dossier), **TETAPI diturunkan posisinya (*demoted*) di write-up dan video** — tidak lagi dipromosikan sebagai penggerak utama akurasi. **Seluruh hasil ablasi `B0` vs `B1` dilaporkan apa adanya secara jujur** (termasuk tambahan biaya & latensi per klaim). |
+| **$\text{FSR}_{\text{no-skeptic}} = 0\%$** *(efek plafon / pembagi nol)* | **CEILING EFFECT (DEMOSI JUJUR)** | Penurunan relatif tidak terdefinisi karena Verbatim Guard + Collapse + Scorer sudah menekan FSR ke `0%` tanpa Skeptic. Skeptic tetap dipertahankan di pipeline untuk kedalaman dossier (konversi `Unsupported` → `Contradicted` bila bukti kontra primer ditemukan), tetapi posisinya diturunkan pada klaim utama write-up dan hasil ablasi dilaporkan jujur. |
+
+---
+
+## 4. Log Keputusan (*Decision Log Table*)
+
+Setiap keputusan gerbang dan kunci konfigurasi wajib dicatat pada tabel ini segera setelah run selesai, ditandatangani dengan pengenal run Postgres (`run_id`), hash commit Git (`commit_sha`), dan hash manifest set eval (`manifest_sha256`).
+
+| Tanggal (WIB) | Gerbang / Tonggak | Angka Teramati | Keputusan | Ditandatangani oleh Run (`run_id` / `commit_sha`) |
+|---|---|---|---|---|
+| **1 Des 2026** | **Pra-Run Lock** *(Spesifikasi v1.0 & Split 15/15)* | `n = 30` (15 ASA + 10 AVeriTeC + 5 Laundering); Split `15 cal / 15 holdout`; Scorer v1.0 beku: $\tau=0.50$, $\theta_{\text{VGR}}=0.80$, $\rho_{\text{con}}=0.30$ | Spesifikasi `01`, `02`, `03` dibekukan sebelum run pertama | `run_id: PRE-RUN-LOCK` / `commit: TBD-DAY1-MANIFEST` |
+| **2 Des 2026** *(Akhir Hari 2)* | **Gerbang A** *(Verbatim Guard + Collapse)* | `r_base = __%` (`H_base = __`), `Guard Block Rate = __%` (syarat `>= 80%`); Collapse laundering = `__/3` kalibrasi (`__/5` total, syarat `>= 2/5`); Langkah 2 dibuka? `Ya/Tidak` | *[ ] LULUS PENUH (Compliance)*<br>*[ ] PIVOT (Citation Forensics)*<br>*[ ] PERBAIKI GUARD* | `run_id: ______` / `commit: ______` |
+| **3 Des 2026** *(Akhir Hari 3)* | **Gerbang B** *(Ablasi Skeptic di Kalibrasi)* | `FSR_no_skeptic = __%`, `FSR_with_skeptic = __%`, `Δ_rel FSR = __%` (syarat `>= 20%`); `B2 (Gemini-as-Skeptic) FSR = __%` | *[ ] LULUS (Skeptic sorotan utama)*<br>*[ ] DEMOSI JUJUR (Skeptic dipertahankan, ablasi dilaporkan jujur)* | `run_id: ______` / `commit: ______` |
+| **4 Des 2026** *(Pra-Freeze)* | **Kalibrasi Lock** *(Penyetelan Maks 3 Parameter di Kalibrasi)* | Parameter v1.0-cal terkunci: $\tau = \_\_\_$, $\theta_{\text{VGR}} = \_\_\_$, $\rho_{\text{con}} = \_\_\_$; Kalibrasi `n=15`: Acc `__%`, FSR `__%`, Brier `__` | Kunci parameter permanen sebelum `holdout_split` dibuka | `run_id: ______` / `commit: ______` |
+| **5 Des 2026** *(Feature Freeze)* | **Evaluasi Resmi Holdout (`n = 15`)** | Holdout `n=15`: Acc `__%`, FSR `__%`, Hallucination `__%`, Echo-Chamber `__/2`, Brier $\text{BS}_{\text{sup}}=\_\_\_$, Cost `$0.__`, Latensi `p50=__s / p95=__s` | **FINAL — Nihil ubah ambang/bobot/prompt sesudah baris ini** | `run_id: ______` / `commit: ______` |
+
+---
+
+## 5. Daftar Periksa Kepatuhan Eksperimen Sebelum Submit
+
+1. **Integritas urutan waktu:** Timestamp commit `eval-manifest-v1.json` dan dokumen `01`/`02`/`03` mendahului timestamp `run_id` Gerbang A, Gerbang B, Kalibrasi, dan Holdout.
+2. **Nol kebocoran penyetelan holdout:** Tidak ada commit perubahan pada `tau`, `vgrThreshold`, `contradictionRatio`, bobot scorer, atau filter kebocoran yang memiliki timestamp setelah `run_id` Evaluasi Resmi Holdout.
+3. **Transparansi penuh di `/benchmarks`:** Semua angka pada baris Evaluasi Resmi Holdout dan hasil ablasi Gerbang B (termasuk bila hasilnya marjinal/negatif) dipublikasikan langsung dari Postgres tanpa seleksi manual.
