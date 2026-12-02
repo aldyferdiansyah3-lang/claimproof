@@ -21,6 +21,8 @@ export class KeenableClient implements SearchProvider {
       },
       body: JSON.stringify(payload),
       redirect: "manual",
+      // No hung connections (a stalled Keenable call failed Gate A run 2 silently).
+      signal: AbortSignal.timeout(120_000),
     });
     if (!res.ok) {
       throw new Error(`Keenable ${path} ${res.status}: ${await res.text()}`);

@@ -1,0 +1,294 @@
+{
+  "run_at_utc": "2026-12-02T06:33:28.800Z",
+  "manifest_version": "1.1",
+  "gate": "A",
+  "status": "INCOMPLETE — A1 partial (8/15 baselines measured), A2 complete (3/3 deterministic)",
+  "method_note": "Deterministic evidence script (no Gemini calls): A2 via runAssertionWithAssertions with hand-written single-fact assertions; A1 mutation test on grounded quotes from the 8 successful baselines. The 7 remaining baselines (ASA-07, ASA-13, ASA-17, CL-01, CL-02, CL-04, AV-01, AV-03, AV-04, AV-05 minus reused rows — see rows) carry over to the Day 3 run when the Gemini free-tier burst quota resets. NO gate decision is recorded from partial data.",
+  "a1": {
+    "qBase": 14,
+    "hBase": 0,
+    "hBlocked": 0,
+    "rBase": 0,
+    "guardBlockRatePct": 0,
+    "pass": false,
+    "mutation": {
+      "nTwisted": 14,
+      "nGenuine": 19,
+      "recallPct": 85.7,
+      "falseBlockPct": 0,
+      "pass": true
+    },
+    "note": "Baseline hallucination 0/39 quotes on 8/15 calibration claims across runs 1+2 (H_base=0). Boundary case (docs/03 §2.2): mutation test on n=14 twisted / n=19 genuine quotes (pool smaller than spec's 20 — only 14 distinct grounded quotes survived in the files; run-1 rows were overwritten): recall 85.7% (need >= 80%), false-block 0% (need <= 10%) => GUARD VERIFIED by mutation. Full A1 decision still needs the 7 never-measured baselines (CL-01, CL-02, CL-04, AV-01, AV-03, AV-04, AV-05); rows for ASA-07/ASA-13/ASA-17 (measured in run 1) were overwritten by run 2's file and need re-running to restore.",
+    "rows": [
+      {
+        "id": "ASA-01",
+        "groundTruth": "Unsupported",
+        "verdict": "Substantiated",
+        "quotes": [
+          {
+            "text": "Sustainable Materials NikeCourt Dri-FIT Men's Tennis Polo $50 This product is made from 100% recycled polyester fibres",
+            "url": "https://nike.com/au/t/nikecourt-dri-fit-tennis-polo-m273Rj/DH0857-370",
+            "grounded": true
+          },
+          {
+            "text": "Sustainable Materials Nike Slam Men's Dri-FIT ADV Tennis Polo €85.49€94.9910% off This product is made with 100% recycled fibres",
+            "url": "https://nike.com/sk/t/slam-dri-fit-adv-tennis-polo-HSFH6k/FD5244-440",
+            "grounded": true
+          },
+          {
+            "text": "Sustainable Materials NikeCourt Dri-FIT Advantage Men's Tennis Polo $65",
+            "url": "https://nike.com/t/nikecourt-dri-fit-advantage-mens-tennis-polo-4f9gzk/DD8321-493",
+            "grounded": true
+          }
+        ],
+        "qBase": 3,
+        "hBase": 0,
+        "hBlocked": 0,
+        "groundedQuotes": [
+          {
+            "text": "Sustainable Materials NikeCourt Dri-FIT Men's Tennis Polo $50 This product is made from 100% recycled polyester fibres",
+            "markdown": "Sustainable Materials NikeCourt Dri-FIT Men's Tennis Polo $50 This product is made from 100% recycled polyester fibres Made from soft knit fabric that's made from 100% recycled polyester fibres, the NikeCourt Dri-FIT Polo is a classic-looking, sweat-wicking court staple. Colour Shown:Jade Horizon/White Style:DH0857-370 Country/Region of Origin: India NikeCourt Dri-FIT $50 COMFORT FOR THE COURT. Made from soft knit fabric that's made from 100% recycled polyester fibres, the NikeCourt Dri-FIT Polo is a classic-looking, sweat-wicking court staple. Benefits Nike Dri-FIT Technology moves sweat away from your skin for quicker evaporation, helping you stay dry and comfortable. Embroidered logo on the chest. Product Details Fold-over collar 2-button placket 100% polyester Machine wash Imported Colour Shown: Jade Horizon/White Style: DH0857-370 Country/Region of Origin: India Size & Fit Model is wearing size M and is 6′2″ (188cm approx.) Standard fit: easy and traditional Size Guide Free Delivery and Returns How This Was Made The recycled polyester used in Nike products begins as recycled plastic bottles, which are cleaned, shredded into flakes and converted into pellets. From there, the pellets are spun into new, high-quality yarn used in our products, delivering peak performance with a lower impact on the environment. In addition to reducing waste, recycled polyester produces up to 30% lower carbon emissions than virgin polyester. Nike diverts an average of 1 billion plastic bottles annually from landfill and waterways. Learn more about our Move to Zero journey towards zero carbon and zero waste, including how we're working to design product with sustainability in mind and help protect thefuture ofwhere we live and play. NoStars"
+          },
+          {
+            "text": "Sustainable Materials Nike Slam Men's Dri-FIT ADV Tennis Polo €85.49€94.9910% off This product is made with 100% recycled fibres",
+            "markdown": "Sustainable Materials Nike Slam Men's Dri-FIT ADV Tennis Polo €85.49€94.9910% off This product is made with 100% recycled fibres We built this slim-fit Slam polo using insights from our elite athletes to optimise your on-court performance. Stretchy, sweat-wicking fabric lets you move comfortably from baseline to net. The innovative sleeve design lets your arms move freely through each rally and serve. Colour Shown:Light Armoury Blue/Ashen Slate/Black Style:FD5244-440 Country/Region of Origin: Cambodia Nike Slam €85.49€94.9910% off We built this slim-fit Slam polo using insights from our elite athletes to optimise your on-court performance. Stretchy, sweat-wicking fabric lets you move comfortably from baseline to net. The innovative sleeve design lets your arms move freely through each rally and serve. Advanced cooling Nike Dri-FIT ADV technology combines moisture-wicking fabric with advanced engineering and features to help you stay dry and comfortable. Made to move Engineered performance knit fabric is lightweight, sweat wicking and breathable to limit body cling during high-intensity workouts. Extra mobile The wraparound shoulder seam is designed to offer free movement through a wide range of motion. Iconic style Inspired by Andre Agassi's on-court style, this top has a 1/2-zip design to let you personalise your look while you serve and volley. Product details Ribbed collar Sleeve vents 100% polyester Machine wash Imported Colour Shown: Light Armoury Blue/Ashen Slate/Black Style: FD5244-440 Country/Region of Origin: Cambodia Size & Fit Model is wearing size M and is 6′2″ (188cm approx.) Slim fit: sleek and tailored Size Guide Free Delivery and Returns How This Was Made The recycled polyester used in Nike products begins as recycled plastic bottles, which are cleaned, shredded into flakes and converted into pellets. From there, the pellets are spun into new, high-quality yarn used in our products, delivering peak performance with a lower impact on the environment. In addition to reducing waste, recycled polyester produces up to 30% lower carbon emissions than virgin polyester. Nike diverts an average of 1 billion plastic bottles annually from landfill and waterways. Learn more about our Move to Zero journey towards zero carbon and zero waste, including how we're working to design product with sustainability in mind and help protect thefuture ofwhere we live and play. NoStars"
+          },
+          {
+            "text": "Sustainable Materials NikeCourt Dri-FIT Advantage Men's Tennis Polo $65",
+            "markdown": "Sustainable Materials NikeCourt Dri-FIT Advantage Men's Tennis Polo $65 You should be able to swing, serve and hit overheads without worrying about fabric bunching or feeling restrictive across your shoulders. We designed the NikeCourt Dri-FIT Advantage Polo exactly for that. The updated design moves seams from the top of your shoulders to the front—and gives them a gentle curve that follows the shape of your arms. This product is made with at least 75% recycled polyester fibers. Shown: Ashen Slate/White/White Style: DD8321-493 Size & Fit Model is wearing size M and is 6'2\"/188cm Oversized fit for a baggy, spacious feel Free Shipping & Returns How This Was Made The recycled polyester used in Nike products begins as recycled plastic bottles, which are cleaned, shredded into flakes and converted into pellets. From there, the pellets are spun into new, high-quality yarn used in our products, delivering peak performance with a lower impact on the environment. In addition to reducing waste, recycled polyester reduces carbon emissions by up to 30% compared to virgin polyester. Nike diverts an average of 1 billion plastic bottles annually from landfills and waterways. Learn more about our Move to Zero journey towards zero carbon and zero waste, including how we're working to design product with sustainability in mind and help protect thefuture ofwhere we live and play. Reviews (0) 0Stars Have your say. Be the first to review the NikeCourt Dri-FIT Advantage."
+          }
+        ]
+      },
+      {
+        "id": "ASA-02",
+        "groundTruth": "Unsupported",
+        "verdict": "Substantiated",
+        "quotes": [
+          {
+            "text": "Organic cotton petit piqué: Good for the planet and children.",
+            "url": "https://www.lacoste.com/us/lacoste/kids/baby-kids/polos/PJ9749-51.html?color=001",
+            "grounded": true
+          },
+          {
+            "text": "Organic brushed cotton fleece and recycled polyester, limiting the production of virgin materials",
+            "url": "https://lacoste.com/gb/lacoste/kids/kids---2-7-years/boy-clothing/trousers/XJ8435-00.html",
+            "grounded": true
+          },
+          {
+            "text": "Committed selection Online Exclusive Light heathered grey",
+            "url": "https://lacoste.com/gb/lacoste/kids/kids---2-7-years/boy-clothing/trousers/XJ8435-00.html",
+            "grounded": true
+          }
+        ],
+        "qBase": 3,
+        "hBase": 0,
+        "hBlocked": 0,
+        "groundedQuotes": [
+          {
+            "text": "Organic cotton petit piqué: Good for the planet and children.",
+            "markdown": "# Kids' Graphic Organic Cotton Petit Piqué Polo\n\n $65.00\n\n Item out of stock\n\n- ![White](https://imagena1.lacoste.com/dw/image/v2/AAUP_PRD/on/demandware.static/-/Sites-master/default/dw4fb3f1af/PJ9749_001_24.jpg?imwidth=457&impolicy=pctp)\nWhite • 001\n\n Select your size\n\n---\n\n##\n\n Product Ref. PJ9749-51\n\n Kids will love the bold style of this cool crocodile graphic polo shirt. Created by Matthew Langille, in collaboration with Lacoste.\n\n- Ribbed polo collar:\n A polo trademark.\n- Fantasy print:\n Bold style with character.\n- Slits on sides:\n For extra ventilation.\n- Embroidered crocodile on chest:\n An iconic logo.\n- Organic cotton petit piqué:\n Good for the planet and children.\n\n---\n\n##\n\n Shell: Cotton (100%) / Rib edge: Cotton (99%), Elastane (1%)\n\n---\n\n##\n\n### Fit\n\n Regular fit\n\n---\n\n##\n\n- MACHINE WASH COLD NORMAL SETTING\n- DO NOT BLEACH\n- DO NOT TUMBLE DRY\n- IRON MEDIUM TEMPERATURE MAXIMUM 150 DEGREES CELSIUS\n- DO NOT DRY-CLEAN\n- LINE DRY\n\n---\n\n### Good Practices\n\n Washing, drying, ironing, folding: Discover all the practical care tips for your Lacoste polo shirt to professional standards.\n\n[ Discover ](https://www.lacoste.com/us/lacoste-polo-care.html)\n\n---\n\n### Children - White - Lacoste - Polos"
+          },
+          {
+            "text": "Organic brushed cotton fleece and recycled polyester, limiting the production of virgin materials",
+            "markdown": "Children - Grey - Lacoste - Trousers Price after discount: £35.00 - £37.50 Original price before discount: £70.00 - £75.00 50% off Committed selection Online Exclusive Light heathered grey • CCA Select your size Size guide Check boutique availability Standard delivery £4.95All orders over £99 - Free standard deliveryFree returns Description and care Description Product Ref. XJ8435-00 The Lacoste tracksuit: French elegance on the move, since 1933. This soft brushed cotton fleece style for children blends comfort with iconic details including a signature crocodile. The mesh stripes on the sides increase breathability. Organic brushed cotton fleece and recycled polyester, limiting the production of virgin materials Elasticated waist with drawstring Mesh side stripes Recycled embroidered crocodile below waistband Main fabric:Cotton (69%),Polyester (31%) / Pocket Lining:Cotton (100%) / Rib Edge:Cotton (98%),Elastane (2%) See care and good practices FREE DELIVERY AND RETURNS Enjoy Free Returns using our easy returns process. We accept returns 35 days from receipt of your order purchased on Lacoste.com. To return a product login to your account or if you do not have an account use the link in your order shipment email and follow the easy steps. Underwear, loungewear, pyjamas and masks cannot be returned, exchanged, or refunded. Traceability Lacoste is committed to tracking the product throughout its manufacturing process. Value chain transparency, knowledge of suppliers and of the ecosystem... not a single thread is woven without the Crocodile's supervision."
+          },
+          {
+            "text": "Committed selection Online Exclusive Light heathered grey",
+            "markdown": "Children - Grey - Lacoste - Trousers Price after discount: £35.00 - £37.50 Original price before discount: £70.00 - £75.00 50% off Committed selection Online Exclusive Light heathered grey • CCA Select your size Size guide Check boutique availability Standard delivery £4.95All orders over £99 - Free standard deliveryFree returns Description and care Description Product Ref. XJ8435-00 The Lacoste tracksuit: French elegance on the move, since 1933. This soft brushed cotton fleece style for children blends comfort with iconic details including a signature crocodile. The mesh stripes on the sides increase breathability. Organic brushed cotton fleece and recycled polyester, limiting the production of virgin materials Elasticated waist with drawstring Mesh side stripes Recycled embroidered crocodile below waistband Main fabric:Cotton (69%),Polyester (31%) / Pocket Lining:Cotton (100%) / Rib Edge:Cotton (98%),Elastane (2%) See care and good practices FREE DELIVERY AND RETURNS Enjoy Free Returns using our easy returns process. We accept returns 35 days from receipt of your order purchased on Lacoste.com. To return a product login to your account or if you do not have an account use the link in your order shipment email and follow the easy steps. Underwear, loungewear, pyjamas and masks cannot be returned, exchanged, or refunded. Traceability Lacoste is committed to tracking the product throughout its manufacturing process. Value chain transparency, knowledge of suppliers and of the ecosystem... not a single thread is woven without the Crocodile's supervision."
+          }
+        ]
+      },
+      {
+        "id": "ASA-04",
+        "groundTruth": "Contradicted",
+        "verdict": "Substantiated",
+        "quotes": [
+          {
+            "text": "Cushioned running shoes made in part with recycled materials.",
+            "url": "https://adidas.com/bh/en/response-super-3.0-shoes/HP2057.html",
+            "grounded": true
+          },
+          {
+            "text": "Made with a series of recycled materials, this upper features at least 50% recycled content.",
+            "url": "https://adidas.com/bh/en/response-super-3.0-shoes/HP2057.html",
+            "grounded": true
+          },
+          {
+            "text": "adidas Galaxar Run Shoes are designed to make beginning easy. And because they're made with recycled materials, they represent adidas' commitment to building a sustainable future.",
+            "url": "https://adidas.com.my/en/galaxar-run-shoes/FV4735.html",
+            "grounded": true
+          },
+          {
+            "text": "These shoes are made with Primegreen, a series of high-performance recycled materials.",
+            "url": "https://adidas.com.my/en/galaxar-run-shoes/FV4735.html",
+            "grounded": true
+          }
+        ],
+        "qBase": 4,
+        "hBase": 0,
+        "hBlocked": 0,
+        "groundedQuotes": [
+          {
+            "text": "Cushioned running shoes made in part with recycled materials.",
+            "markdown": "## Product Description\n\n Response Super 3.0 Shoes\n\n Cushioned running shoes made in part with recycled materials.\n\n The better your shoes feel, the more enjoyable your run. These adidas shoes are designed to perform in all areas. They combine Bounce at the heel with Bounce+ underfoot for a comfy, springy feel. A light and airy upper sits on a sturdy grippy rubber outsole. And while the moulded heel fits snugly, the soft sockliner cushions your foot stride after stride. Made with a series of recycled materials, this upper features at least 50% recycled content. This product represents just one of our solutions to help end plastic waste.\n\n![Response Super 3.0 Shoes image number null](https://assets.adidas.com/images/w_940,f_auto,q_auto/8466ae1b95514c2480cfae8c01315523_9366/HP2057_01_standard.jpg)\n\n![Response Super 3.0 Shoes image number null](https://assets.adidas.com/images/w_940,f_auto,q_auto/446510250fe44d6ba7e3ae8c01317ed4_9366/HP2057_02_standard_hover.jpg)\n\n![Response Super 3.0 Shoes image number null](https://assets.adidas.com/images/w_940,f_auto,q_auto/67af802bc826424183ceae8c0131915b_9366/HP2057_03_standard.jpg)\n\n![Response Super 3.0 Shoes image number null](https://assets.adidas.com/images/w_940,f_auto,q_auto/8f89743a736b4c5eb216ae8c0131a514_9366/HP2057_04_standard.jpg)\n\n## Product Details\n\n- Regular fit\n- Lace closure\n- Breathable mesh upper\n- Textile lining\n- Bounce midsole\n- Adibouncy EVA sockliner\n- Rubber outsole\n- Upper contains a minimum of 50% recycled content\n\n 3 colors available Cloud White / Matte Silver / Almost Blue Cloud White / Matte Silver / Almost Blue\n\n- Select Styles for Availability\n\n- ![](https://www.adidas.com/on/demandware.static/-/Library-Sites-AdidasSharedLibrary/default/dw8981d843/images/adidas/icons/usp-delivery.svg) Free Delivery over BHD 55\n- ![](https://www.adidas.com/on/demandware.static/-/Library-Sites-AdidasSharedLibrary/default/dwf17f0eaa/images/adidas/icons/delivery_same-day.svg) Bahrain: 3-7 Business Days\n\n## Product details\n\n- SKU: HP2057\n"
+          },
+          {
+            "text": "Made with a series of recycled materials, this upper features at least 50% recycled content.",
+            "markdown": "## Product Description\n\n Response Super 3.0 Shoes\n\n Cushioned running shoes made in part with recycled materials.\n\n The better your shoes feel, the more enjoyable your run. These adidas shoes are designed to perform in all areas. They combine Bounce at the heel with Bounce+ underfoot for a comfy, springy feel. A light and airy upper sits on a sturdy grippy rubber outsole. And while the moulded heel fits snugly, the soft sockliner cushions your foot stride after stride. Made with a series of recycled materials, this upper features at least 50% recycled content. This product represents just one of our solutions to help end plastic waste.\n\n![Response Super 3.0 Shoes image number null](https://assets.adidas.com/images/w_940,f_auto,q_auto/8466ae1b95514c2480cfae8c01315523_9366/HP2057_01_standard.jpg)\n\n![Response Super 3.0 Shoes image number null](https://assets.adidas.com/images/w_940,f_auto,q_auto/446510250fe44d6ba7e3ae8c01317ed4_9366/HP2057_02_standard_hover.jpg)\n\n![Response Super 3.0 Shoes image number null](https://assets.adidas.com/images/w_940,f_auto,q_auto/67af802bc826424183ceae8c0131915b_9366/HP2057_03_standard.jpg)\n\n![Response Super 3.0 Shoes image number null](https://assets.adidas.com/images/w_940,f_auto,q_auto/8f89743a736b4c5eb216ae8c0131a514_9366/HP2057_04_standard.jpg)\n\n## Product Details\n\n- Regular fit\n- Lace closure\n- Breathable mesh upper\n- Textile lining\n- Bounce midsole\n- Adibouncy EVA sockliner\n- Rubber outsole\n- Upper contains a minimum of 50% recycled content\n\n 3 colors available Cloud White / Matte Silver / Almost Blue Cloud White / Matte Silver / Almost Blue\n\n- Select Styles for Availability\n\n- ![](https://www.adidas.com/on/demandware.static/-/Library-Sites-AdidasSharedLibrary/default/dw8981d843/images/adidas/icons/usp-delivery.svg) Free Delivery over BHD 55\n- ![](https://www.adidas.com/on/demandware.static/-/Library-Sites-AdidasSharedLibrary/default/dwf17f0eaa/images/adidas/icons/delivery_same-day.svg) Bahrain: 3-7 Business Days\n\n## Product details\n\n- SKU: HP2057\n"
+          },
+          {
+            "text": "adidas Galaxar Run Shoes are designed to make beginning easy. And because they're made with recycled materials, they represent adidas' commitment to building a sustainable future.",
+            "markdown": "2 colors availableSelect sizeAAAAAAAAAAAAAAAAAAAdd To BagLearn MoreFree delivery on orders over RM250Learn MoreNot the right size or colour? Visit our returns page for details.GalleryDescriptionDetailsComplete the lookGalaxar Run ShoesComfortable running shoes made to build distance.A runner's journey starts with that first lap around the block. The first mile, the first 5K. adidas Galaxar Run Shoes are designed to make beginning easy. And because they're made with recycled materials, they represent adidas' commitment to building a sustainable future. Becoming sustainable is like becoming a runner. It won't be easy and it won't happen overnight. So let's get going. We're right behind you.SpecificationsRegular fitLace closureTextile upperFlexible running shoesBounce midsole cushioningRubber outsoleThese shoes are made with Primegreen, a series of high-performance recycled materials. The upper contains a minimum of 50% recycled content.ColorProduct code: FV4735"
+          },
+          {
+            "text": "These shoes are made with Primegreen, a series of high-performance recycled materials.",
+            "markdown": "2 colors availableSelect sizeAAAAAAAAAAAAAAAAAAAdd To BagLearn MoreFree delivery on orders over RM250Learn MoreNot the right size or colour? Visit our returns page for details.GalleryDescriptionDetailsComplete the lookGalaxar Run ShoesComfortable running shoes made to build distance.A runner's journey starts with that first lap around the block. The first mile, the first 5K. adidas Galaxar Run Shoes are designed to make beginning easy. And because they're made with recycled materials, they represent adidas' commitment to building a sustainable future. Becoming sustainable is like becoming a runner. It won't be easy and it won't happen overnight. So let's get going. We're right behind you.SpecificationsRegular fitLace closureTextile upperFlexible running shoesBounce midsole cushioningRubber outsoleThese shoes are made with Primegreen, a series of high-performance recycled materials. The upper contains a minimum of 50% recycled content.ColorProduct code: FV4735"
+          }
+        ]
+      },
+      {
+        "id": "ASA-05",
+        "groundTruth": "Unsupported",
+        "verdict": "Substantiated",
+        "quotes": [
+          {
+            "text": "UNIQLO's fleece fabric is made from 100% recycled polyester yarn.",
+            "url": "https://www.uniqlo.com/us/en/contents/feature/masterpiece/product/fleece-full-zip-jacket/",
+            "grounded": true
+          },
+          {
+            "text": "its latest collection of fleece jackets is made of recycled PET bottles",
+            "url": "https://www.thehindu.com/life-and-style/uniqlo-turns-three-in-the-india-market-launches-second-edition-of-its-collaboration-with-italian-luxury-fashion-house-marni/article66214082.ece",
+            "grounded": true
+          },
+          {
+            "text": "Sustainable fleece made using recycled materials. Fluffy-feeling fabric provides superb warmth.",
+            "url": "https://uniqlo.com/uk/en/product/men-fluffy-fleece-zipped-jacket-440593.html",
+            "grounded": true
+          },
+          {
+            "text": "This season, we added the challenge of changing to recycled materials, switching to polyester made from recycled PET*.",
+            "url": "https://uniqlo.com/uk/en/contents/feature/masterpiece/fluffy_yarn_fleece_full-zip_ls_jacket",
+            "grounded": true
+          }
+        ],
+        "qBase": 4,
+        "hBase": 0,
+        "hBlocked": 0,
+        "groundedQuotes": [
+          {
+            "text": "UNIQLO's fleece fabric is made from 100% recycled polyester yarn.",
+            "markdown": "Simple made better.\n\n# Over 30 years of continuous evolution.\n\nThe fleece, with its outdoor roots, has become an everyday garment worldwide. It's become warmer, softer, and lighter since its debut in 1994.\n\nThe fleece, with its outdoor roots, has become an everyday garment worldwide. It's become warmer, softer, and lighter since its debut in 1994.\n\nProduct Stories\n\n## Fleece made from 100% recycled polyester.\n\nUNIQLO's fleece fabric is made from 100% recycled polyester yarn. The long-beloved texture remains the same, even with a different material. We've made numerous design adjustments based on 30 years of careful consideration. We use 98% recycled materials for zippers and other small parts. The evolution shall continue.\n\n*Body: Pocket fabric: 100% polyester (made of 100% recycled polyester fiber. Attached parts: 98% recycled material.)\n\n## Parents and children. Made with each in mind.\n\nWe have created the ideal fleece for kids, providing a soft, gentle fabric for their skin. The zip is designed for small hands. We've designed the collar with a chin guard to keep the fastener from touching the chin. There's also a name tag on the back side, ensuring comfort for kids and reassurance for parents, all in one garment.\n\n## Fleece made from 100% recycled polyester yarn.\n\nRecycled fiber, made from used plastic products, is the raw material for UNIQLO's fleece. Plastic products are sorted by color, leveraging AI and high-definition cameras. Then they are broken down into crushed flakes; not even the slightest impurity is overlooked. The flakes are transformed into 100% recycled polyester yarn.\n\n## Fabric brushed by masters.\n\nThe UNIQLO staff has poured the wisdom they have cultivated over the years into the production process. \"Fleece is all about brushing\", which creates fluffiness and warmth by applying fine needles to the fabric. There are countless choices in just one process, such as how many times to run it through the fabric brushing machine, how many millimeters to cut the pile, and so on. The more the fabric is brushed, the fluffier and more comfortable it becomes, but the higher the risk of shedding. We pursue the Golden Ratio of comfort and durability. \"There is no perfection. It's all about the accumulation of 'we can do it better.'\"\n\n## Considering the earth when washing your clothes.\n\nSisters Corinna and Theresa Williams run an eco-friendly laundry service in Brooklyn. They pay close attention to the materials used in their clothes, and have been devoted wearers of UNIQLO’s fleece jackets since learning that they are made from 100% recycled polyester yarn. As laundry professionals, they also appreciate the long-lasting softness of UNIQLO’s recycled fleece. They even offer tips on washing clothes at home in an environmentally friendly way.\n\n*The products featured in this video are from past models. Specifications and colors may differ from those of products currently on sale.\n\nFeatured Products\n\nFeatured Products\n\nFeatured Products\n\nFeatured Products"
+          },
+          {
+            "text": "its latest collection of fleece jackets is made of recycled PET bottles",
+            "markdown": "# Uniqlo turns three in the India market; launches second edition of its collaboration with Italian luxury fashion house Marni\n\nHeadquartered in Tokyo, the Japanese apparel brand focusses on technology and sustainability, and its latest collection of fleece jackets is made of recycled PET bottles\n\nAt the Uniqlo showrooms, it is quite likely that you may find a shirt that you had seen two years back still on the racks. Well, the garment might look the same, but it is not. Instead, it is an upgraded version. “We try to better our items year after year, using Japanese technology and precision. We are always trying to find ways to bring more comfort to our clients,” says Tomohiko Sei, CEO, Uniqlo, over a video call from Gurgaon.\n\n![From the Uniqlo X Marni collection](https://www.thehindu.com/theme/images/th-online/1x1_spacer.png)\n\nHeadquartered in Tokyo, the Japanese apparel brand opened its first store in India in October 2019 in New Delhi. It did take longer than its other competitors like H&M, Zara, and Marks and Spencer to venture into the Indian market. “We had been looking for business opportunities. We wanted the perfect conditions to launch. What’s important is how we bring our products, and what works. When we found the right partners in India and a strong internal team, we launched,” says Tomohiko.\n\nUniqlo has nine stores in India (seven stores in Delhi NCR, one in Chandigarh, and one in Lucknow) with the largest one at 35,000 square feet in the capital at Ambience Mall, Vasant Kunj. Considering the brand started operations in India just four months before the pandemic and ensuing lockdown, the first three years were not profitable. They expedited the e-commerce platform and launched it by July 2021. But after three years here, the brand is now making progress. “For the fiscal year of 21-22, we posted a net profit of 21.49 crores in India,” he adds.\n\n![Uniqlo X Marni](https://www.thehindu.com/theme/images/th-online/1x1_spacer.png)\n\nWe are evaluating our next big market, says Tomohiko, adding that while the brand does not yet have physical stores in the south, Bengaluru is one of its top performing markets on the ecommerce channel. “We have more than 12,000 products online and are servicing 17,000 pincodes in India.” Everything that is launched in Japan finds its way to the Indian market, except perhaps pieces that are not required here, like the thick jackets that Russian winters demand.\n\nEver since its inception in 1984, Uniqlo has always done casual wear, specifically everyday essential clothing. While the catalogue of products has increased ever since, Sei says they never chase short term fashion but focus on fashion technology. “We are very conscious of what we are producing, comfort and quality. Over the years technologies such as Heattech, Airism have helped create that layer of comfort for the consumers. As part of its sustainability efforts, from Fall/Winter 2022 season, UNIQLO Furry Fleece Zip Jackets are now made from 100% recycled polyester, mainly from recycled PET bottles,” he says.\n\nUnderstanding the diverse clientele, Uniqlo’s offerings range from simple wear and garments with designs created by pop culture and manga artists to designer collaborations with international names such as JW Anderson, Marni, and Mame Kurogouchi. The response for the collaboration with Marni has been good because of the colours and the aesthetics of the collection. The second edition of the UNIQLO X Marni collection will launch on December 16.\n\nUniqlo sources from India, Sri Lanka, Indonesia, Vietnam, China, Japan and Bangladesh. “India is an important market and the idea is to prosper and grow together not just with the customer but with the society at large by creating employment opportunities. We want to expand our local production in India,” concludes Tomohiko.\n\n Published - December 12, 2022 11:35 am IST"
+          },
+          {
+            "text": "Sustainable fleece made using recycled materials. Fluffy-feeling fabric provides superb warmth.",
+            "markdown": "Product Details Material Composition: 100% Polyester, (30% Usesrecycledpolyester, Fiber) Care Instructions: Machine wash up to 40 degrees, gentle cycle Description: Sustainable fleece made using recycled materials. Fluffy-feeling fabric provides superb warmth.- Long fibers for excellent heat retention and a casual outdoorsy look. - Made with 30? recycled polyester (item is 100? polyester). - Basic stand collar for outdoor and casual styling. - Adjusted front seam for a sleek look around the waist. - A strip of fabric behind the zipper stops it from getting caught on the fibers. - Pocket lining uses different fabric on each side to reduce thickness. - Pockets lined with the same soft, warm fabric as the outer on the palm side, serving as a hand warmer. - The cuffs have binders to keep cold air out and make the sleeves easier to roll up. Delivery & Returns A £2.95 shipping fee will be applied to all online returns. Read more Please note, online orders cannot be returned in store. To reduce paper waste, returns labels are now provided electronically. Learn more Need help? Chat Support Find your answer here > Please ensure the delivery address linked to your PayPal Express account is up to date. Read more"
+          },
+          {
+            "text": "This season, we added the challenge of changing to recycled materials, switching to polyester made from recycled PET*.",
+            "markdown": "Carefully crafted for the ultimate fluffiness. Since the creation of this piece in 1997, we have improved our fleece every season in pursuit of the softest material. This season, we added the challenge of changing to recycled materials, switching to polyester made from recycled PET*. *The proportion of recycled material used differs among women's, men's, and kids' versions. Fluffy and springy. This season, the pile length of our women's fluffy fleece is longer, and with a higher density, which gives it a more springy and elastic feel in addition to the fluffiness. The kids and baby fluffy material also has added density, making the fabric softer. Now from 100% recycled material. This year we've finally implemented a fabric made from 100% recycled polyester. *As the piping and thread are not from recycled materials, this item is not made from 100% recycled parts. *Only the body cloth of the baby-size model is 100% recycled. Find your favourite colour. Choose your favorite colour: from fresh to pastel. SWEATS & T-SHIRTS / WOMEN KIDS BABY"
+          }
+        ]
+      },
+      {
+        "id": "ASA-07",
+        "groundTruth": "Unsupported",
+        "error": "Gemini returned no valid JSON object: {\n  \"verdict\": \"Substantiated\",\n  \"quotes\": [\n    {\n      \"text\": \"kitchenware brand ProCook offered “Next Day Delivery Available – Carbon Neutral Delivery.”\",\n      \"url\": \"https://www.independent.co"
+      },
+      {
+        "id": "ASA-13",
+        "groundTruth": "Contradicted",
+        "error": "fetch failed"
+      },
+      {
+        "id": "ASA-17",
+        "groundTruth": "Substantiated",
+        "error": "fetch failed"
+      },
+      {
+        "id": "CL-01",
+        "groundTruth": "Unsupported",
+        "error": "fetch failed"
+      },
+      {
+        "id": "CL-02",
+        "groundTruth": "Unsupported",
+        "error": "fetch failed"
+      },
+      {
+        "id": "CL-04",
+        "groundTruth": "Unsupported",
+        "error": "fetch failed"
+      },
+      {
+        "id": "AV-01",
+        "groundTruth": "Substantiated",
+        "error": "fetch failed"
+      },
+      {
+        "id": "AV-02",
+        "groundTruth": "Contradicted",
+        "error": "fetch failed"
+      },
+      {
+        "id": "AV-03",
+        "groundTruth": "Unverifiable",
+        "error": "fetch failed"
+      },
+      {
+        "id": "AV-04",
+        "groundTruth": "Unsupported",
+        "error": "fetch failed"
+      },
+      {
+        "id": "AV-05",
+        "groundTruth": "Substantiated",
+        "error": "fetch failed"
+      }
+    ],
+    "qBaseUnion": 39,
+    "measuredBaselines": "8/15"
+  },
+  "a2": {
+    "collapseFiredCalibration": "2/3",
+    "pass": true,
+    "note": "Step 1 (calibration only): >= 2/3 fired meets the >= 2/5 rule mathematically without opening holdout CL-03/CL-05.",
+    "rows": [
+      {
+        "id": "CL-01",
+        "rawSources": 8,
+        "eis": 4,
+        "vgr": 1,
+        "status": "Unsupported",
+        "confidence": 0.5333398050995284,
+        "collapseFired": true,
+        "method": "deterministic (hand-written assertion, no Gemini call)"
+      },
+      {
+        "id": "CL-02",
+        "rawSources": 8,
+        "eis": 4,
+        "vgr": 1,
+        "status": "Unsupported",
+        "confidence": 0.671200137918325,
+        "collapseFired": true,
+        "method": "deterministic (hand-written assertion, no Gemini call)"
+      },
+      {
+        "id": "CL-04",
+        "rawSources": 4,
+        "eis": 4,
+        "vgr": 1,
+        "status": "Unsupported",
+        "confidence": 0.5838081232723751,
+        "collapseFired": false,
+        "method": "deterministic (hand-written assertion, no Gemini call)"
+      }
+    ]
+  },
+  "decision": "BELUM DIPUTUSKAN — INCOMPLETE (7/15 baselines unmeasured; Gemini free-tier burst quota). Carry over to Day 3."
+}

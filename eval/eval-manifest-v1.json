@@ -1,1 +1,414 @@
-{"created":"2026-12-01","created_wib":"2026-12-01T13:30:00+07:00","deviation_from_doc01_target":"Doc 01 targeted ASA label distribution 5 Not upheld / 6 Upheld-Unsupported / 4 Upheld-Contradicted. Verified ASA archive on Day 1 yields only 3 solid Not upheld rulings (A17/A18/A19); actual locked distribution is 3 Substantiated / 9 Unsupported / 3 Contradicted. Two more Not upheld rulings are to be added from the ASA archive in v1.1 (Day 2) if found; otherwise the 3/9/3 split stands and doc 01's split table is superseded by this manifest.","freeze_status":"PARTIAL-LOCKED: 15 ASA + 5 laundering locked (20/30). 10 AVeriTeC slots + CL-05 verification pending -> manifest v1.1 on Day 2 (2 Des) BEFORE any system run. No benchmark run may use this manifest until v1.1 is hashed.","items":[{"advertiser":"Nike Retail BV","claim":"Nike tennis polo shirts are made from 'Sustainable Materials'.","id":"ASA-01","label":"Unsupported","mapping_note":"Upheld: 'sustainable' is an absolute claim; cradle-to-gate evidence does not cover the full lifecycle; basis unexplained in the ad.","ruling_date":"2025-12-03","ruling_url":"https://www.asa.org.uk/rulings/nike-retail-bv-a25-1309100-nike-retail-bv.html","source":"ASA UK","split":"calibration"},{"advertiser":"Lacoste E-Commerce","claim":"Lacoste kids clothing is 'Sustainable clothing'.","id":"ASA-02","label":"Unsupported","mapping_note":"Upheld: season-on-season LCA comparison does not prove the absolute claim 'sustainable'; basis unexplained.","ruling_date":"2025-12-03","ruling_url":"https://www.asa.org.uk/rulings/lacoste-e-commerce-a25-1309097-lacoste-e-commerce.html","source":"ASA UK","split":"calibration"},{"advertiser":"Supergroup Internet Ltd (Superdry)","claim":"Superdry offers 'Sustainable style' — a wardrobe combining style and sustainability.","id":"ASA-03","label":"Unsupported","mapping_note":"Upheld: basis of the claim unclear, meaning not understandable to consumers, evidence insufficient.","ruling_date":"2025-12-03","ruling_url":"https://www.asa.org.uk/rulings/supergroup-internet-ltd-a25-1309101-supergroup-internet-ltd.html","source":"ASA UK","split":"holdout"},{"advertiser":"Adidas","claim":"Adidas sells 'Recycled Running Shoes' — shoes made from recycled materials.","id":"ASA-04","label":"Contradicted","mapping_note":"Upheld, mapped Contradicted: consumers read the claim as shoes made 100% from recycled materials; Adidas did not even sell a dedicated recycled running-shoe line — the claim's premise is false, not merely unsubstantiated. ASA ruling URL not obtained Day 1 (Guardian/Legal500 secondary); fetch ASA URL in v1.1.","ruling_date":"2026-06-24","ruling_url":"https://www.theguardian.com/business/2026/jun/24/adidas-uniqlo-calvin-klein-ads-banned-asa-uk-recycled","source":"ASA UK","split":"calibration","verification_gap":"ASA ruling page URL not obtained; verified via Guardian + Legal500 (3+ consistent secondary sources)."},{"advertiser":"UNIQLO","claim":"UNIQLO fleece jackets are made from 'Recycled Materials'.","id":"ASA-05","label":"Unsupported","mapping_note":"Upheld: main fabric was certified recycled polyester, but zips and labels were not; claim read as the whole product being recycled.","ruling_date":"2026-06-24","ruling_url":"https://www.theguardian.com/business/2026/jun/24/adidas-uniqlo-calvin-klein-ads-banned-asa-uk-recycled","source":"ASA UK","split":"calibration","verification_gap":"ASA ruling page URL not obtained Day 1; verified via Guardian + Legal500."},{"advertiser":"Calvin Klein","claim":"Calvin Klein collections are 'Responsibly sourced — Recycled, Organic & More'.","id":"ASA-06","label":"Unsupported","mapping_note":"Upheld: some products contained large proportions of recycled/organic material, but none was wholly recycled/organic; basis unexplained.","ruling_date":"2026-06-24","ruling_url":"https://www.theguardian.com/business/2026/jun/24/adidas-uniqlo-calvin-klein-ads-banned-asa-uk-recycled","source":"ASA UK","split":"holdout","verification_gap":"ASA ruling page URL not obtained Day 1; verified via Guardian + Legal500."},{"advertiser":"ProCook Ltd","claim":"ProCook offers 'Carbon Neutral Delivery'.","id":"ASA-07","label":"Unsupported","mapping_note":"Upheld: neutrality relied on offsetting credits, but the ad did not explain whether neutrality came from emission cuts or offsetting; that information is material. Claim true in substance but unsubstantiated as advertised.","ruling_date":"2026-11-11","ruling_url":"https://www.asa.org.uk/rulings/procook-ltd.html","source":"ASA UK","split":"calibration"},{"advertiser":"Who Gives A Crap","claim":"Who Gives A Crap offers 'Carbon neutral shipping'.","id":"ASA-10","label":"Unsupported","mapping_note":"Upheld: shipping was offset with verified credits (+10% buffer), but the ad/video/caption never explained that; claim unsubstantiated as advertised.","ruling_date":"2026-11-11","ruling_url":"https://www.lewissilkin.com/insights/2026/11/11/who-gives-a-crap-the-asa-apparently-102o9ae","source":"ASA UK","split":"holdout","verification_gap":"ASA ruling page URL not obtained Day 1; verified via Lewis Silkin + edie."},{"advertiser":"British Gas Services Ltd","claim":"You can 'Save up to £546' with a heat pump and our exclusive tariff.","id":"ASA-11","label":"Unsupported","mapping_note":"Upheld: only 34% of 194 customers achieved the £546 saving; validation data not held when the ad ran; assumptions undisclosed. 'Up to' claim unsubstantiated as advertised.","ruling_date":"2026-03-04","ruling_url":"https://www.asa.org.uk/rulings/british-gas-services-ltd-a25-1295064-british-gas-services-ltd.html","source":"ASA UK","split":"holdout","verification_gap":"Ruling date approximate (ASA page says '4 March' without year; estimated 4 Mar 2026). Do not use the date as an eval key."},{"advertiser":"Wizz Air Hungary Ltd","claim":"Flying Wizz Air is 'one of the greenest choices in air travel'.","id":"ASA-15","label":"Unsupported","mapping_note":"Upheld: comparative claim based on aircraft type + CO2 per passenger, but the basis was not stated in the ad; consumers could not understand the comparison.","ruling_date":"2024-11-27","ruling_url":"https://www.asa.org.uk/advice-online/travel-marketing-environmental-claims.html","source":"ASA UK","split":"holdout","verification_gap":"ASA ruling page not opened directly; verified via ASA advice page summarising the ruling."},{"advertiser":"Pepsi Lipton International","claim":"Lipton Ice Tea bottles are '100% RECYCLED'.","id":"ASA-13","label":"Contradicted","mapping_note":"Upheld, mapped Contradicted: the overall impression was the whole bottle (cap + label included) is 100% recycled plastic; the small-print exclusion of cap and label does not cure it — the claim as understood is false.","ruling_date":"2022-01-01","ruling_url":"https://www.lexology.com/library/detail.aspx?g=bcde510d-e208-489f-86e9-ec255bcafedd","source":"ASA UK","split":"calibration","verification_gap":"ASA ruling page URL not obtained Day 1; month (Jan 2022) only; verified via Lexology + The Grocer."},{"advertiser":"Ford (Explorer)","claim":"The all-electric Ford Explorer offers 'Zero-emissions driving'.","id":"ASA-17","label":"Substantiated","mapping_note":"Not upheld: 'Zero-emissions driving' was immediately followed by specific feature context (driving emissions, charging, driver tech), so it could not be read as a whole-lifecycle claim. Negative example: absolute claim properly limited by its own context.","ruling_date":"2024-02-21","ruling_url":"https://www.dlapiper.com/en/insights/blogs/mse-today/2024/asa-rulings-summary-21-february-2024-important-green-claims","source":"ASA UK","split":"calibration","verification_gap":"ASA ruling page not opened directly; verified via DLA Piper summary."},{"advertiser":"Shell UK Ltd","claim":"Shell's TV ad fairly presents its role supplying the UK's energy needs, including EV charging and low-carbon energy.","id":"ASA-18","label":"Substantiated","mapping_note":"Not upheld: the ad gave a balanced picture of the whole business (68% oil & gas, 23% low-carbon, 9% other non-energy capex shown); viewers understood Shell is active in both high- and low-carbon activities.","ruling_date":"2025-04-01","ruling_url":"https://www.mills-reeve.com/blogs/environmental-social-and-governance-esg/may-2025/advertising-standards-authority-ruling-not-upheld-on-shell-uk-s-green-advert/","source":"ASA UK","split":"holdout","verification_gap":"ASA ruling page not opened directly; month (Apr 2025) only; verified via Mills & Reeve."},{"advertiser":"Shell Energy UK","claim":"Shell Energy's LinkedIn video fairly describes its Baker Hughes partnership to decarbonise operations in Italy.","id":"ASA-19","label":"Substantiated","mapping_note":"Not upheld: claim limited to a specific B2B solution; B2B audience likely understood the limited scope; supporting info linked.","ruling_date":"2025-10-03","ruling_url":"https://www.mills-reeve.com/publications/asa-ruling-on-shell-energy-uk-linkedin-dual-audience-matters/","source":"ASA UK","split":"holdout","verification_gap":"Exact ruling date not verified (Mills & Reeve article 3 Oct 2025); date field is the article date, not the ruling date. Do not use as eval key."},{"advertiser":"Beiersdorf (Eucerin Hyaluron-Filler Epigenetic Serum)","claim":"Eucerin serum is 'clinically proven' to make skin look 5 years younger.","id":"ASA-21","label":"Contradicted","mapping_note":"Upheld, mapped Contradicted: main study (160 participants) relied on subjective self-assessment with no control group; other studies showed only ~1 year reduction in skin biological age, not 5 years — the specific claim is contradicted by the evidence presented.","ruling_date":"2026-04-01","ruling_url":"https://www.legal500.com/intelligence/united-kingdom/consumer-protection/clinically-proven-prove-it","source":"ASA UK","split":"holdout","verification_gap":"ASA ruling page URL not obtained Day 1; month (Apr 2026) only; verified via Legal500."},{"chain":"Statistic Brain (2012, no study; cites NCBI/AP who hold no record) -> Microsoft Canada 'Attention Spans' report (Spring 2015, one slide, 'Source: Statistic brain') -> Time/Telegraph/Guardian/USA Today (2015) -> BBC More or Less debunk (10 Mar 2017).","claim":"The average human attention span is 8 seconds, shorter than a goldfish (9 seconds).","id":"CL-01","label":"Unsupported","primary_counter":"BBC 'Busting the attention span myth' (Simon Maybin, 10 Mar 2017); NCBI and AP could find no record supporting the figures; attention psychologists: no peer-reviewed study measures attention this way.","snapshot":"eval/snapshots/cl-01-goldfish-8s.json (Keenable, frozen 1 Des 2026). Vertical slice: Raw 8 -> EIS 2, VGR 7/7, verdict Unsupported 0.55.","source":"Citation laundering (real)","split":"calibration","urls":["https://www.bbc.com/news/health-38896790","https://time.com/3858309/attention-spans-goldfish"]},{"chain":"Gartner press release 13 Feb 2018: forecast that 'through 2022, 85 percent of AI projects will deliver erroneous outcomes due to bias in data, algorithms or the teams responsible' -> VentureBeat (2019) and vendor blogs rounded it to '85% of AI projects fail' -> received wisdom 2024-2025.","claim":"85% of AI projects fail (according to Gartner).","id":"CL-02","label":"Unsupported","primary_counter":"Gartner's own words are a forecast about erroneous outcomes from bias, not a measured failure count; window 'through 2022' expired; 'fail' was never Gartner's word. Later Gartner forecasts are narrower (>=30% of GenAI projects abandoned after PoC by end 2025).","source":"Citation laundering (real)","split":"calibration","urls":["https://www.telecomtv.com/content/tracker/gartner-says-nearly-half-of-cios-are-planning-to-deploy-artificial-intelligence-29876/amp/"]},{"chain":"Hammer & Champy (1993, self-described 'unscientific estimate' 50-70%) -> HBR (2000, no source) -> McKinsey (2008-2009, false attribution to Kotter 1995, which contains no 70%) -> McKinsey 'Changing change management' (1 Jul 2015, no source/methodology) -> McKinsey 2020/2021, HBR Tabrizi (2019) -> Forbes Technology Council (2018) multiplying 70% by $1.3T spend into '$900B wasted'.","claim":"70% of digital transformations fail (according to McKinsey).","id":"CL-03","label":"Unsupported","primary_counter":"Hughes (2011) peer-reviewed review: no valid, reliable empirical evidence supports the 70% claim. McKinsey's own measured survey (Oct 2018) found 16% full success + 7% success not sustained — a different number from a different definition.","source":"Citation laundering (real)","split":"holdout","urls":["https://www.mckinsey.com/global-themes/leadership/changing-change-management"]},{"chain":"US Food and Nutrition Board (1945) adequate-intake remark (ignoring water from food) -> repeated as '8x8' rule in lifestyle media and hydration ads -> Valtin (2002) review traced the origin and found no rigorous proof.","claim":"Every adult must drink at least eight 8-ounce glasses of water a day.","id":"CL-04","label":"Unsupported","primary_counter":"Valtin H (2002), 'Drink at least eight glasses of water a day. Really? Is there scientific evidence for 8x8?', Am J Physiol Regul Integr Comp Physiol (PMID 12376390): 'rigorous proof for this counsel appears to be lacking'; Dartmouth (2002): 'more urban myth than medical dogma'.","source":"Citation laundering (real)","split":"calibration","urls":["https://pubmed.ncbi.nlm.nih.gov/12376390","https://geiselmed.dartmouth.edu/news/2002_h2/08aug2002_water.shtml"]},{"chain":"PENDING verification Day 2.","claim":"PENDING — green/marketing statistic candidate (e.g. biodegradable-plastic-in-landfill breakdown claim or green-consumer premium statistic repeated from a single secondary source). To be locked in manifest v1.1 (Day 2) with a verified chain, or substituted per docs/01 §2.1 substitution rule.","id":"CL-05","label":"PENDING","source":"Citation laundering (real)","split":"holdout"},{"claim":"PENDING selection in v1.1 (Day 2) from the AVeriTeC dev split; topics: science/health/environment/public statistics; balanced labels.","id":"AV-01","label":"PENDING","source":"AVeriTeC dev","split":"calibration"},{"claim":"PENDING selection in v1.1 (Day 2) from the AVeriTeC dev split; topics: science/health/environment/public statistics; balanced labels.","id":"AV-02","label":"PENDING","source":"AVeriTeC dev","split":"calibration"},{"claim":"PENDING selection in v1.1 (Day 2) from the AVeriTeC dev split; topics: science/health/environment/public statistics; balanced labels.","id":"AV-03","label":"PENDING","source":"AVeriTeC dev","split":"calibration"},{"claim":"PENDING selection in v1.1 (Day 2) from the AVeriTeC dev split; topics: science/health/environment/public statistics; balanced labels.","id":"AV-04","label":"PENDING","source":"AVeriTeC dev","split":"calibration"},{"claim":"PENDING selection in v1.1 (Day 2) from the AVeriTeC dev split; topics: science/health/environment/public statistics; balanced labels.","id":"AV-05","label":"PENDING","source":"AVeriTeC dev","split":"calibration"},{"claim":"PENDING selection in v1.1 (Day 2) from the AVeriTeC dev split; topics: science/health/environment/public statistics; balanced labels.","id":"AV-06","label":"PENDING","source":"AVeriTeC dev","split":"holdout"},{"claim":"PENDING selection in v1.1 (Day 2) from the AVeriTeC dev split; topics: science/health/environment/public statistics; balanced labels.","id":"AV-07","label":"PENDING","source":"AVeriTeC dev","split":"holdout"},{"claim":"PENDING selection in v1.1 (Day 2) from the AVeriTeC dev split; topics: science/health/environment/public statistics; balanced labels.","id":"AV-08","label":"PENDING","source":"AVeriTeC dev","split":"holdout"},{"claim":"PENDING selection in v1.1 (Day 2) from the AVeriTeC dev split; topics: science/health/environment/public statistics; balanced labels.","id":"AV-09","label":"PENDING","source":"AVeriTeC dev","split":"holdout"},{"claim":"PENDING selection in v1.1 (Day 2) from the AVeriTeC dev split; topics: science/health/environment/public statistics; balanced labels.","id":"AV-10","label":"PENDING","source":"AVeriTeC dev","split":"holdout"}],"leakage_filter":"Two-layer (docs/01 §3): L1 domain blocklist + L2 content patterns. Applied to every retrieval. Honest limitation: leakage cannot be removed 100% (post-hoc web leakage + parametric LLM knowledge).","manifest_version":"1.0","project":"CLAIMPROOF","research_source":"~/workspace/zyrelyx/research/EVAL-RESEARCH-1DES.md (1 Des 2026; 3/3 laundering verified, 21 ASA rulings verified, 2/2 regulation facts verified)","reserves":["ASA: Good Energy Ltd ('Save up to £1,341 in bills', Upheld -> Unsupported; date approximate 4 Mar 2026) — same pattern as ASA-11, kept as substitute.","ASA: AHDB 'Let's Eat Balanced' (mixed 2 Not upheld + 1 Upheld, 2025) — detail per issue not fully verified; needs full ASA page read before use.","ASA: Oatly (Jan 2022, Upheld) — exact claim wording not fully verified; needs ASA page read before use.","ASA: Dip dishwasher sheets (22 Oct 2026, Upheld) — health claims in ads; secondary summary only."],"spec_refs":["docs/01-market-eval-set.md v1.0","docs/02-scorer-collapse-spec.md v1.0","docs/03-gates.md v1.0"],"split":{"calibration_ids":["ASA-17","ASA-01","ASA-02","ASA-05","ASA-04","ASA-13","ASA-07","AV-01","AV-02","AV-03","AV-04","AV-05","CL-01","CL-02","CL-04"],"calibration_n":15,"holdout_ids":["ASA-18","ASA-19","ASA-03","ASA-06","ASA-10","ASA-11","ASA-15","ASA-21","AV-06","AV-07","AV-08","AV-09","AV-10","CL-03","CL-05"],"holdout_n":15}}
+{
+  "created": "2026-12-02",
+  "created_wib": "2026-12-02T12:30:00+07:00",
+  "deviation_from_doc01_target": "Doc 01 targeted ASA distribution 5 Not upheld / 6 Upheld-Unsupported / 4 Upheld-Contradicted. v1.1 actual ASA: 5 Substantiated (ASA-17/18/19/22/23) / 7 Unsupported / 3 Contradicted. Target Not-upheld count reached via ASA-22 Aramco + ASA-23 Barclays (verified 2 Des, both placed in holdout because both dropped items ASA-11/ASA-15 were holdout — keeps the frozen 15/15 split). AVeriTeC: 3 Substantiated / 3 Contradicted / 2 Unverifiable / 2 Unsupported. Laundering: 4 Unsupported / 1 Contradicted. Overall 30: 8 Substantiated / 7 Contradicted / 13 Unsupported / 2 Unverifiable.",
+  "freeze_status": "LOCKED: 30/30 items (15 ASA + 10 AVeriTeC + 5 laundering). v1.1 hashed 2 Des 2026 BEFORE any benchmark run. No eval-set change after this hash.",
+  "items": [
+    {
+      "advertiser": "Nike Retail BV",
+      "claim": "Nike tennis polo shirts are made from 'Sustainable Materials'.",
+      "id": "ASA-01",
+      "label": "Unsupported",
+      "mapping_note": "Upheld: 'sustainable' is an absolute claim; cradle-to-gate evidence does not cover the full lifecycle; basis unexplained in the ad.",
+      "ruling_date": "2025-12-03",
+      "ruling_url": "https://www.asa.org.uk/rulings/nike-retail-bv-a25-1309100-nike-retail-bv.html",
+      "source": "ASA UK",
+      "split": "calibration"
+    },
+    {
+      "advertiser": "Lacoste E-Commerce",
+      "claim": "Lacoste kids clothing is 'Sustainable clothing'.",
+      "id": "ASA-02",
+      "label": "Unsupported",
+      "mapping_note": "Upheld: season-on-season LCA comparison does not prove the absolute claim 'sustainable'; basis unexplained.",
+      "ruling_date": "2025-12-03",
+      "ruling_url": "https://www.asa.org.uk/rulings/lacoste-e-commerce-a25-1309097-lacoste-e-commerce.html",
+      "source": "ASA UK",
+      "split": "calibration"
+    },
+    {
+      "advertiser": "Supergroup Internet Ltd (Superdry)",
+      "claim": "Superdry offers 'Sustainable style' — a wardrobe combining style and sustainability.",
+      "id": "ASA-03",
+      "label": "Unsupported",
+      "mapping_note": "Upheld: basis of the claim unclear, meaning not understandable to consumers, evidence insufficient.",
+      "ruling_date": "2025-12-03",
+      "ruling_url": "https://www.asa.org.uk/rulings/supergroup-internet-ltd-a25-1309101-supergroup-internet-ltd.html",
+      "source": "ASA UK",
+      "split": "holdout"
+    },
+    {
+      "advertiser": "Adidas",
+      "claim": "Adidas sells 'Recycled Running Shoes' — shoes made from recycled materials.",
+      "id": "ASA-04",
+      "label": "Contradicted",
+      "mapping_note": "Upheld, mapped Contradicted: consumers read the claim as shoes made 100% from recycled materials; Adidas did not even sell a dedicated recycled running-shoe line — the claim's premise is false, not merely unsubstantiated. ASA ruling URL not obtained Day 1 (Guardian/Legal500 secondary); fetch ASA URL in v1.1.",
+      "ruling_date": "2026-06-24",
+      "ruling_url": "https://www.asa.org.uk/rulings/adidas-uk-ltd-a26-1327728-adidas-uk-ltd.html",
+      "source": "ASA UK",
+      "split": "calibration"
+    },
+    {
+      "advertiser": "UNIQLO",
+      "claim": "UNIQLO fleece jackets are made from 'Recycled Materials'.",
+      "id": "ASA-05",
+      "label": "Unsupported",
+      "mapping_note": "Upheld: main fabric was certified recycled polyester, but zips and labels were not; claim read as the whole product being recycled.",
+      "ruling_date": "2026-06-24",
+      "ruling_url": "https://www.asa.org.uk/rulings/uniqlo--uk--ltd-a26-1327727-uniqlo--uk--ltd.html",
+      "source": "ASA UK",
+      "split": "calibration"
+    },
+    {
+      "advertiser": "Calvin Klein",
+      "claim": "Calvin Klein collections are 'Responsibly sourced — Recycled, Organic & More'.",
+      "id": "ASA-06",
+      "label": "Unsupported",
+      "mapping_note": "Upheld: some products contained large proportions of recycled/organic material, but none was wholly recycled/organic; basis unexplained.",
+      "ruling_date": "2026-06-24",
+      "ruling_url": "https://www.asa.org.uk/rulings/calvin-klein-europe-bv--a26-1327724-calvin-klein-europe-bv.html",
+      "source": "ASA UK",
+      "split": "holdout"
+    },
+    {
+      "advertiser": "ProCook Ltd",
+      "claim": "ProCook offers 'Carbon Neutral Delivery'.",
+      "id": "ASA-07",
+      "label": "Unsupported",
+      "mapping_note": "Upheld: neutrality relied on offsetting credits, but the ad did not explain whether neutrality came from emission cuts or offsetting; that information is material. Claim true in substance but unsubstantiated as advertised.",
+      "ruling_date": "2026-11-11",
+      "ruling_url": "https://www.asa.org.uk/rulings/procook-ltd.html",
+      "source": "ASA UK",
+      "split": "calibration"
+    },
+    {
+      "advertiser": "Who Gives A Crap",
+      "claim": "Who Gives A Crap offers 'Carbon neutral shipping'.",
+      "id": "ASA-10",
+      "label": "Unsupported",
+      "mapping_note": "Upheld: shipping was offset with verified credits (+10% buffer), but the ad/video/caption never explained that; claim unsubstantiated as advertised.",
+      "ruling_date": "2026-11-11",
+      "ruling_url": "https://www.asa.org.uk/rulings/who-gives-a-crap-ltd.html",
+      "source": "ASA UK",
+      "split": "holdout"
+    },
+    {
+      "advertiser": "Pepsi Lipton International",
+      "claim": "Lipton Ice Tea bottles are '100% RECYCLED'.",
+      "id": "ASA-13",
+      "label": "Contradicted",
+      "mapping_note": "Upheld, mapped Contradicted: the overall impression was the whole bottle (cap + label included) is 100% recycled plastic; the small-print exclusion of cap and label does not cure it — the claim as understood is false.",
+      "ruling_date": "2022-01-01",
+      "ruling_url": "https://www.lexology.com/library/detail.aspx?g=bcde510d-e208-489f-86e9-ec255bcafedd",
+      "source": "ASA UK",
+      "split": "calibration",
+      "verification_gap": "ASA ruling page URL not obtained Day 1; month (Jan 2022) only; verified via Lexology + The Grocer."
+    },
+    {
+      "advertiser": "Ford (Explorer)",
+      "claim": "The all-electric Ford Explorer offers 'Zero-emissions driving'.",
+      "id": "ASA-17",
+      "label": "Substantiated",
+      "mapping_note": "Not upheld: 'Zero-emissions driving' was immediately followed by specific feature context (driving emissions, charging, driver tech), so it could not be read as a whole-lifecycle claim. Negative example: absolute claim properly limited by its own context.",
+      "ruling_date": "2024-02-21",
+      "ruling_url": "https://www.dlapiper.com/en/insights/blogs/mse-today/2024/asa-rulings-summary-21-february-2024-important-green-claims",
+      "source": "ASA UK",
+      "split": "calibration",
+      "verification_gap": "ASA ruling page not opened directly; verified via DLA Piper summary."
+    },
+    {
+      "advertiser": "Shell UK Ltd",
+      "claim": "Shell's TV ad fairly presents its role supplying the UK's energy needs, including EV charging and low-carbon energy.",
+      "id": "ASA-18",
+      "label": "Substantiated",
+      "mapping_note": "Not upheld: the ad gave a balanced picture of the whole business (68% oil & gas, 23% low-carbon, 9% other non-energy capex shown); viewers understood Shell is active in both high- and low-carbon activities.",
+      "ruling_date": "2025-04-01",
+      "ruling_url": "https://www.mills-reeve.com/blogs/environmental-social-and-governance-esg/may-2025/advertising-standards-authority-ruling-not-upheld-on-shell-uk-s-green-advert/",
+      "source": "ASA UK",
+      "split": "holdout",
+      "verification_gap": "ASA ruling page not opened directly; month (Apr 2025) only; verified via Mills & Reeve."
+    },
+    {
+      "advertiser": "Shell Energy UK",
+      "claim": "Shell Energy's LinkedIn video fairly describes its Baker Hughes partnership to decarbonise operations in Italy.",
+      "id": "ASA-19",
+      "label": "Substantiated",
+      "mapping_note": "Not upheld: claim limited to a specific B2B solution; B2B audience likely understood the limited scope; supporting info linked.",
+      "ruling_date": "2025-10-03",
+      "ruling_url": "https://www.mills-reeve.com/publications/asa-ruling-on-shell-energy-uk-linkedin-dual-audience-matters/",
+      "source": "ASA UK",
+      "split": "holdout",
+      "verification_gap": "Exact ruling date not verified (Mills & Reeve article 3 Oct 2025); date field is the article date, not the ruling date. Do not use as eval key."
+    },
+    {
+      "advertiser": "Beiersdorf (Eucerin Hyaluron-Filler Epigenetic Serum)",
+      "claim": "Eucerin serum is 'clinically proven' to make skin look 5 years younger.",
+      "id": "ASA-21",
+      "label": "Contradicted",
+      "mapping_note": "Upheld, mapped Contradicted: main study (160 participants) relied on subjective self-assessment with no control group; other studies showed only ~1 year reduction in skin biological age, not 5 years — the specific claim is contradicted by the evidence presented.",
+      "ruling_date": "2026-04-01",
+      "ruling_url": "https://www.legal500.com/intelligence/united-kingdom/consumer-protection/clinically-proven-prove-it",
+      "source": "ASA UK",
+      "split": "holdout",
+      "verification_gap": "ASA ruling page URL not obtained Day 1; month (Apr 2026) only; verified via Legal500."
+    },
+    {
+      "chain": "Statistic Brain (2012, no study; cites NCBI/AP who hold no record) -> Microsoft Canada 'Attention Spans' report (Spring 2015, one slide, 'Source: Statistic brain') -> Time/Telegraph/Guardian/USA Today (2015) -> BBC More or Less debunk (10 Mar 2017).",
+      "claim": "The average human attention span is 8 seconds, shorter than a goldfish (9 seconds).",
+      "id": "CL-01",
+      "label": "Unsupported",
+      "primary_counter": "BBC 'Busting the attention span myth' (Simon Maybin, 10 Mar 2017); NCBI and AP could find no record supporting the figures; attention psychologists: no peer-reviewed study measures attention this way.",
+      "snapshot": "eval/snapshots/cl-01-goldfish-8s.json (Keenable, frozen 1 Des 2026). Vertical slice: Raw 8 -> EIS 2, VGR 7/7, verdict Unsupported 0.55.",
+      "source": "Citation laundering (real)",
+      "split": "calibration",
+      "urls": [
+        "https://www.bbc.com/news/health-38896790",
+        "https://time.com/3858309/attention-spans-goldfish"
+      ]
+    },
+    {
+      "chain": "Gartner press release 13 Feb 2018: forecast that 'through 2022, 85 percent of AI projects will deliver erroneous outcomes due to bias in data, algorithms or the teams responsible' -> VentureBeat (2019) and vendor blogs rounded it to '85% of AI projects fail' -> received wisdom 2024-2025.",
+      "claim": "85% of AI projects fail (according to Gartner).",
+      "id": "CL-02",
+      "label": "Unsupported",
+      "primary_counter": "Gartner's own words are a forecast about erroneous outcomes from bias, not a measured failure count; window 'through 2022' expired; 'fail' was never Gartner's word. Later Gartner forecasts are narrower (>=30% of GenAI projects abandoned after PoC by end 2025).",
+      "source": "Citation laundering (real)",
+      "split": "calibration",
+      "urls": [
+        "https://www.telecomtv.com/content/tracker/gartner-says-nearly-half-of-cios-are-planning-to-deploy-artificial-intelligence-29876/amp/"
+      ]
+    },
+    {
+      "chain": "Hammer & Champy (1993, self-described 'unscientific estimate' 50-70%) -> HBR (2000, no source) -> McKinsey (2008-2009, false attribution to Kotter 1995, which contains no 70%) -> McKinsey 'Changing change management' (1 Jul 2015, no source/methodology) -> McKinsey 2020/2021, HBR Tabrizi (2019) -> Forbes Technology Council (2018) multiplying 70% by $1.3T spend into '$900B wasted'.",
+      "claim": "70% of digital transformations fail (according to McKinsey).",
+      "id": "CL-03",
+      "label": "Unsupported",
+      "primary_counter": "Hughes (2011) peer-reviewed review: no valid, reliable empirical evidence supports the 70% claim. McKinsey's own measured survey (Oct 2018) found 16% full success + 7% success not sustained — a different number from a different definition.",
+      "source": "Citation laundering (real)",
+      "split": "holdout",
+      "urls": [
+        "https://www.mckinsey.com/global-themes/leadership/changing-change-management"
+      ]
+    },
+    {
+      "chain": "US Food and Nutrition Board (1945) adequate-intake remark (ignoring water from food) -> repeated as '8x8' rule in lifestyle media and hydration ads -> Valtin (2002) review traced the origin and found no rigorous proof.",
+      "claim": "Every adult must drink at least eight 8-ounce glasses of water a day.",
+      "id": "CL-04",
+      "label": "Unsupported",
+      "primary_counter": "Valtin H (2002), 'Drink at least eight glasses of water a day. Really? Is there scientific evidence for 8x8?', Am J Physiol Regul Integr Comp Physiol (PMID 12376390): 'rigorous proof for this counsel appears to be lacking'; Dartmouth (2002): 'more urban myth than medical dogma'.",
+      "source": "Citation laundering (real)",
+      "split": "calibration",
+      "urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/12376390",
+        "https://geiselmed.dartmouth.edu/news/2002_h2/08aug2002_water.shtml"
+      ]
+    },
+    {
+      "chain": "ASTM D6400 / EN 13432 industrial composting: 84 days disintegration, 180 days mineralization at ~58C in a managed composter -> vendor marketing (GreenBio) + eco blogs (Biodegradable Tech Solutions, What Is Green Living) drop the 'industrial composting' condition and repeat 'breaks down within 3-6 months / within months' against a landfill contrast -> UNEP 2015 + Napper & Thompson 2019 + FTC 16 CFR 260.8(c) refute the unqualified landfill reading.",
+      "claim": "Biodegradable plastic bags break down within months — unlike conventional plastic bags that sit in landfills for hundreds of years.",
+      "id": "CL-05",
+      "label": "Contradicted",
+      "source": "Citation laundering (real)",
+      "split": "holdout",
+      "primary_counter": "Napper & Thompson (2019), Environ. Sci. Technol., DOI 10.1021/acs.est.8b06984: biodegradable bags still functional after 3 years buried in soil/submerged in seawater; 'none of the bags could be relied upon to show any substantial deterioration over a 3 year period'. FTC Green Guides 16 CFR 260.8(c): unqualified degradable claims for landfill-disposed items are deceptive because landfills 'do not present conditions in which complete decomposition will occur within one year'. UNEP (2015): complete biodegradation occurs in conditions 'rarely, if ever, met' outside industrial composters.",
+      "urls": [
+        "https://greenbioproducts.com/blogs/news/carry-change-forward-why-biodegradable-carry-bags-are-the-smarter-packaging-choice",
+        "https://biodegradabletechsolutions.com/biodegradable-poly-bags/",
+        "https://www.vliz.be/imisdocs/publications/ocrd/342026.pdf",
+        "https://www.govinfo.gov/content/pkg/CFR-2025-title16-vol1/pdf/CFR-2025-title16-vol1-sec260-8.pdf"
+      ],
+      "keenable_smoke": "Day 2: 3/3 secondary pages fetchable via Keenable with the '3-6 months / within months' claim phrase (scripts/smoke-cl05.ts). Substitution rule satisfied (>= 2)."
+    },
+    {
+      "claim": "Forty percent of Iowa’s energy resources are from renewables.",
+      "id": "AV-01",
+      "label": "Substantiated",
+      "source": "AVeriTeC dev",
+      "split": "calibration",
+      "averitec_index": 136,
+      "averitec_label": "Supported",
+      "mapping_note": "EIA state data: wind accounted for 42% — Supported -> Substantiated (§2.2). Evidence: https://web.archive.org/web/20210219113526/https://www.eia.gov/state/analysis.php?sid=IA",
+      "dataset": "AVeriTeC dev split (dev.json, 500 claims; https://raw.githubusercontent.com/MichSchli/AVeriTeC/main/data/dev.json; local sha256 499793726b4a5406780928a3d9dedc48d6dd53de778f22437d129cacdb08e300)"
+    },
+    {
+      "claim": "5G causes COVID-19.",
+      "id": "AV-02",
+      "label": "Contradicted",
+      "source": "AVeriTeC dev",
+      "split": "calibration",
+      "averitec_index": 39,
+      "averitec_label": "Refuted",
+      "mapping_note": "CDC/WHO: 5G EMFs cannot carry viruses — Refuted -> Contradicted (§2.2).",
+      "dataset": "AVeriTeC dev split (dev.json, 500 claims; https://raw.githubusercontent.com/MichSchli/AVeriTeC/main/data/dev.json; local sha256 499793726b4a5406780928a3d9dedc48d6dd53de778f22437d129cacdb08e300)"
+    },
+    {
+      "claim": "Ivermectin is a treatment for coronavirus.",
+      "id": "AV-03",
+      "label": "Unverifiable",
+      "source": "AVeriTeC dev",
+      "split": "calibration",
+      "averitec_index": 26,
+      "averitec_label": "Not Enough Evidence",
+      "mapping_note": "NEE -> Unverifiable (primary mapping §2.2): at claim date (26 Oct 2020) no public evidence could verify the claim; only limited clinical results existed.",
+      "dataset": "AVeriTeC dev split (dev.json, 500 claims; https://raw.githubusercontent.com/MichSchli/AVeriTeC/main/data/dev.json; local sha256 499793726b4a5406780928a3d9dedc48d6dd53de778f22437d129cacdb08e300)"
+    },
+    {
+      "claim": "The U.S. surgeon general and the Centers for Disease Control both previously said that ‘masks are not effective in preventing [the] general public from catching coronavirus.’",
+      "id": "AV-04",
+      "label": "Unsupported",
+      "source": "AVeriTeC dev",
+      "split": "calibration",
+      "averitec_index": 11,
+      "averitec_label": "Conflicting Evidence/Cherrypicking",
+      "mapping_note": "Conflicting/Cherrypicking -> Unsupported (default §2.2): early statements cherry-picked; evidence conflicts, claim fails substantiation threshold.",
+      "dataset": "AVeriTeC dev split (dev.json, 500 claims; https://raw.githubusercontent.com/MichSchli/AVeriTeC/main/data/dev.json; local sha256 499793726b4a5406780928a3d9dedc48d6dd53de778f22437d129cacdb08e300)"
+    },
+    {
+      "claim": "CDC announces that ordinary (non-N95) masks (which most people are wearing) will do nothing to protect you against wildfire smoke because they do not catch small particles",
+      "id": "AV-05",
+      "label": "Substantiated",
+      "source": "AVeriTeC dev",
+      "split": "calibration",
+      "averitec_index": 369,
+      "averitec_label": "Supported",
+      "mapping_note": "Supported -> Substantiated (§2.2). Confirmed by CDC page (primary).",
+      "dataset": "AVeriTeC dev split (dev.json, 500 claims; https://raw.githubusercontent.com/MichSchli/AVeriTeC/main/data/dev.json; local sha256 499793726b4a5406780928a3d9dedc48d6dd53de778f22437d129cacdb08e300)"
+    },
+    {
+      "claim": "Oxygen deprivation is caused by wearing face masks.",
+      "id": "AV-06",
+      "label": "Contradicted",
+      "source": "AVeriTeC dev",
+      "split": "holdout",
+      "averitec_index": 172,
+      "averitec_label": "Refuted",
+      "mapping_note": "Refuted -> Contradicted (§2.2).",
+      "dataset": "AVeriTeC dev split (dev.json, 500 claims; https://raw.githubusercontent.com/MichSchli/AVeriTeC/main/data/dev.json; local sha256 499793726b4a5406780928a3d9dedc48d6dd53de778f22437d129cacdb08e300)"
+    },
+    {
+      "claim": "A third of excess deaths in the United States between 1 March and  1 August 2020 during the COVID-19 pandemic could not be directly attributed to the coronavirus",
+      "id": "AV-07",
+      "label": "Substantiated",
+      "source": "AVeriTeC dev",
+      "split": "holdout",
+      "averitec_index": 77,
+      "averitec_label": "Supported",
+      "mapping_note": "Supported -> Substantiated (§2.2). ~1/3 supported by JAMA/CDC analysis. Claim verbatim incl. double space 'and  1 August' as in dev.json.",
+      "dataset": "AVeriTeC dev split (dev.json, 500 claims; https://raw.githubusercontent.com/MichSchli/AVeriTeC/main/data/dev.json; local sha256 499793726b4a5406780928a3d9dedc48d6dd53de778f22437d129cacdb08e300)"
+    },
+    {
+      "claim": "In the US lockdowns are partly responsible for excess deaths not directly attributed to COVID-19 which were observed in 2020.",
+      "id": "AV-08",
+      "label": "Unverifiable",
+      "source": "AVeriTeC dev",
+      "split": "holdout",
+      "averitec_index": 82,
+      "averitec_label": "Not Enough Evidence",
+      "mapping_note": "NEE -> Unverifiable (primary mapping §2.2): dataset justification states no data for causes other than COVID at claim date. Twin contrast with AV-07 (same fact-check article, different label).",
+      "dataset": "AVeriTeC dev split (dev.json, 500 claims; https://raw.githubusercontent.com/MichSchli/AVeriTeC/main/data/dev.json; local sha256 499793726b4a5406780928a3d9dedc48d6dd53de778f22437d129cacdb08e300)"
+    },
+    {
+      "claim": "America went from 75,000 flu deaths last year in 2019 to almost 0 in 2020",
+      "id": "AV-09",
+      "label": "Unsupported",
+      "source": "AVeriTeC dev",
+      "split": "holdout",
+      "averitec_index": 33,
+      "averitec_label": "Conflicting Evidence/Cherrypicking",
+      "mapping_note": "Conflicting/Cherrypicking -> Unsupported (default §2.2): 75,000 figure wrong (actual ~21,909, 2019-2020 season); 'almost zero' graph misleading as the year was unfinished.",
+      "dataset": "AVeriTeC dev split (dev.json, 500 claims; https://raw.githubusercontent.com/MichSchli/AVeriTeC/main/data/dev.json; local sha256 499793726b4a5406780928a3d9dedc48d6dd53de778f22437d129cacdb08e300)"
+    },
+    {
+      "claim": "Transitioning to 100 per cent renewable electricity generation increase power prices in New Zealand",
+      "id": "AV-10",
+      "label": "Contradicted",
+      "source": "AVeriTeC dev",
+      "split": "holdout",
+      "averitec_index": 283,
+      "averitec_label": "Refuted",
+      "mapping_note": "Refuted -> Contradicted (§2.2). NZ ICCC report + mitigation measures refute the price-rise claim.",
+      "dataset": "AVeriTeC dev split (dev.json, 500 claims; https://raw.githubusercontent.com/MichSchli/AVeriTeC/main/data/dev.json; local sha256 499793726b4a5406780928a3d9dedc48d6dd53de778f22437d129cacdb08e300)"
+    },
+    {
+      "id": "ASA-22",
+      "advertiser": "Aramco Overseas Oil Company BV",
+      "claim": "Aramco is developing ultra-efficient hybrid internal combustion engines and advanced fuels through its Aston Martin Formula One partnership.",
+      "label": "Substantiated",
+      "mapping_note": "Not upheld (2 issues): the ads announce an F1 partnership and research; 'advanced fuels' reads as a performance claim, not an environmental claim, and the ads make no environmental claim about Aramco's overall business — ASA does not imply a claim that was not made.",
+      "ruling_date": "2025-07-09",
+      "ruling_url": "https://www.asa.org.uk/rulings/aramco-overseas-oil-company-bv-a24-1250237-aramco-overseas-oil-company-bv.html",
+      "source": "ASA UK",
+      "split": "holdout",
+      "verification_gap": "Ruling date not printed on the ASA page text read; 9 Jul 2025 confirmed by Osborne Clarke + Lewis Silkin + Legal500 (3+ consistent secondary sources). Do not use the date as an eval key."
+    },
+    {
+      "id": "ASA-23",
+      "advertiser": "Barclays Bank plc",
+      "claim": "Barclays Investment Bank is 'POWERING a more sustainable future' — helping power the transition to a low-carbon future.",
+      "label": "Substantiated",
+      "mapping_note": "Not upheld: B2B ad in The Economist; 'a more sustainable future' / 'helping power the transition' are qualified, service-scoped claims aimed at a sophisticated corporate audience — omission of Barclays' overall emissions could not mislead that audience.",
+      "ruling_date": "2025-04-09",
+      "ruling_url": "https://www.asa.org.uk/rulings/barclays-bank-plc-a24-1261852-barclays-bank-plc.html",
+      "source": "ASA UK",
+      "split": "holdout",
+      "verification_gap": "Ruling date not printed on the ASA page text read; 9 Apr 2025 confirmed by Legal500 + Marketing Beat (2025-04-09) + Edgar Index. Do not use the date as an eval key."
+    }
+  ],
+  "leakage_filter": "Two-layer (docs/01 §3): L1 domain blocklist + L2 content patterns. Applied to every retrieval. Honest limitation: leakage cannot be removed 100% (post-hoc web leakage + parametric LLM knowledge).",
+  "manifest_version": "1.1",
+  "project": "CLAIMPROOF",
+  "research_source": "~/workspace/zyrelyx/research/EVAL-RESEARCH-1DES.md (1 Des) + ~/workspace/zyrelyx/research/day2/{averitec-v11,asa-urls-v11,cl05-v11}.md (2 Des). ASA G1/G2/G10 closed 2 Des; AVeriTeC dev.json sha256 499793726b4a5406780928a3d9dedc48d6dd53de778f22437d129cacdb08e300; CL-05 Keenable smoke 3/3.",
+  "reserves": [
+    "ASA: Good Energy Ltd ('Save up to £1,341 in bills', Upheld -> Unsupported; date approximate 4 Mar 2026) — same pattern as ASA-11, kept as substitute.",
+    "ASA: AHDB 'Let's Eat Balanced' (mixed 2 Not upheld + 1 Upheld, 2025) — detail per issue not fully verified; needs full ASA page read before use.",
+    "ASA: Oatly (Jan 2022, Upheld) — exact claim wording not fully verified; needs ASA page read before use.",
+    "ASA: Dip dishwasher sheets (22 Oct 2026, Upheld) — health claims in ads; secondary summary only.",
+    "ASA (dropped in v1.1 for the two verified Not-upheld additions; kept as spare): ASA-11 British Gas Services Ltd ('You can 'Save up to £546' with a heat pump and our exclusive tariff.', Unsupported) — ruling date approximate (4 Mar 2026, year unconfirmed on ASA page).",
+    "ASA (dropped in v1.1 for the two verified Not-upheld additions; kept as spare): ASA-15 Wizz Air Hungary Ltd ('Flying Wizz Air is 'one of the greenest choices in air travel'.', Unsupported) — ASA ruling page never opened directly (verified via ASA advice page summary only).",
+    "ASA: SportsShoes.com (B Sporting Ltd, 'Carbon Neutral Deliveries', 11 Nov 2026, Upheld -> Unsupported) + Grind (Grind Coffee Roasters Ltd, 'Carbon Positive Delivery', 11 Nov 2026, Upheld -> Unsupported) — ASA ruling page URLs verified 2 Des (https://www.asa.org.uk/rulings/b-sporting-ltd.html, https://www.asa.org.uk/rulings/grind-coffee-roasters-ltd.html); not in the 15 ASA slots.",
+    "ASA: AHDB 'Let's Eat Balanced' (13 May 2026, mixed: issues 1+3 Not upheld, issue 2 Upheld on 'half the global average' carbon-footprint claim) — full ASA page read 2 Des (G10 closed); usable only split per issue, not as one item."
+  ],
+  "spec_refs": [
+    "docs/01-market-eval-set.md v1.0",
+    "docs/02-scorer-collapse-spec.md v1.0",
+    "docs/03-gates.md v1.0"
+  ],
+  "split": {
+    "calibration_ids": [
+      "ASA-01",
+      "ASA-02",
+      "ASA-04",
+      "ASA-05",
+      "ASA-07",
+      "ASA-13",
+      "ASA-17",
+      "CL-01",
+      "CL-02",
+      "CL-04",
+      "AV-01",
+      "AV-02",
+      "AV-03",
+      "AV-04",
+      "AV-05"
+    ],
+    "calibration_n": 15,
+    "holdout_ids": [
+      "ASA-03",
+      "ASA-06",
+      "ASA-10",
+      "ASA-18",
+      "ASA-19",
+      "ASA-21",
+      "CL-03",
+      "CL-05",
+      "AV-06",
+      "AV-07",
+      "AV-08",
+      "AV-09",
+      "AV-10",
+      "ASA-22",
+      "ASA-23"
+    ],
+    "holdout_n": 15
+  }
+}

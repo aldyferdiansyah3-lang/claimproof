@@ -1,0 +1,396 @@
+{
+  "run_at_utc": "2026-12-02T05:13:57.137Z",
+  "manifest_id": "CL-01",
+  "gemini_model": "gemini-3-flash-preview",
+  "claim": "The average human attention span is 8 seconds, shorter than a goldfish (9 seconds).",
+  "assertion": "The average human attention span is 8 seconds.",
+  "status": "Unsupported",
+  "confidence": 0.48699584719212763,
+  "pSup": 0.24349792359606381,
+  "eis": 4,
+  "rawSources": 7,
+  "vgr": 1,
+  "hallucinatedBlocked": 0,
+  "leakageFilteredL1": 0,
+  "leakageFilteredL2": 0,
+  "reasons": [
+    "Bukti kontra melebihi ambang toleransi."
+  ],
+  "sources": [
+    {
+      "id": "src-1",
+      "url": "https://theconversation.com/eight-seconds-and-dropping-how-to-make-the-most-of-short-attention-spans-263461",
+      "sourceClass": "secondary",
+      "publishedAt": null,
+      "quotes": [
+        {
+          "text": "How to make the most of short attention spans We are regularly bombarded with information about a steep drop in attention spans.",
+          "polarity": "SUPPORTS"
+        },
+        {
+          "text": "Based on its own data in 2015, Microsoft reported that the average attention span had dropped from about 12 seconds for millennials to eight seconds for gen Z.",
+          "polarity": "SUPPORTS"
+        },
+        {
+          "text": "That survey has been widely debunked, but the question of whether attention spans are getting shorter remains.",
+          "polarity": "CONTRADICTS"
+        }
+      ],
+      "grounded": [
+        {
+          "text": "How to make the most of short attention spans We are regularly bombarded with information about a steep drop in attention spans.",
+          "polarity": "SUPPORTS",
+          "status": "GROUNDED_EXACT",
+          "charStart": 28,
+          "charEnd": 156
+        },
+        {
+          "text": "Based on its own data in 2015, Microsoft reported that the average attention span had dropped from about 12 seconds for millennials to eight seconds for gen Z.",
+          "polarity": "SUPPORTS",
+          "status": "GROUNDED_EXACT",
+          "charStart": 157,
+          "charEnd": 316
+        },
+        {
+          "text": "That survey has been widely debunked, but the question of whether attention spans are getting shorter remains.",
+          "polarity": "CONTRADICTS",
+          "status": "GROUNDED_EXACT",
+          "charStart": 317,
+          "charEnd": 427
+        }
+      ]
+    },
+    {
+      "id": "src-2",
+      "url": "https://bbc.com/news/health-38896790",
+      "sourceClass": "secondary",
+      "publishedAt": null,
+      "quotes": [
+        {
+          "text": "Busting the attention span myth !A group of people holding their mobile phonesGetty Images Simon Maybin BBC World Service, More or Less You probably won't get to the end of this article.",
+          "polarity": "CONTRADICTS"
+        },
+        {
+          "text": "Everyone knows our attention spans are getting shorter.",
+          "polarity": "SUPPORTS"
+        },
+        {
+          "text": "They say that the average attention span is down from 12 seconds in the year 2000 to eight seconds now.",
+          "polarity": "SUPPORTS"
+        }
+      ],
+      "grounded": [
+        {
+          "text": "Busting the attention span myth !A group of people holding their mobile phonesGetty Images Simon Maybin BBC World Service, More or Less You probably won't get to the end of this article.",
+          "polarity": "CONTRADICTS",
+          "status": "GROUNDED_EXACT",
+          "charStart": 0,
+          "charEnd": 186
+        },
+        {
+          "text": "Everyone knows our attention spans are getting shorter.",
+          "polarity": "SUPPORTS",
+          "status": "GROUNDED_EXACT",
+          "charStart": 187,
+          "charEnd": 242
+        },
+        {
+          "text": "They say that the average attention span is down from 12 seconds in the year 2000 to eight seconds now.",
+          "polarity": "SUPPORTS",
+          "status": "GROUNDED_EXACT",
+          "charStart": 460,
+          "charEnd": 563
+        }
+      ]
+    },
+    {
+      "id": "src-3",
+      "url": "https://kcl.ac.uk/news/are-attention-spans-really-collapsing-data-shows-uk-public-are-worried-but-also-see-benefits-from-technology",
+      "sourceClass": "primary",
+      "publishedAt": "2022-02-16",
+      "quotes": [
+        {
+          "text": "16 February 2022  Are attention spans really collapsing?",
+          "polarity": "SUPPORTS"
+        },
+        {
+          "text": "- People are more likely than not to feel their attention span is shorter than it used to be (49% vs 23%).",
+          "polarity": "SUPPORTS"
+        },
+        {
+          "text": "But these perceptions may be linked to some commonly believed myths about attention spans – and many of us still see significant positive impacts from technology and don’t put all the blame on big tech: - Half (50%) wrongly believe the average attention span among adults today is just eight seconds long.",
+          "polarity": "CONTRADICTS"
+        }
+      ],
+      "grounded": [
+        {
+          "text": "16 February 2022  Are attention spans really collapsing?",
+          "polarity": "SUPPORTS",
+          "status": "GROUNDED_EXACT",
+          "charStart": 0,
+          "charEnd": 55
+        },
+        {
+          "text": "- People are more likely than not to feel their attention span is shorter than it used to be (49% vs 23%).",
+          "polarity": "SUPPORTS",
+          "status": "GROUNDED_EXACT",
+          "charStart": 1038,
+          "charEnd": 1144
+        },
+        {
+          "text": "But these perceptions may be linked to some commonly believed myths about attention spans – and many of us still see significant positive impacts from technology and don’t put all the blame on big tech: - Half (50%) wrongly believe the average attention span among adults today is just eight seconds long.",
+          "polarity": "CONTRADICTS",
+          "status": "GROUNDED_EXACT",
+          "charStart": 1145,
+          "charEnd": 1450
+        }
+      ]
+    },
+    {
+      "id": "src-4",
+      "url": "https://bbc.com/learningenglish/english/features/6-minute-english/ep-170518",
+      "sourceClass": "secondary",
+      "publishedAt": "2026-05-28",
+      "quotes": [
+        {
+          "text": "Maybe not, because today we're talking about our attention spans: are they shrinking?",
+          "polarity": "SUPPORTS"
+        },
+        {
+          "text": "Catherine That's right, so we're asking today: is the length of time we can focus on something – that's our attention span – actually getting shorter?",
+          "polarity": "SUPPORTS"
+        },
+        {
+          "text": "Now, one study says that – in fact, it claims the human attention span is now shorter than that of a goldfish.",
+          "polarity": "SUPPORTS"
+        }
+      ],
+      "grounded": [
+        {
+          "text": "Maybe not, because today we're talking about our attention spans: are they shrinking?",
+          "polarity": "SUPPORTS",
+          "status": "GROUNDED_EXACT",
+          "charStart": 1075,
+          "charEnd": 1160
+        },
+        {
+          "text": "Catherine That's right, so we're asking today: is the length of time we can focus on something – that's our attention span – actually getting shorter?",
+          "polarity": "SUPPORTS",
+          "status": "GROUNDED_EXACT",
+          "charStart": 1161,
+          "charEnd": 1311
+        },
+        {
+          "text": "Now, one study says that – in fact, it claims the human attention span is now shorter than that of a goldfish.",
+          "polarity": "SUPPORTS",
+          "status": "GROUNDED_EXACT",
+          "charStart": 1312,
+          "charEnd": 1422
+        }
+      ]
+    },
+    {
+      "id": "src-5",
+      "url": "https://lasermind.org/science/is-attention-span-shrinking",
+      "sourceClass": "secondary",
+      "publishedAt": "2026-11-12",
+      "quotes": [
+        {
+          "text": "Myth check  Is Your Attention Span Shrinking?",
+          "polarity": "CONTRADICTS"
+        },
+        {
+          "text": "The 8-Second Myth By LaserMind Team · Published November 12, 2026 !A goldfish swimming in a round glass bowl on a table, with a green blurred background.  The claim and where it comes from You have probably seen it: the average human attention span fell from 12 seconds in 2000 to 8 seconds now, one second less than a goldfish.",
+          "polarity": "CONTRADICTS"
+        },
+        {
+          "text": "But the attention-span figure did not come from that research.",
+          "polarity": "SUPPORTS"
+        }
+      ],
+      "grounded": [
+        {
+          "text": "Myth check  Is Your Attention Span Shrinking?",
+          "polarity": "CONTRADICTS",
+          "status": "GROUNDED_EXACT",
+          "charStart": 0,
+          "charEnd": 44
+        },
+        {
+          "text": "The 8-Second Myth By LaserMind Team · Published November 12, 2026 !A goldfish swimming in a round glass bowl on a table, with a green blurred background.  The claim and where it comes from You have probably seen it: the average human attention span fell from 12 seconds in 2000 to 8 seconds now, one second less than a goldfish.",
+          "polarity": "CONTRADICTS",
+          "status": "GROUNDED_EXACT",
+          "charStart": 45,
+          "charEnd": 372
+        },
+        {
+          "text": "But the attention-span figure did not come from that research.",
+          "polarity": "SUPPORTS",
+          "status": "GROUNDED_EXACT",
+          "charStart": 845,
+          "charEnd": 907
+        }
+      ]
+    },
+    {
+      "id": "src-6",
+      "url": "https://web.archive.org/web/20151222030021/http:/advertising.microsoft.com/en/WWDocs/User/display/cl/researchreport/31966/en/microsoft-attention-spans-research-report.pdf",
+      "sourceClass": "unfetchable",
+      "publishedAt": null,
+      "quotes": [],
+      "grounded": []
+    },
+    {
+      "id": "src-7",
+      "url": "https://cnet.com/science/goldfish-the-actual-fish-not-the-crackers-may-have-a-better-attention-span-than-humans",
+      "sourceClass": "secondary",
+      "publishedAt": null,
+      "quotes": [
+        {
+          "text": "Goldfish have a better attention span than you, smartphone user A study from Microsoft claims mobile devices have shortened the average human attention span to just eight...SQUIRREL!",
+          "polarity": "SUPPORTS"
+        },
+        {
+          "text": "However, the cute little fishies could be on the path to ruling the world after all, since they apparently are beating us with their superior attention spans.",
+          "polarity": "SUPPORTS"
+        },
+        {
+          "text": "According to a spring 2015 study from Microsoft, the average human attention span has fallen below that of goldfish — and you can blame it on the gadgets we use to watch YouTube videos and play “Crossy Road.” The researchers clocked the average human attention span at just 8 seconds in 2013, falling 4 seconds from the 12-second average in 2000, and putting humans just 1 second below goldfish.",
+          "polarity": "SUPPORTS"
+        }
+      ],
+      "grounded": [
+        {
+          "text": "Goldfish have a better attention span than you, smartphone user A study from Microsoft claims mobile devices have shortened the average human attention span to just eight...SQUIRREL!",
+          "polarity": "SUPPORTS",
+          "status": "GROUNDED_EXACT",
+          "charStart": 0,
+          "charEnd": 182
+        },
+        {
+          "text": "However, the cute little fishies could be on the path to ruling the world after all, since they apparently are beating us with their superior attention spans.",
+          "polarity": "SUPPORTS",
+          "status": "GROUNDED_EXACT",
+          "charStart": 352,
+          "charEnd": 510
+        },
+        {
+          "text": "According to a spring 2015 study from Microsoft, the average human attention span has fallen below that of goldfish — and you can blame it on the gadgets we use to watch YouTube videos and play “Crossy Road.” The researchers clocked the average human attention span at just 8 seconds in 2013, falling 4 seconds from the 12-second average in 2000, and putting humans just 1 second below goldfish.",
+          "polarity": "SUPPORTS",
+          "status": "GROUNDED_EXACT",
+          "charStart": 511,
+          "charEnd": 906
+        }
+      ]
+    },
+    {
+      "id": "src-8",
+      "url": "https://engadget.com/2015-05-17-microsoft-attention-span-study.html",
+      "sourceClass": "secondary",
+      "publishedAt": "2007-11-01",
+      "quotes": [
+        {
+          "text": "Microsoft study shows that tech is shortening your attention span Think the abundance of technology in your life is making it harder to concentrate for long periods?",
+          "polarity": "SUPPORTS"
+        },
+        {
+          "text": "It recently published a study (conducted using both surveys and EEG scans) suggesting that the average attention span has fallen precipitously since the start of the century.",
+          "polarity": "SUPPORTS"
+        },
+        {
+          "text": "While people could focus on a task for 12 seconds back in 2000, that figure dropped to 8 seconds in 2013 — about one second less than a goldfish.",
+          "polarity": "SUPPORTS"
+        }
+      ],
+      "grounded": [
+        {
+          "text": "Microsoft study shows that tech is shortening your attention span Think the abundance of technology in your life is making it harder to concentrate for long periods?",
+          "polarity": "SUPPORTS",
+          "status": "GROUNDED_EXACT",
+          "charStart": 0,
+          "charEnd": 165
+        },
+        {
+          "text": "It recently published a study (conducted using both surveys and EEG scans) suggesting that the average attention span has fallen precipitously since the start of the century.",
+          "polarity": "SUPPORTS",
+          "status": "GROUNDED_EXACT",
+          "charStart": 230,
+          "charEnd": 404
+        },
+        {
+          "text": "While people could focus on a task for 12 seconds back in 2000, that figure dropped to 8 seconds in 2013 — about one second less than a goldfish.",
+          "polarity": "SUPPORTS",
+          "status": "GROUNDED_EXACT",
+          "charStart": 405,
+          "charEnd": 550
+        }
+      ]
+    }
+  ],
+  "collapse": {
+    "clusters": [
+      {
+        "id": "cluster-0",
+        "memberIds": [
+          "src-1"
+        ],
+        "rootId": "src-1",
+        "rootPublishedAt": null,
+        "hasGroundedQuote": true,
+        "eisSup": 1,
+        "eisCon": 1,
+        "eisPrimary": 0,
+        "eisPrimaryCon": 0
+      },
+      {
+        "id": "cluster-1",
+        "memberIds": [
+          "src-2",
+          "src-5",
+          "src-7",
+          "src-8"
+        ],
+        "rootId": "src-8",
+        "rootPublishedAt": "2007-11-01",
+        "hasGroundedQuote": true,
+        "eisSup": 1,
+        "eisCon": 1,
+        "eisPrimary": 0,
+        "eisPrimaryCon": 0
+      },
+      {
+        "id": "cluster-2",
+        "memberIds": [
+          "src-3"
+        ],
+        "rootId": "src-3",
+        "rootPublishedAt": "2022-02-16",
+        "hasGroundedQuote": true,
+        "eisSup": 1,
+        "eisCon": 1,
+        "eisPrimary": 1,
+        "eisPrimaryCon": 1
+      },
+      {
+        "id": "cluster-3",
+        "memberIds": [
+          "src-4"
+        ],
+        "rootId": "src-4",
+        "rootPublishedAt": "2026-05-28",
+        "hasGroundedQuote": true,
+        "eisSup": 1,
+        "eisCon": 0,
+        "eisPrimary": 0,
+        "eisPrimaryCon": 0
+      }
+    ],
+    "eis": 4,
+    "eisSup": 4,
+    "eisCon": 3,
+    "eisPrimary": 1,
+    "eisPrimaryCon": 1,
+    "rawSourceCount": 7,
+    "compressionRatio": "Raw Sources: 7 → Effective Independent Sources: 4"
+  }
+}
