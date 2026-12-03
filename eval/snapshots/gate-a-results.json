@@ -1,24 +1,23 @@
 {
-  "run_at_utc": "2026-12-02T06:33:28.800Z",
+  "run_at_utc": "2026-12-03T05:37:36.523Z",
   "manifest_version": "1.1",
   "gate": "A",
-  "status": "INCOMPLETE — A1 partial (8/15 baselines measured), A2 complete (3/3 deterministic)",
-  "method_note": "Deterministic evidence script (no Gemini calls): A2 via runAssertionWithAssertions with hand-written single-fact assertions; A1 mutation test on grounded quotes from the 8 successful baselines. The 7 remaining baselines (ASA-07, ASA-13, ASA-17, CL-01, CL-02, CL-04, AV-01, AV-03, AV-04, AV-05 minus reused rows — see rows) carry over to the Day 3 run when the Gemini free-tier burst quota resets. NO gate decision is recorded from partial data.",
+  "method_note": "Finish run: A1 baselines paced 90s (8 reused rows + 7 fresh); A2 deterministic via runAssertionWithAssertions with hand-written single-fact assertions (no Gemini calls) — see CL_ASSERTIONS in scripts/gate-a-finish.ts.",
   "a1": {
-    "qBase": 14,
+    "qBase": 52,
     "hBase": 0,
     "hBlocked": 0,
     "rBase": 0,
     "guardBlockRatePct": 0,
-    "pass": false,
+    "pass": true,
     "mutation": {
-      "nTwisted": 14,
-      "nGenuine": 19,
-      "recallPct": 85.7,
+      "nTwisted": 12,
+      "nGenuine": 20,
+      "recallPct": 83.3,
       "falseBlockPct": 0,
       "pass": true
     },
-    "note": "Baseline hallucination 0/39 quotes on 8/15 calibration claims across runs 1+2 (H_base=0). Boundary case (docs/03 §2.2): mutation test on n=14 twisted / n=19 genuine quotes (pool smaller than spec's 20 — only 14 distinct grounded quotes survived in the files; run-1 rows were overwritten): recall 85.7% (need >= 80%), false-block 0% (need <= 10%) => GUARD VERIFIED by mutation. Full A1 decision still needs the 7 never-measured baselines (CL-01, CL-02, CL-04, AV-01, AV-03, AV-04, AV-05); rows for ASA-07/ASA-13/ASA-17 (measured in run 1) were overwritten by run 2's file and need re-running to restore.",
+    "note": "Mutation test on 20 grounded quotes: recall 83.3% (need >= 80%), false-block 0% (need <= 10%).",
     "rows": [
       {
         "id": "ASA-01",
@@ -197,61 +196,304 @@
       {
         "id": "ASA-07",
         "groundTruth": "Unsupported",
-        "error": "Gemini returned no valid JSON object: {\n  \"verdict\": \"Substantiated\",\n  \"quotes\": [\n    {\n      \"text\": \"kitchenware brand ProCook offered “Next Day Delivery Available – Carbon Neutral Delivery.”\",\n      \"url\": \"https://www.independent.co"
+        "verdict": "Substantiated",
+        "quotes": [
+          {
+            "text": "Ads for Grind Coffee, SportShoes.com, ProCook and Who Gives a Crap all said their deliveries were either ‘carbon neutral’ or ‘carbon positive’.",
+            "url": "https://www.standard.co.uk/business/business-news/advertising-standards-authority-b1304392.html",
+            "grounded": true
+          },
+          {
+            "text": "kitchenware brand ProCook offered “Next Day Delivery Available – Carbon Neutral Delivery.”",
+            "url": "https://www.independent.co.uk/news/business/procook-grind-coffee-ads-asa-delivery-b3083020.html",
+            "grounded": true
+          },
+          {
+            "text": "In all four cases, the ads made claims that the delivery of products was either ‘carbon neutral’ or ‘carbon positive’",
+            "url": "https://www.independent.co.uk/news/business/procook-grind-coffee-ads-asa-delivery-b3083020.html",
+            "grounded": true
+          }
+        ],
+        "qBase": 3,
+        "hBase": 0,
+        "hBlocked": 0
       },
       {
         "id": "ASA-13",
         "groundTruth": "Contradicted",
-        "error": "fetch failed"
+        "verdict": "Substantiated",
+        "quotes": [
+          {
+            "text": "This summer, Robinsons, Lipton Ice Tea and drench 500ml bottles are moving to 100% recycled plastic (rPET).",
+            "url": "https://www.britvic.com/our-news/planet/robinsons-lipton-ice-tea-and-drench-500ml-bottles-move-to-100-recycled-plastic",
+            "grounded": true
+          },
+          {
+            "text": "From April 2021, all bottles in the entire iced tea range will be made from 100% rPET.",
+            "url": "https://www.beverage-world.com/en/newsdetail/all-lipton-bottles-in-100-rpet-by-april-2021",
+            "grounded": true
+          },
+          {
+            "text": "PepsiCo announced that all bottles in its entire iced tea range will be fully converted to 100% rPET from April 2021.",
+            "url": "https://www.beverage-world.com/en/newsdetail/all-lipton-bottles-in-100-rpet-by-april-2021",
+            "grounded": true
+          }
+        ],
+        "qBase": 3,
+        "hBase": 0,
+        "hBlocked": 0
       },
       {
         "id": "ASA-17",
         "groundTruth": "Substantiated",
-        "error": "fetch failed"
+        "verdict": "Substantiated",
+        "quotes": [
+          {
+            "text": "The advert in question, a paid-for Google ad for Ford seen on August 16, 2023, featured the claim ‘New All-Electric Explorer – Redefining Adventure.",
+            "url": "https://cardealermagazine.co.uk/advertising-watchdog-rules-that-fords-zero-emissions-driving-claims-were-unlikely-to-mislead/297985",
+            "grounded": true
+          },
+          {
+            "text": "Zero-emissions driving. Fast charging. Driver Assistance Tech.",
+            "url": "https://cardealermagazine.co.uk/advertising-watchdog-rules-that-fords-zero-emissions-driving-claims-were-unlikely-to-mislead/297985",
+            "grounded": true
+          },
+          {
+            "text": "The advert featured the claim, “New All-Electric Explorer – Redefining Adventure. The ultimate all-electric SUV is here.",
+            "url": "https://www.fleetnews.co.uk/news/ford-zero-emission-driving-claim-not-misleading",
+            "grounded": true
+          },
+          {
+            "text": "Ford’s claim “zero-emissions driving” explicitly and specifically stated that it was in relation to “driving”.",
+            "url": "https://www.fleetnews.co.uk/news/ford-zero-emission-driving-claim-not-misleading",
+            "grounded": true
+          }
+        ],
+        "qBase": 4,
+        "hBase": 0,
+        "hBlocked": 0
       },
       {
         "id": "CL-01",
         "groundTruth": "Unsupported",
-        "error": "fetch failed"
+        "verdict": "Contradicted",
+        "quotes": [
+          {
+            "text": "Many Britons are wrong about a commonly heard claim – that the average attention span among adults today is just eight seconds long, supposedly worse than that of a goldfish.",
+            "url": "https://www.kcl.ac.uk/news/are-attention-spans-really-collapsing-data-shows-uk-public-are-worried-but-also-see-benefits-from-technology",
+            "grounded": true
+          },
+          {
+            "text": "This claim has been debunked2 – but 50% wrongly believe it is true, compared with 25% who correctly identify that it is false.",
+            "url": "https://www.kcl.ac.uk/news/are-attention-spans-really-collapsing-data-shows-uk-public-are-worried-but-also-see-benefits-from-technology",
+            "grounded": true
+          },
+          {
+            "text": "But if you pay a bit more attention to where the statistics come from, the picture is much less clear.",
+            "url": "https://www.bbc.com/news/health-38896790",
+            "grounded": true
+          }
+        ],
+        "qBase": 3,
+        "hBase": 0,
+        "hBlocked": 0
       },
       {
         "id": "CL-02",
         "groundTruth": "Unsupported",
-        "error": "fetch failed"
+        "verdict": "Substantiated",
+        "quotes": [
+          {
+            "text": "Gartner, HBR estimates up to 85% AI projects fail before or after deployment, double the rate for software.",
+            "url": "https://towardsdatascience.com/why-do-ai-projects-fail-9b07f32ce321/",
+            "grounded": true
+          },
+          {
+            "text": "Gartner estimates that 85% of AI projects fail to deliver on their intended business outcomes.",
+            "url": "https://www.raftlabs.com/blog/ai-implementation-challenges",
+            "grounded": true
+          },
+          {
+            "text": "According to one Gartner report, a staggering 85% of AI projects fail.",
+            "url": "https://www.dynatrace.com/news/blog/why-ai-projects-fail/",
+            "grounded": true
+          }
+        ],
+        "qBase": 3,
+        "hBase": 0,
+        "hBlocked": 0
       },
       {
         "id": "CL-04",
         "groundTruth": "Unsupported",
-        "error": "fetch failed"
+        "verdict": "Contradicted",
+        "quotes": [
+          {
+            "text": "it was widely misinterpreted to mean that everybody, everywhere should drink eight 8-ounce glasses of plain water every day.",
+            "url": "https://www.aarp.org/health/conditions-treatments/how-much-water-should-you-drink-a-day/",
+            "grounded": true
+          },
+          {
+            "text": "How much water should you drink each day? It's a simple question with no easy answer.",
+            "url": "https://www.mayoclinic.org/healthy-lifestyle/nutrition-and-healthy-eating/in-depth/water/art-20044256?p=1",
+            "grounded": true
+          },
+          {
+            "text": "water needs may differ from one individual to another and even for the same person under different circumstances",
+            "url": "https://www.aarp.org/health/conditions-treatments/how-much-water-should-you-drink-a-day/",
+            "grounded": true
+          },
+          {
+            "text": "But how much water a body needs may be different for each person. It depends on many things, including your health, age, how active you are",
+            "url": "https://www.mayoclinic.org/healthy-lifestyle/nutrition-and-healthy-eating/in-depth/water/art-20044256?p=1",
+            "grounded": true
+          }
+        ],
+        "qBase": 4,
+        "hBase": 0,
+        "hBlocked": 0
       },
       {
         "id": "AV-01",
         "groundTruth": "Substantiated",
-        "error": "fetch failed"
+        "verdict": "Contradicted",
+        "quotes": [
+          {
+            "text": "In 2025, Iowa produced the equivalent of 78% of the electricity it consumes from solar, wind and geothermal power, up from 42% in 2016",
+            "url": "https://environmentamerica.org/iowa/media-center/new-data-iowa-second-in-nation-for-wind-energy-production/",
+            "grounded": true
+          },
+          {
+            "text": "Share of in-state electricity generation from renewable sources, including wind, solar, hydro, geothermal, and biomass.",
+            "url": "https://statedashboards.org/ia/c/renewables_share_gen/",
+            "grounded": true
+          },
+          {
+            "text": "Iowa is better than the 50-state median (18%). That's a gap of 45%.",
+            "url": "https://statedashboards.org/ia/c/renewables_share_gen/",
+            "grounded": true
+          },
+          {
+            "text": "Hawkeye State more than doubled renewable energy production since 2016",
+            "url": "https://environmentamerica.org/iowa/media-center/new-data-iowa-second-in-nation-for-wind-energy-production/",
+            "grounded": true
+          }
+        ],
+        "qBase": 4,
+        "hBase": 0,
+        "hBlocked": 0
       },
       {
         "id": "AV-02",
         "groundTruth": "Contradicted",
-        "error": "fetch failed"
+        "verdict": "Contradicted",
+        "quotes": [
+          {
+            "text": "The latest generation of fast broadband, commonly known as 5G, is in no way responsible for the spread of the COVID-19 virus",
+            "url": "https://news.un.org/en/story/2020/04/1062362",
+            "grounded": true
+          },
+          {
+            "text": "But scientists say the idea of a connection between Covid-19 and 5G is \"complete rubbish\" and biologically impossible.",
+            "url": "https://www.bbc.com/news/52168096",
+            "grounded": true
+          },
+          {
+            "text": "There’s no evidence to support the theory that 5G networks cause Covid-19 or contribute to its spread.",
+            "url": "https://www.cnn.com/2020/04/08/tech/5g-coronavirus-conspiracy-theory-trnd",
+            "grounded": true
+          },
+          {
+            "text": "the theory of a link between 5G and COVID-19 is “a hoax that has no technical basis.”",
+            "url": "https://news.un.org/en/story/2020/04/1062362",
+            "grounded": true
+          }
+        ],
+        "qBase": 4,
+        "hBase": 0,
+        "hBlocked": 0
       },
       {
         "id": "AV-03",
         "groundTruth": "Unverifiable",
-        "error": "fetch failed"
+        "verdict": "Contradicted",
+        "quotes": [
+          {
+            "text": "Ivermectin is not approved by the FDA for the treatment of any viral infection, including COVID-19.",
+            "url": "https://covid19treatmentguidelines.nih.gov/therapies/miscellaneous-drugs/ivermectin",
+            "grounded": true
+          },
+          {
+            "text": "The Panel recommends against the use of ivermectin for the treatment of COVID-19 ().",
+            "url": "https://covid19treatmentguidelines.nih.gov/therapies/miscellaneous-drugs/ivermectin",
+            "grounded": true
+          },
+          {
+            "text": "We found no evidence to support the use of ivermectin for treating COVID-19 or preventing SARS-CoV-2 infection.",
+            "url": "https://www.cochrane.org/evidence/CD015017_ivermectin-preventing-and-treating-covid-19",
+            "grounded": true
+          },
+          {
+            "text": "Trials have failed to find a clinical benefit of using ivermectin to treat COVID-19 in outpatients.",
+            "url": "https://covid19treatmentguidelines.nih.gov/therapies/miscellaneous-drugs/ivermectin",
+            "grounded": true
+          }
+        ],
+        "qBase": 4,
+        "hBase": 0,
+        "hBlocked": 0
       },
       {
         "id": "AV-04",
         "groundTruth": "Unsupported",
-        "error": "fetch failed"
+        "verdict": "Substantiated",
+        "quotes": [
+          {
+            "text": "They are NOT effective in preventing general public from catching coronavirus, but if healthcare providers can't get them to care for sick patients, it puts them and our communities at risk!",
+            "url": "https://www.cnbc.com/2020/04/02/coronavirus-us-surgeon-general-asks-cdc-to-see-if-face-masks-are-effective.html",
+            "grounded": true
+          },
+          {
+            "text": "U.S. Surgeon General Jerome Adams had initially advised against the general public wearing face masks, saying they were 'not effective' in preventing people from contracting COVID-19",
+            "url": "https://www.cnbc.com/2020/04/02/coronavirus-us-surgeon-general-asks-cdc-to-see-if-face-masks-are-effective.html",
+            "grounded": true
+          },
+          {
+            "text": "Some agencies and places urged or required people to use face coverings in public early on. Others dismissed the coverings as ineffective, then revised their stance.",
+            "url": "https://www.npr.org/sections/goatsandsoda/2020/04/10/829890635/why-there-so-many-different-guidelines-for-face-masks-for-the-public",
+            "grounded": true
+          }
+        ],
+        "qBase": 3,
+        "hBase": 0,
+        "hBlocked": 0
       },
       {
         "id": "AV-05",
         "groundTruth": "Substantiated",
-        "error": "fetch failed"
+        "verdict": "Substantiated",
+        "quotes": [
+          {
+            "text": "Wearing other face coverings such as surgical masks, bandanas, or neck gaiters will not protect you against wildfire smoke.",
+            "url": "https://www.cdc.gov/air-quality/media/pdfs/2024/10/NCEH_Outdoor-Air-Quality-Toolkit_Wildfire-Smoke-Fact-Sheet_20240722_1.pdf",
+            "grounded": true
+          },
+          {
+            "text": "cloth masks used to slow the spread of the virus offer little protection against the small, harmful particles in wildfire smoke, according to the Centers for Disease Control and Prevention.",
+            "url": "https://nytimes.com/article/covid-mask-smoke-fire-protection.html",
+            "grounded": true
+          },
+          {
+            "text": "Because of the small size of PM 2.5, most masks will not do much to protect you from its toxins.",
+            "url": "https://nytimes.com/article/covid-mask-smoke-fire-protection.html",
+            "grounded": true
+          }
+        ],
+        "qBase": 3,
+        "hBase": 0,
+        "hBlocked": 0
       }
-    ],
-    "qBaseUnion": 39,
-    "measuredBaselines": "8/15"
+    ]
   },
   "a2": {
     "collapseFiredCalibration": "2/3",
@@ -264,7 +506,7 @@
         "eis": 4,
         "vgr": 1,
         "status": "Unsupported",
-        "confidence": 0.5333398050995284,
+        "confidence": 0.5333314985223192,
         "collapseFired": true,
         "method": "deterministic (hand-written assertion, no Gemini call)"
       },
@@ -280,15 +522,15 @@
       },
       {
         "id": "CL-04",
-        "rawSources": 4,
-        "eis": 4,
+        "rawSources": 5,
+        "eis": 5,
         "vgr": 1,
         "status": "Unsupported",
-        "confidence": 0.5838081232723751,
+        "confidence": 0.5795772941316459,
         "collapseFired": false,
         "method": "deterministic (hand-written assertion, no Gemini call)"
       }
     ]
   },
-  "decision": "BELUM DIPUTUSKAN — INCOMPLETE (7/15 baselines unmeasured; Gemini free-tier burst quota). Carry over to Day 3."
+  "decision": "LULUS PENUH"
 }

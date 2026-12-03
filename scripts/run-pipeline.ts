@@ -1,7 +1,8 @@
-// CLI runner — pipeline Tahap 1-2b+4 for one claim (Day 2).
+// CLI runner — full 5-stage pipeline (Hari 3).
 // Usage:
 //   npx tsx scripts/run-pipeline.ts --claim "<text>" [--out eval/snapshots/<name>.json]
 //   npx tsx scripts/run-pipeline.ts --manifest-id CL-01 [--out ...]
+//   [--skeptic none|nemotron|gemini] [--no-arbiter]
 // Only calibration_split ids are allowed (holdout stays sealed, docs/03 §1).
 // Prints summary only — never prints keys.
 
@@ -9,7 +10,11 @@ import { readFileSync, writeFileSync, existsSync } from "node:fs";
 import { join } from "node:path";
 import { GeminiClient } from "../src/lib/providers/gemini";
 import { KeenableClient } from "../src/lib/providers/keenable";
-import { runAssertion } from "../src/lib/pipeline/run-assertion";
+import { NemotronSkeptic } from "../src/lib/providers/nemotron";
+import {
+  runClaimFull,
+  type SkepticMode,
+} from "../src/lib/pipeline/run-claim";
 
 function loadEnv(): void {
   const path = join(process.cwd(), ".env.local");
@@ -56,21 +61,36 @@ async function main(): Promise<void> {
 
   const gemini = new GeminiClient(process.env.GEMINI_API_KEY!);
   const keenable = new KeenableClient(process.env.KEENABLE_API_KEY!);
-  const result = await runAssertion(claim, { gemini, keenable });
+  const skepticArg = (arg("--skeptic") ?? "nemotron") as SkepticMode;
+  if (!["none", "nemotron", "gemini"].includes(skepticArg)) {
+    throw new Error(`--skeptic must be none|nemotron|gemini, got ${skepticArg}`);
+  }
+  const nemotron =
+    skepticArg === "nemotron"
+      ? new NemotronSkeptic(process.env.NVIDIA_API_KEY!)
+      : undefined;
+  const result = await runClaimFull(
+    claim,
+    { gemini, keenable, nemotron },
+    { skeptic: skepticArg, runArbiter: !process.argv.includes("--no-arbiter") },
+  );
 
   const summary = {
     claim: result.claim,
-    assertion: result.assertion?.text ?? null,
-    status: result.score?.status ?? null,
-    confidence: result.score?.confidence ?? null,
-    pSup: result.score?.pSup ?? null,
+    assertions: result.assertions.map((a) => a.text),
+    status: result.status,
+    confidence: result.confidence,
+    pSup: result.pSup,
     eis: result.eis,
     rawSources: result.rawSourceCount,
     vgr: Number(result.vgr.toFixed(3)),
     hallucinatedBlocked: result.hallucinatedBlocked,
-    leakageFilteredL1: result.leakageFilteredL1,
-    leakageFilteredL2: result.leakageFilteredL2,
-    reasons: result.score?.reasons ?? [],
+    arbiterViolationsBlocked: result.arbiterViolationsBlocked,
+    arbiterNarrative: result.arbiter?.narrative ?? null,
+    skepticMode: result.skepticMode,
+    skepticFailed: result.skepticFailed,
+    stageFailed: result.stageFailed,
+    reasons: result.reasons,
   };
   console.log(JSON.stringify(summary, null, 2));
 
@@ -81,15 +101,23 @@ async function main(): Promise<void> {
       manifest_id: manifestId ?? null,
       gemini_model: gemini.modelId,
       ...summary,
-      sources: result.sources.map((s) => ({
-        id: s.id,
-        url: s.url,
-        sourceClass: s.sourceClass,
-        publishedAt: s.publishedAt,
-        quotes: s.quotes,
-        grounded: result.groundedBySource[s.id] ?? [],
+      perAssertion: result.perAssertion.map((r) => ({
+        assertion: r.assertion?.text ?? null,
+        status: r.score?.status ?? null,
+        confidence: r.score?.confidence ?? null,
+        eis: r.eis,
+        rawSources: r.rawSourceCount,
+        vgr: Number(r.vgr.toFixed(3)),
+        sources: r.sources.map((s) => ({
+          id: s.id,
+          url: s.url,
+          sourceClass: s.sourceClass,
+          publishedAt: s.publishedAt,
+          quotes: s.quotes,
+          grounded: r.groundedBySource[s.id] ?? [],
+        })),
+        collapse: r.collapse,
       })),
-      collapse: result.collapse,
     };
     writeFileSync(join(process.cwd(), out), JSON.stringify(payload, null, 2));
     console.log(`[run-pipeline] snapshot saved: ${out}`);

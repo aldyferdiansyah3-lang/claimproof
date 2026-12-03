@@ -1,6 +1,11 @@
 // Unit tests — Echo-Chamber Collapse (spec 02 §4).
 import { describe, it, expect } from "vitest";
-import { collapseSources, type CollapsibleSource } from "../collapse";
+import {
+  collapseSources,
+  toCollapsible,
+  type CollapsibleSource,
+} from "../collapse";
+import type { EvidenceSource, GroundedQuote } from "../types";
 
 function src(
   id: string,
@@ -97,5 +102,39 @@ describe("collapseSources", () => {
     expect(out.eisCon).toBe(1);
     expect(out.eisPrimary).toBe(1);
     expect(out.eisPrimaryCon).toBe(1);
+  });
+});
+
+describe("toCollapsible (Hari 3 fix)", () => {
+  it("drops BLOCKED_HALLUCINATED quotes so they never create EIS", () => {
+    const evidence: EvidenceSource[] = [
+      {
+        id: "src-1",
+        url: "https://example.com/hallucinated",
+        canonicalUrl: "https://example.com/hallucinated",
+        publishedAt: null,
+        sourceClass: "secondary",
+        markdown: "Unrelated page text with no matching quote.",
+        outboundRoots: [],
+        quotes: [{ text: ECHO_QUOTE, polarity: "SUPPORTS" }],
+      },
+    ];
+    const groundedBySource = new Map<string, GroundedQuote[]>([
+      [
+        "src-1",
+        [
+          {
+            text: ECHO_QUOTE,
+            polarity: "SUPPORTS",
+            status: "BLOCKED_HALLUCINATED",
+          },
+        ],
+      ],
+    ]);
+    const collapsible = toCollapsible(evidence, groundedBySource);
+    expect(collapsible[0].groundedQuotes).toHaveLength(0);
+    const out = collapseSources(collapsible);
+    expect(out.eis).toBe(0);
+    expect(out.clusters[0].hasGroundedQuote).toBe(false);
   });
 });

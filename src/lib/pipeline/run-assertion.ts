@@ -19,6 +19,110 @@ import type { SearchProvider } from "../providers/types";
 import { decomposeClaim, type AtomicAssertion } from "./decomposer";
 import { researchAssertion } from "./researcher";
 
+export interface ScoredEvidence {
+  collapse: CollapseResult;
+  score: ScorerOutput;
+  vgr: number;
+  rawSourceCount: number;
+  eis: number;
+}
+
+/**
+ * Shared deterministic core (Tahap 2b + Tahap 4) used by runAssertion,
+ * the Skeptic stage (re-score after merging counter-evidence) and the
+ * full claim runner (snapshot replay). Grounding + collapse + scorer are
+ * pure code — same inputs always give the same verdict. Thresholds are
+ * SCORER_V1 frozen values; this helper never changes them.
+ */
+export function scoreGroundedEvidence(
+  sources: EvidenceSource[],
+  groundedBySource: Map<string, GroundedQuote[]>,
+  opts: {
+    stageFailed: boolean;
+    isSubjective: boolean;
+    requiresPrivateData: boolean;
+    nFetched: number;
+  },
+): ScoredEvidence {
+  let totalClaimed = 0;
+  let totalGrounded = 0;
+  for (const s of sources) {
+    const quotes = groundedBySource.get(s.id) ?? [];
+    totalClaimed += quotes.length;
+    totalGrounded += quotes.filter(
+      (q) => q.status !== "BLOCKED_HALLUCINATED",
+    ).length;
+  }
+  const vgr = verbatimGroundingRate(totalClaimed, totalGrounded);
+
+  // Echo-Chamber Collapse (tau frozen v1.0).
+  const collapse = collapseSources(
+    toCollapsible(sources, groundedBySource),
+    SCORER_V1.tau,
+  );
+
+  // Scorer inputs from the collapse (spec 02 §1.2).
+  const byId = new Map(sources.map((s) => [s.id, s]));
+  let wSup = 0;
+  let wCon = 0;
+  let recencySum = 0;
+  let recencyCount = 0;
+  for (const c of collapse.clusters) {
+    if (!c.hasGroundedQuote) continue;
+    const root = byId.get(c.rootId);
+    const w = sourceWeight(root?.sourceClass ?? "secondary");
+    const r = recencyFactor(c.rootPublishedAt);
+    if (c.eisSup > 0) wSup += w * r;
+    if (c.eisCon > 0) wCon += w * r;
+    recencySum += r;
+    recencyCount++;
+  }
+  const meanRecency = recencyCount > 0 ? recencySum / recencyCount : 0;
+  const psr = collapse.eis > 0 ? collapse.eisPrimary / collapse.eis : 0;
+
+  const score = scoreAssertion({
+    eis: collapse.eis,
+    eisSup: collapse.eisSup,
+    eisCon: collapse.eisCon,
+    eisPrimary: collapse.eisPrimary,
+    eisPrimaryCon: collapse.eisPrimaryCon,
+    psr,
+    vgr,
+    wSup,
+    wCon,
+    stageFailed: opts.stageFailed,
+    isSubjective: opts.isSubjective,
+    requiresPrivateData: opts.requiresPrivateData,
+    nFetched: opts.nFetched,
+    meanRecency,
+  });
+
+  return {
+    collapse,
+    score,
+    vgr,
+    rawSourceCount: collapse.rawSourceCount,
+    eis: collapse.eis,
+  };
+}
+
+/** Ground every claimed quote of every source (Tahap 2b, Verbatim Guard). */
+export function groundAllSources(
+  sources: EvidenceSource[],
+): {
+  groundedBySource: Map<string, GroundedQuote[]>;
+  hallucinatedBlocked: number;
+} {
+  const groundedBySource = new Map<string, GroundedQuote[]>();
+  let hallucinatedBlocked = 0;
+  for (const s of sources) {
+    const r = groundSourceQuotes(s.quotes, s.markdown);
+    groundedBySource.set(s.id, r.groundedQuotes);
+    hallucinatedBlocked += r.blockedCount;
+  }
+  return { groundedBySource, hallucinatedBlocked };
+}
+
 export interface AssertionRunResult {
   claim: string;
   assertion: AtomicAssertion | null;
@@ -91,61 +195,14 @@ export async function runAssertionWithAssertions(
   }
 
   const research = await researchAssertion(factual, keenable);
-
-  // Verbatim Span Grounding over every claimed quote.
-  const groundedBySource = new Map<string, GroundedQuote[]>();
-  let totalClaimed = 0;
-  let totalGrounded = 0;
-  let hallucinatedBlocked = 0;
-  for (const s of research.sources) {
-    const r = groundSourceQuotes(s.quotes, s.markdown);
-    groundedBySource.set(s.id, r.groundedQuotes);
-    totalClaimed += r.claimed;
-    totalGrounded += r.groundedCount;
-    hallucinatedBlocked += r.blockedCount;
-  }
-  const vgr = verbatimGroundingRate(totalClaimed, totalGrounded);
-
-  // Echo-Chamber Collapse (tau frozen v1.0).
-  const collapse = collapseSources(
-    toCollapsible(research.sources, groundedBySource),
-    SCORER_V1.tau,
+  const { groundedBySource, hallucinatedBlocked } = groundAllSources(
+    research.sources,
   );
-
-  // Scorer inputs from the collapse (spec 02 §1.2).
-  const byId = new Map(research.sources.map((s) => [s.id, s]));
-  let wSup = 0;
-  let wCon = 0;
-  let recencySum = 0;
-  let recencyCount = 0;
-  for (const c of collapse.clusters) {
-    if (!c.hasGroundedQuote) continue;
-    const root = byId.get(c.rootId);
-    const w = sourceWeight(root?.sourceClass ?? "secondary");
-    const r = recencyFactor(c.rootPublishedAt);
-    if (c.eisSup > 0) wSup += w * r;
-    if (c.eisCon > 0) wCon += w * r;
-    recencySum += r;
-    recencyCount++;
-  }
-  const meanRecency = recencyCount > 0 ? recencySum / recencyCount : 0;
-  const psr = collapse.eis > 0 ? collapse.eisPrimary / collapse.eis : 0;
-
-  const score = scoreAssertion({
-    eis: collapse.eis,
-    eisSup: collapse.eisSup,
-    eisCon: collapse.eisCon,
-    eisPrimary: collapse.eisPrimary,
-    eisPrimaryCon: collapse.eisPrimaryCon,
-    psr,
-    vgr,
-    wSup,
-    wCon,
+  const scored = scoreGroundedEvidence(research.sources, groundedBySource, {
     stageFailed: false,
     isSubjective: false,
     requiresPrivateData: factual.requires_private_data,
     nFetched: research.nFetched,
-    meanRecency,
   });
 
   return {
@@ -153,11 +210,11 @@ export async function runAssertionWithAssertions(
     assertion: factual,
     sources: research.sources,
     groundedBySource: Object.fromEntries(groundedBySource),
-    collapse,
-    score,
-    vgr,
-    rawSourceCount: collapse.rawSourceCount,
-    eis: collapse.eis,
+    collapse: scored.collapse,
+    score: scored.score,
+    vgr: scored.vgr,
+    rawSourceCount: scored.rawSourceCount,
+    eis: scored.eis,
     hallucinatedBlocked,
     leakageFilteredL1: research.leakageFilteredL1,
     leakageFilteredL2: research.leakageFilteredL2,

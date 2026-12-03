@@ -137,7 +137,11 @@ function extractQuoteCandidates(
       numericTokens.some((n) => lower.includes(n));
     const keywordHits = keywords.filter((k) => lower.includes(k)).length;
     if (!hasNumber && keywordHits < 2) continue;
-    if (hasNumber && keywordHits < 1 && numericTokens.length > 0) continue;
+    // Hari 3 fix: a quote must share >= 1 keyword with the assertion.
+    // Previously, assertions without numbers admitted zero-keyword
+    // sentences, letting irrelevant sentences in as SUPPORTS quotes that
+    // could cancel a genuine primary contradiction in the scorer.
+    if (hasNumber && keywordHits < 1) continue;
     seen.add(clean);
     out.push({
       text: clean,

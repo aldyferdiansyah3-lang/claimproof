@@ -56,7 +56,11 @@ export interface CollapsibleSource {
   groundedQuotes: GroundedQuote[];
 }
 
-/** Build collapsible inputs from evidence sources + their grounded quotes. */
+/** Build collapsible inputs from evidence sources + their grounded quotes.
+ * Only quotes that actually passed Verbatim Span Grounding enter the
+ * collapse: a BLOCKED_HALLUCINATED quote must never create an EIS cluster
+ * or merge clusters on hallucinated text (fixed Hari 3 — Day-2 wiring
+ * passed groundSourceQuotes' full list through unfiltered). */
 export function toCollapsible(
   sources: EvidenceSource[],
   groundedBySource: Map<string, GroundedQuote[]>,
@@ -69,7 +73,9 @@ export function toCollapsible(
       publishedAt: s.publishedAt,
       sourceClass: s.sourceClass,
       outboundRoots: (s.outboundRoots || []).map(canonicalizeUrl),
-      groundedQuotes: groundedBySource.get(s.id) ?? [],
+      groundedQuotes: (groundedBySource.get(s.id) ?? []).filter(
+        (q) => q.status !== "BLOCKED_HALLUCINATED",
+      ),
     }));
 }
 

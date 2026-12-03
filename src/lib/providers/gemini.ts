@@ -61,7 +61,12 @@ export class GeminiClient {
           generationConfig: {
             responseMimeType: "application/json",
             temperature: 0.1,
-            maxOutputTokens: 4096,
+            // Hari 3: 4096 -> 16384. gemini-3-flash-preview is a reasoning
+            // model: hidden thinking consumes the SAME output budget, so a
+            // 4096 budget truncated baseline replies mid-JSON
+            // (finishReason MAX_TOKENS, 3 Des 2026: ASA-07/13/17 + CL-01
+            // all failed to parse). Same disease as Nemotron (AGENTS.md).
+            maxOutputTokens: 16384,
           },
         }),
         // No hung connections: a stalled call fails fast and hits the retry path.
@@ -72,11 +77,19 @@ export class GeminiClient {
       throw new Error(`Gemini ${this.modelId} ${res.status}: ${(await res.text()).slice(0, 300)}`);
     }
     const data = (await res.json()) as {
-      candidates?: { content?: { parts?: { text?: string }[] } }[];
+      candidates?: {
+        content?: { parts?: { text?: string }[] };
+        finishReason?: string;
+      }[];
     };
     let text = "";
     for (const c of data.candidates ?? []) {
       for (const p of c.content?.parts ?? []) text += p.text ?? "";
+    }
+    if (data.candidates?.[0]?.finishReason === "MAX_TOKENS") {
+      throw new Error(
+        `Gemini ${this.modelId} MAX_TOKENS: reply truncated mid-JSON (${text.length} chars received)`,
+      );
     }
     return text;
   }
