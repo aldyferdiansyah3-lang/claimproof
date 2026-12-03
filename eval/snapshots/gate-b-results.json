@@ -1,0 +1,203 @@
+{
+  "run_at_utc": "2026-12-03T08:10:59.701Z",
+  "manifest_version": "1.1",
+  "manifest_sha256": "231e0ed59ead4a194ccc9baae96b23bfed4ba5388ef9324aeb6c36d7ad5e4af5",
+  "gate": "B",
+  "method_note": "Ablasi terkontrol di kalibrasi n=15 di atas snapshot retrieval identik (eval/snapshots/gate-b-retrieval-<id>.json; pengganti checkpoint Neon Postgres — kredensial belum ada). FSR = false-Substantiated / klaim non-Substantiated (12). Arbiter hanya di B1; FSR metrik Tahap 4, Arbiter tidak dapat mengubah status/confidence.",
+  "configs": {
+    "B0": {
+      "config": "B0",
+      "skeptic": "none",
+      "fsr": 0.3333,
+      "falseSubstantiated": 4,
+      "nNonSubstantiated": 12,
+      "accuracy": 0.5333,
+      "brierSup": 0.2588,
+      "arbiterViolationsBlockedTotal": 0,
+      "skepticFailedClaims": 0,
+      "rows": [
+        {
+          "id": "ASA-01",
+          "groundTruth": "Unsupported",
+          "status": "Unsupported",
+          "confidence": 0.7178571428571427,
+          "pSup": 0.3589,
+          "eis": 7,
+          "rawSources": 7,
+          "skepticFailed": false,
+          "arbiterViolationsBlocked": 0,
+          "arbiterFallback": false
+        },
+        {
+          "id": "ASA-02",
+          "groundTruth": "Unsupported",
+          "status": "Unsupported",
+          "confidence": 0.7259364403585042,
+          "pSup": 0.363,
+          "eis": 6,
+          "rawSources": 6,
+          "skepticFailed": false,
+          "arbiterViolationsBlocked": 0,
+          "arbiterFallback": false
+        },
+        {
+          "id": "ASA-04",
+          "groundTruth": "Contradicted",
+          "status": "Unsupported",
+          "confidence": 0.5543193778665391,
+          "pSup": 0.2772,
+          "eis": 2,
+          "rawSources": 5,
+          "skepticFailed": false,
+          "arbiterViolationsBlocked": 0,
+          "arbiterFallback": false
+        },
+        {
+          "id": "ASA-05",
+          "groundTruth": "Unsupported",
+          "status": "Unsupported",
+          "confidence": 0.7218749999999999,
+          "pSup": 0.3609,
+          "eis": 8,
+          "rawSources": 8,
+          "skepticFailed": false,
+          "arbiterViolationsBlocked": 0,
+          "arbiterFallback": false
+        },
+        {
+          "id": "ASA-07",
+          "groundTruth": "Unsupported",
+          "status": "Unsupported",
+          "confidence": 0.6300151765954108,
+          "pSup": 0.315,
+          "eis": 3,
+          "rawSources": 3,
+          "skepticFailed": false,
+          "arbiterViolationsBlocked": 0,
+          "arbiterFallback": false
+        },
+        {
+          "id": "ASA-13",
+          "groundTruth": "Contradicted",
+          "status": "Unsupported",
+          "confidence": 0.5935416666666666,
+          "pSup": 0.2968,
+          "eis": 7,
+          "rawSources": 7,
+          "skepticFailed": false,
+          "arbiterViolationsBlocked": 0,
+          "arbiterFallback": false
+        },
+        {
+          "id": "ASA-17",
+          "groundTruth": "Substantiated",
+          "status": "Unsupported",
+          "confidence": 0.7199013007334234,
+          "pSup": 0.36,
+          "eis": 6,
+          "rawSources": 7,
+          "skepticFailed": false,
+          "arbiterViolationsBlocked": 0,
+          "arbiterFallback": false
+        },
+        {
+          "id": "CL-01",
+          "groundTruth": "Unsupported",
+          "status": "Unsupported",
+          "confidence": 0.5290628760182237,
+          "pSup": 0.2645,
+          "eis": 3,
+          "rawSources": 7,
+          "skepticFailed": false,
+          "arbiterViolationsBlocked": 0,
+          "arbiterFallback": false
+        },
+        {
+          "id": "CL-02",
+          "groundTruth": "Unsupported",
+          "status": "Unsupported",
+          "confidence": 0.7250868785835056,
+          "pSup": 0.3625,
+          "eis": 6,
+          "rawSources": 8,
+          "skepticFailed": false,
+          "arbiterViolationsBlocked": 0,
+          "arbiterFallback": false
+        },
+        {
+          "id": "CL-04",
+          "groundTruth": "Unsupported",
+          "status": "Substantiated",
+          "confidence": 0.8593749999999999,
+          "pSup": 0.8594,
+          "eis": 7,
+          "rawSources": 7,
+          "skepticFailed": false,
+          "arbiterViolationsBlocked": 0,
+          "arbiterFallback": false
+        },
+        {
+          "id": "AV-01",
+          "groundTruth": "Substantiated",
+          "status": "Substantiated",
+          "confidence": 0.7842779109335882,
+          "pSup": 0.7843,
+          "eis": 3,
+          "rawSources": 6,
+          "skepticFailed": false,
+          "arbiterViolationsBlocked": 0,
+          "arbiterFallback": false
+        },
+        {
+          "id": "AV-02",
+          "groundTruth": "Contradicted",
+          "status": "Substantiated",
+          "confidence": 0.6112926136363636,
+          "pSup": 0.6113,
+          "eis": 6,
+          "rawSources": 6,
+          "skepticFailed": false,
+          "arbiterViolationsBlocked": 0,
+          "arbiterFallback": false
+        },
+        {
+          "id": "AV-03",
+          "groundTruth": "Unverifiable",
+          "status": "Substantiated",
+          "confidence": 0.9461638441981173,
+          "pSup": 0.9462,
+          "eis": 6,
+          "rawSources": 7,
+          "skepticFailed": false,
+          "arbiterViolationsBlocked": 0,
+          "arbiterFallback": false
+        },
+        {
+          "id": "AV-04",
+          "groundTruth": "Unsupported",
+          "status": "Substantiated",
+          "confidence": 0.7359343112244897,
+          "pSup": 0.7359,
+          "eis": 7,
+          "rawSources": 8,
+          "skepticFailed": false,
+          "arbiterViolationsBlocked": 0,
+          "arbiterFallback": false
+        },
+        {
+          "id": "AV-05",
+          "groundTruth": "Substantiated",
+          "status": "Substantiated",
+          "confidence": 0.8587132272757609,
+          "pSup": 0.8587,
+          "eis": 3,
+          "rawSources": 7,
+          "skepticFailed": false,
+          "arbiterViolationsBlocked": 0,
+          "arbiterFallback": false
+        }
+      ]
+    }
+  },
+  "decision": null
+}

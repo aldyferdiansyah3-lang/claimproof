@@ -117,4 +117,24 @@ describe("runArbiter", () => {
     expect(out.violationsBlocked).toBe(0);
     expect(out.narrative).toBe(templateNarrative(input()));
   });
+
+  it("prompts with full-precision confidence so the echo can validate (no false violation)", async () => {
+    // Regression: the prompt used to render 0.720 while the validator
+    // demanded 0.71953125, so every attempt counted as a violation.
+    const long = { ...input(), confidence: 0.71953125 };
+    let capturedPrompt = "";
+    const gemini = {
+      modelId: "mock",
+      generateJson: async (prompt: string) => {
+        capturedPrompt = prompt;
+        return { narrative: "Thin evidence.", status: "Unsupported", confidence: 0.71953125 };
+      },
+    } as unknown as GeminiClient;
+    const out = await runArbiter(long, gemini);
+    expect(capturedPrompt).toContain("0.71953125");
+    expect(capturedPrompt).not.toContain("0.720");
+    expect(out.usedFallback).toBe(false);
+    expect(out.violationsBlocked).toBe(0);
+    expect(out.attempts).toBe(1);
+  });
 });

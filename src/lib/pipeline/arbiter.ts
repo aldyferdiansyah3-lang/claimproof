@@ -73,8 +73,12 @@ function renderPrompt(input: ArbiterInput): string {
   const evidence = input.groundedEvidence
     .map((e) => `- [${e.sourceClass}] (${e.polarity}) "${e.text}" — ${e.url}`)
     .join("\n");
+  // Hari 3 fix: render confidence at FULL precision. The validator requires
+  // an exact echo (tolerance 0.00); rendering 0.720 while validating
+  // 0.71953125 made every Arbiter attempt a systematic false violation
+  // (B1 ASA-01/02: 3/3 violations, template fallback on all claims).
   const confStr =
-    input.confidence === null ? "null" : input.confidence.toFixed(3);
+    input.confidence === null ? "null" : String(input.confidence);
   return ARBITER_PROMPT.replaceAll("{{CLAIM}}", input.claim)
     .replaceAll("{{STATUS}}", input.status)
     .replaceAll("{{CONFIDENCE}}", confStr)
