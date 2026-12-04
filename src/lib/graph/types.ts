@@ -120,3 +120,29 @@ export const SCORER_V1 = {
   recencyFloor: 0.5,
   recencyUnknownPenalty: 0.75,
 } as const;
+
+/**
+ * The three calibratable thresholds (docs/02 §6.1). The grid search
+ * (scripts/calibrate.ts) varies ONLY these; every other SCORER_V1 value
+ * is frozen permanently. Production scoring defaults to SCORER_V1_CAL
+ * once the Kalibrasi Lock fills it in (docs/03 §4); SCORER_V1 stays as
+ * the auditable pre-calibration reference.
+ */
+export interface ScorerParams {
+  tau: number;
+  vgrThreshold: number;
+  contradictionRatio: number;
+}
+
+/** Calibrated scorer (Kalibrasi Lock, Hari 4) — filled by scripts/calibrate.ts.
+ * Winner run_id calibrate-2026-12-04: grid 150 kombinasi di kalibrasi n=15
+ * (snapshot pasca-polaritas v2-negasi), objektif leksikografis min FSR ->
+ * min Brier -> maks akurasi -> maks echo -> min L1 ke prior v1.0.
+ * FSR 2/12 (16,7%), Acc 53,3%, Brier 0,1858, echo 2/3. Hanya rho_con yang
+ * bergerak dari v1.0 (0,30 -> 0,25); tau dan theta_VGR tetap di prior.
+ * JANGAN ubah nilai ini tanpa run kalibrasi baru + entri Log Keputusan. */
+export const SCORER_V1_CAL: ScorerParams = {
+  tau: 0.5,
+  vgrThreshold: 0.8,
+  contradictionRatio: 0.25,
+};

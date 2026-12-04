@@ -1,0 +1,186 @@
+{
+  "manifestId": "AV-01",
+  "claim": "Forty percent of Iowa’s energy resources are from renewables.",
+  "runAtUtc": "2026-12-04T05:09:06.823Z",
+  "assertions": [
+    {
+      "text": "Forty percent of Iowa’s energy resources are from renewables.",
+      "is_subjective": false,
+      "requires_private_data": false,
+      "search_queries": [
+        "Iowa renewable energy percentage of total energy resources",
+        "EIA Iowa state energy profile renewable share",
+        "Iowa energy mix statistics renewables"
+      ]
+    }
+  ],
+  "researchByAssertion": [
+    {
+      "assertionIndex": 0,
+      "sources": [
+        {
+          "id": "src-1",
+          "url": "https://eia.gov/states/IA/how-to",
+          "canonicalUrl": "https://eia.gov/states/IA/how-to",
+          "publishedAt": null,
+          "sourceClass": "primary",
+          "markdown": "# State Energy Portal features highlights video\n\n# Put EIA’s state data right on your site!\n\n Want to publish any of our graphics (chart, tables, infographics) on your website that will be update automatically when we update? We’re making it easy for you to put any of our charts/graphs/tables/widgets on your website.\n\n## Graphs/tables\n\n# Embed ranking widget\n\nIowa\n\n# Embed infographic widget\n\n#### Copy and paste the following HTML into your web page:\n\n <iframe id=\"eia_widget\" style=\"width:100%;height:500px\" src=\"https://www.eia.gov/states/iframe/infographic?state=IA\" ></iframe>\n\nNote: modify the width and height style to size the visualization on your web page.\n\nNotes, Sources, and Related Links\n\n# Iowa\n\n## End-use energy consumption 2024, estimates\n\n---\n\n## End-use consumption by source, excluding losses\n\n### 1,279.3 trillion British thermal units\n (percent of total for all sources)\n\n- #### Coal\n\n 39.3\n (3.0%)\n- #### Natural\ngas\n\n 395.8\n (30.4%)\n- #### Petroleum\n\n 425.2\n (32.6%)\n- #### Renewable\nenergy\n\n 256.3\n (19.7%)\n- #### Electricity\n\n 187.4\n (14.4%)\n\n---\n\n## Electric power sector consumption by source\n\n### 363.7 trillion British thermal units\n (percent of total for all sources)\n\n- #### Coal\n\n 141.4\n (38.4%)\n- #### Natural\ngas\n\n 67.6\n (18.4%)\n- #### Petroleum\n\n 0.8\n (0.2%)\n- #### Renewable\nenergy\n\n 158.4\n (43.0%)\n- #### Nuclear\npower\n\n 0.0\n (0.0%)\n\n## Electricity flows\n\n### trillion British thermal units\n\n- #### Net interstate outflows of electricity\n\n 57.0\n\n#### Net international imports of electricity\n\n 0.0\n\n---\n\n## End-use consumption by sector, excluding losses\n\n### 1,279.3 trillion British thermal units\n (percent of total for all sectors)\n\n- #### Commercial\n\n 105.7\n (8.3%)\n- #### Industrial\n\n 742.6\n (58.1%)\n- #### Residential\n\n 130.6\n (10.2%)\n- #### Transportation\n\n 300.4\n (23.5%)\n\nIowa\n\n# Embed state outline\n\nIowa\n\n### LICENSES AND SOURCE CODE\n\n The visualization makes use of an EIA visualization JavaScript library, several free open source JavaScript libraries, a commercial open source JavaScript library, and EIA's data service. When embedding a visualization via the above code (an IFRAME to an eia.gov hosted web page), your use of these libraries is covered by EIA's licenses.\n\n The EIA visualization libary's source code is available on [github.com/eiagov](https://github.com/eiagov). Users are invited to fork the code and submit improvements and new features.",
+          "outboundRoots": [
+            "https://github.com/eiagov",
+            "https://eia.gov/states/iframe/infographic?state=IA"
+          ],
+          "quotes": [
+            {
+              "text": "State Energy Portal features highlights video  Put EIA’s state data right on your site!",
+              "polarity": "SUPPORTS"
+            },
+            {
+              "text": "Graphs/tables  Embed ranking widget Iowa  Embed infographic widget  Copy and paste the following HTML into your web page: <iframe id=\"eiawidget\" style=\"width:100%;height:500px\" src=\"https://www.eia.gov/states/iframe/infographic?state=IA\" ></iframe> Note: modify the width and height style to size the visualization on your web page.",
+              "polarity": "SUPPORTS"
+            }
+          ]
+        },
+        {
+          "id": "src-2",
+          "url": "https://eia.gov/state/seds/sep_prod/pdf/P5b.pdf",
+          "canonicalUrl": "https://eia.gov/state/seds/sep_prod/pdf/P5b.pdf",
+          "publishedAt": null,
+          "sourceClass": "primary",
+          "markdown": "U.S. Energy Information Administration | State Energy Data System 2024:  Production 9\nTable P5B.  Primary energy production estimates, renewable and total energy, in trillion Btu, ranked by state, 2024\nRank\nState State State State State\nUnited States 2,875.2 United States 2,444.2 United States 3,587.0 United States 8,906.4 United States e\n103,447.5\n1 Iowa 641.8 Georgia 231.5 Texas 585.0 Iowa 825.5 Texas 28,288.2\n2 Nebraska 278.8 Alabama 179.5 California 483.4 Texas 789.0 Pennsylvania 9,911.3\n3 Illinois 233.2 Louisiana 128.6 Washington 242.4 California 750.3 New Mexico 8,522.8\n4 Minnesota 195.6 Virginia 128.1 Iowa 159.8 Illinois 359.8 West Virginia 6,302.0\n5 Indiana 194.9 Florida 114.5 New York 144.5 Washington 356.7 Wyoming 5,195.5\n6 South Dakota 186.5 North Carolina 111.4 Oklahoma 136.8 Nebraska 329.5 North Dakota 4,630.5\n7 California 155.7 California 111.2 Oregon 136.5 Minnesota 310.3 Louisiana 4,317.9\n8 Louisiana 131.0 South Carolina 107.6 Florida 117.0 Indiana 281.4 Oklahoma 4,256.9\n9 Texas 116.4 Pennsylvania 100.8 Illinois 104.9 Georgia 275.4 Colorado 3,634.3\n10 North Dakota 101.8 Michigan 100.0 Kansas 103.7 Louisiana 269.8 Ohio 3,012.0\n11 Ohio 93.3 Washington 91.4 Colorado 90.6 South Dakota 250.0 Illinois 2,172.4\n12 Kansas 91.3 Texas 87.5 Arizona 85.9 Florida 231.9 California 1,708.7\n13 Wisconsin 86.3 Wisconsin 82.3 Nevada 71.9 New York 226.9 Alaska 1,319.6\n14 Missouri 68.3 Arkansas 75.0 New Mexico 70.2 Alabama 219.8 Alabama 1,142.8\n15 Michigan 46.7 New York 74.5 Minnesota 63.9 Oregon 204.4 Utah 925.5\n16 Tennessee 26.1 Oregon 63.7 North Carolina 63.0 Kansas 200.3 Iowa 825.5\n17 Washington 22.9 Maine 63.4 South Dakota 59.9 Michigan 197.7 Virginia 797.8\n18 Pennsylvania 22.9 Mississippi 55.4 North Dakota 58.4 Wisconsin 194.4 Georgia 776.5\n19 Colorado 20.2 Minnesota 50.8 Montana 53.3 Oklahoma 191.7 Montana 762.0\n20 Wyoming 19.3 Ohio 49.5 Indiana 53.1 North Carolina 174.6 Indiana 748.6\n21 Montana 17.0 Tennessee 48.4 Michigan 51.1 Ohio 173.1 Kentucky 726.7\n22 Oklahoma 15.8 Oklahoma 39.1 Idaho 47.8 Virginia 162.4 South Carolina 690.2\n23 New Mexico 13.1 Indiana 33.4 Nebraska 46.7 North Dakota 160.9 Arkansas 643.7\n24 Kentucky 12.0 Massachusetts 32.8 Georgia 44.0 Pennsylvania 154.1 North Carolina 627.3\n25 New York 7.8 Kentucky 32.2 Wyoming 36.4 South Carolina 128.7 Kansas 594.7\n26 Alabama 7.2 Iowa 23.9 Tennessee 34.8 Colorado 119.2 Michigan 566.7\n27 Arkansas 6.5 Idaho 23.6 Virginia 34.1 Missouri 113.4 Florida 540.8\n28 Idaho 4.9 New Hampshire 22.9 Alabama 33.1 Tennessee 109.3 New York 519.9\n29 Oregon 4.2 Connecticut 22.8 Pennsylvania 30.4 Arkansas 102.8 Washington 460.8\n30 Connecticut 4.0 Illinois 21.7 Ohio 30.3 Arizona 95.6 Tennessee 449.1\n31 Mississippi 2.6 New Jersey 20.2 Missouri 30.3 New Mexico 89.8 Arizona 434.0\n32 New Hampshire 0.8 Missouri 14.8 Utah 29.1 Maine 88.4 Minnesota 434.0\n33 Hawaii 0.8 Maryland 13.6 Massachusetts 25.8 Montana 77.6 Nebraska 400.8\n34 Florida 0.5 Vermont 11.6 Wisconsin 25.8 Idaho 76.2 New Jersey 328.6\n35 North Carolina 0.2 Arizona 9.7 Maine 25.0 Nevada 75.3 Wisconsin 300.3\n36 Virginia 0.1 Colorado 8.4 Arkansas 21.3 Mississippi 66.1 Mississippi 294.4\n37 Massachusetts 0.1 Montana 7.4 South Carolina 21.1 Kentucky 62.5 South Dakota 255.1\n38 Maine 0.1 West Virginia 7.0 New Jersey 19.3 Massachusetts 58.8 Missouri 227.0\n39 New Mexico 6.6 Kentucky 18.3 Wyoming 57.4 Maryland 216.9\n40 Utah 5.3 Maryland 17.5 New Jersey 39.6 Connecticut 211.9\n41 Kansas 5.3 Hawaii 13.3 Connecticut 35.7 Oregon 204.5\n42 Rhode Island 4.2 West Virginia 12.4 Utah 34.4 New Hampshire 132.5\n43 Nebraska 4.0 Louisiana 10.2 New Hampshire 31.4 Maine 88.4\n44 Hawaii 3.8 Connecticut 8.9 Maryland 31.1 Idaho 77.5\n45 South Dakota 3.6 Mississippi 8.0 West Virginia 19.4 Nevada 76.3\n46 Nevada 3.4 New Hampshire 7.7 Vermont 18.8 Massachusetts 58.8\n47 Alaska 3.3 Vermont 7.3 Hawaii 17.9 Vermont 18.8\n48 Wyoming 1.7 Alaska 6.6 Alaska 9.9 Hawaii 17.9\n49 Delaware 1.2 Rhode Island 3.7 Rhode Island 7.9 Rhode Island 7.9\n50 District of Col. 0.9 Delaware 1.7 Delaware 2.9 Delaware 2.9\n51 North Dakota 0.7 District of Col. 1.0 District of Col. 1.9 District of Col. 1.9\na\n Biodiesel, fuel ethanol, and renewable diesel. For the production of d\nConsumption of noncombustible renewable energy, including\nbiodiesel and fuel ethanol, equal to the Btu input of biomass feedstock geothermal, hydroelectric power, solar, and wind energy.\n(such as corn for ethanol and soy for biodiesel).\ne\n  U.S. total includes federal offshore production of crude oil and\nb\n U.S. total includes other biofuels not allocated to the states. natural gas not allocated to the states.\nc\n Wood energy production and biomass waste energy consumption. (s) = Less than 0.05 trillion Btu.\nNote: Totals may not equal sum of components due to independent rounding.\nData source: U.S. Energy Information Administration, State Energy Data System. See technical notes.\nhttps://www.eia.gov/state/seds/\nTrillion\n Btu\nTrillion\nBtu\nTrillion\nBtu\nTrillion\nBtu\nTrillion\nBtu\nRenewable energy\nTotal primary energy b\nBiofuels a, b\nWood and waste c\nOther d\nTotal renewable energy b",
+          "outboundRoots": [
+            "https://eia.gov/state/seds"
+          ],
+          "quotes": [
+            {
+              "text": "Energy Information Administration | State Energy Data System 2024: Production 9 Table P5B.",
+              "polarity": "SUPPORTS"
+            },
+            {
+              "text": "For the production of d Consumption of noncombustible renewable energy, including biodiesel and fuel ethanol, equal to the Btu input of biomass feedstock geothermal, hydroelectric power, solar, and wind energy.",
+              "polarity": "SUPPORTS"
+            },
+            {
+              "text": "c Wood energy production and biomass waste energy consumption.",
+              "polarity": "SUPPORTS"
+            }
+          ]
+        },
+        {
+          "id": "src-3",
+          "url": "https://en.wikipedia.org/wiki/List%20of%20U.S.%20states%20by%20electricity%20production%20from%20renewable%20sources",
+          "canonicalUrl": "https://en.wikipedia.org/wiki/List%20of%20U.S.%20states%20by%20electricity%20production%20from%20renewable%20sources",
+          "publishedAt": null,
+          "sourceClass": "unfetchable",
+          "markdown": "",
+          "outboundRoots": [],
+          "quotes": []
+        },
+        {
+          "id": "src-4",
+          "url": "https://eia.gov/state/seds/data.php?incfile=/state/seds/sep_sum/html/rank_use_renew.html&sid=US",
+          "canonicalUrl": "https://eia.gov/state/seds/data.php?incfile=/state/seds/sep_sum/html/rank_use_renew.html&sid=US",
+          "publishedAt": null,
+          "sourceClass": "primary",
+          "markdown": "**The page does not exist for .**\n\nTo view this page, please select a state:\n\n**The page does not exist for .**\n\nTo view this page, please select a state:\n\n**The page does not exist for .**\n\nTo view this page, please select a state or territory:\n\n**The page does not exist for .**\n\nWould you like to go to the overview page instead?\n\nSkip to sub-navigation\n\n##\n\nTable C13. Renewable energy consumption estimates by source, ranked by state, 2024\n\n| Rank | Biomass a | | Geothermal | | Hydroelectric power b | | Solar c | | Wind | |\n| State | Trillion Btu | State | Trillion Btu | State | Trillion Btu | State | Trillion Btu | State | Trillion Btu | |\n|---|---|---|---|---|---|---|---|---|---|---|\n| 1 | California | 690.1 | California | 38.0 | Washington | 207.2 | California | 291.5 | Texas | 424.0 |\n| 2 | Iowa | 280.6 | Nevada | 14.8 | California | 100.5 | Texas | 155.9 | Iowa | 151.1 |\n| 3 | Texas | 259.2 | Florida | 10.1 | New York | 95.3 | Florida | 106.3 | Oklahoma | 129.5 |\n| 4 | Georgia | 254.2 | Michigan | 5.2 | Oregon | 91.9 | Arizona | 58.8 | Kansas | 101.7 |\n| 5 | Alabama | 202.4 | Indiana | 4.6 | Montana | 31.5 | Nevada | 50.5 | Illinois | 85.0 |\n| 6 | Florida | 189.4 | Ohio | 3.4 | Idaho | 31.2 | North Carolina | 43.8 | Colorado | 60.1 |\n| 7 | Minnesota | 163.5 | Kentucky | 2.7 | Tennessee | 30.4 | Georgia | 33.6 | California | 53.4 |\n| 8 | Virginia | 158.1 | Texas | 2.5 | Alabama | 28.5 | Virginia | 28.0 | New Mexico | 51.6 |\n| 9 | Michigan | 157.7 | Utah | 2.3 | Arizona | 18.1 | New York | 27.4 | Minnesota | 50.4 |\n| 10 | Illinois | 155.5 | Pennsylvania | 2.2 | North Carolina | 16.5 | Colorado | 24.1 | North Dakota | 50.4 |\n| 11 | Pennsylvania | 150.9 | Illinois | 2.0 | South Dakota | 15.7 | Utah | 21.6 | South Dakota | 41.2 |\n| 12 | Louisiana | 143.7 | South Dakota | 1.9 | Kentucky | 14.0 | Massachusetts | 21.4 | Nebraska | 40.6 |\n| 13 | Washington | 141.5 | Louisiana | 1.8 | Arkansas | 10.7 | New Jersey | 18.8 | Indiana | 35.2 |\n| 14 | Wisconsin | 141.2 | Idaho | 1.8 | Georgia | 10.0 | Illinois | 17.6 | Michigan | 33.6 |\n| 15 | Indiana | 135.4 | Oregon | 1.8 | Maine | 9.7 | New Mexico | 17.6 | Oregon | 32.5 |\n| 16 | New York | 135.2 | Virginia | 1.7 | Pennsylvania | 9.3 | Ohio | 15.7 | Wyoming | 30.7 |\n| 17 | Ohio | 132.2 | Iowa | 1.3 | South Carolina | 8.2 | South Carolina | 12.2 | Washington | 30.2 |\n| 18 | North Carolina | 127.9 | Nebraska | 1.2 | Wisconsin | 7.1 | Indiana | 12.0 | Missouri | 23.2 |\n| 19 | South Carolina | 126.4 | New York | 1.2 | North Dakota | 7.0 | Wisconsin | 11.3 | New York | 20.6 |\n| 20 | Nebraska | 121.9 | Washington | 1.1 | Maryland | 6.3 | Oregon | 10.3 | Montana | 19.8 |\n| 21 | Oregon | 118.2 | Minnesota | 1.1 | Alaska | 5.9 | Hawaii | 9.8 | Pennsylvania | 11.1 |\n| 22 | Tennessee | 88.8 | North Dakota | 1.0 | Colorado | 5.7 | Arkansas | 9.8 | Idaho | 10.3 |\n| 23 | South Dakota | 81.2 | Kansas | 1.0 | Nevada | 5.5 | Minnesota | 9.4 | Ohio | 9.6 |\n| 24 | Arkansas | 78.8 | North Carolina | 1.0 | Oklahoma | 5.4 | Maryland | 8.7 | Arizona | 8.7 |\n| 25 | Maine | 69.7 | Mississippi | 1.0 | New Hampshire | 4.8 | Michigan | 8.0 | Maine | 8.3 |\n| 26 | Mississippi | 63.0 | Hawaii | 0.9 | West Virginia | 4.6 | Pennsylvania | 7.8 | West Virginia | 6.8 |\n| 27 | Missouri | 61.0 | Massachusetts | 0.9 | Vermont | 4.4 | Connecticut | 7.6 | Wisconsin | 6.8 |\n| 28 | Oklahoma | 59.3 | Arkansas | 0.8 | Michigan | 4.3 | Maine | 6.8 | Utah | 2.6 |\n| 29 | Massachusetts | 56.9 | Colorado | 0.8 | Virginia | 4.3 | Mississippi | 5.9 | Hawaii | 2.3 |\n| 30 | Kentucky | 56.5 | Wyoming | 0.7 | Nebraska | 4.0 | Louisiana | 5.3 | Maryland | 1.9 |\n| 31 | New Jersey | 55.1 | South Carolina | 0.6 | Iowa | 3.5 | Alabama | 4.4 | North Carolina | 1.8 |\n| 32 | Kansas | 48.3 | Wisconsin | 0.6 | Missouri | 3.5 | Idaho | 4.4 | New Hampshire | 1.5 |\n| 33 | Connecticut | 41.5 | Maryland | 0.6 | Wyoming | 3.5 | Tennessee | 4.1 | Vermont | 1.2 |\n| 34 | Maryland | 36.6 | New Jersey | 0.5 | Louisiana | 3.0 | Iowa | 3.9 | Mississippi | 1.2 |\n| 35 | Arizona | 36.5 | New Mexico | 0.5 | Massachusetts | 3.0 | Washington | 3.8 | Nevada | 1.1 |\n| 36 | Colorado | 35.0 | Delaware | 0.4 | Minnesota | 3.0 | Missouri | 3.3 | Rhode Island | 0.6 |\n| 37 | North Dakota | 34.8 | Missouri | 0.4 | Texas | 2.7 | Rhode Island | 3.0 | Massachusetts | 0.6 |\n| 38 | Idaho | 31.1 | Arizona | 0.3 | Utah | 2.6 | Oklahoma | 1.9 | Alaska | 0.4 |\n| 39 | New Hampshire | 29.6 | Montana | 0.3 | Ohio | 1.6 | Vermont | 1.7 | Virginia | 0.2 |\n| 40 | New Mexico | 16.2 | Georgia | 0.3 | Indiana | 1.3 | Montana | 1.6 | New Jersey | 0.1 |\n| 41 | Utah | 15.1 | Tennessee | 0.2 | Connecticut | 1.3 | Kentucky | 1.6 | Tennessee | (s) |\n| 42 | West Virginia | 14.9 | Alaska | 0.2 | Florida | 0.6 | Wyoming | 1.6 | Connecticut | (s) |\n| 43 | Vermont | 14.2 | Alabama | 0.1 | New Mexico | 0.5 | New Hampshire | 1.3 | Delaware | (s) |\n| 44 | Nevada | 13.9 | Maine | 0.1 | Hawaii | 0.3 | Delaware | 1.3 | Alabama | 0.0 |\n| 45 | Montana | 11.4 | Rhode Island | 0.1 | Illinois | 0.3 | South Dakota | 1.2 | Arkansas | 0.0 |\n| 46 | Rhode Island | 10.0 | West Virginia | (s) | Kansas | 0.1 | Kansas | 1.0 | District of Columbia | 0.0 |\n| 47 | Hawaii | 8.0 | New Hampshire | (s) | New Jersey | (s) | District of Columbia | 1.0 | Florida | 0.0 |\n| 48 | Delaware | 5.9 | Vermont | (s) | Rhode Island | (s) | West Virginia | 0.9 | Georgia | 0.0 |\n| 49 | Wyoming | 4.4 | Oklahoma | (s) | Delaware | 0.0 | Nebraska | 0.9 | Kentucky | 0.0 |\n| 50 | Alaska | 3.3 | District of Columbia | (s) | District of Columbia | 0.0 | Alaska | 0.1 | Louisiana | 0.0 |\n| 51 | District of Columbia | 1.9 | Connecticut | (s) | Mississippi | 0.0 | North Dakota | (s) | South Carolina | 0.0 |\n| | | | | | | | | | | |\n| | United States | 5,111.6 | United States | 116.1 | United States | 828.8 | United States | 1,100.2 | United States | 1,541.9 |\n\nFootnotes:\n\na Includes wood, biomass waste, biodiesel, fuel ethanol, renewable diesel, and losses and co-products from biofuel production. U.S. total includes other biofuels not allocated to the states.\n\nb Conventional hydroelectric power.\n\nc Solar thermal and photovoltaic energy.\n\n Where shown, (s) = Value less than 0.05 trillion Btu.\n\n Web page: All data are available at [https://www.eia.gov/state/seds/seds-data-complete.php.](https://www.eia.gov/state/seds/seds-data-complete.php)\n\n Data source: U.S. Energy Information Administration, State Energy Data System. See technical notes. [https://www.eia.gov/state/seds/](https://www.eia.gov/state/seds/)",
+          "outboundRoots": [
+            "https://eia.gov/state/seds/seds-data-complete.php",
+            "https://eia.gov/state/seds",
+            "https://eia.gov/state/seds/seds-data-complete.php.](https://www.eia.gov/state/seds/seds-data-complete.php",
+            "https://eia.gov/state/seds/](https://www.eia.gov/state/seds"
+          ],
+          "quotes": [
+            {
+              "text": "c Solar thermal and photovoltaic energy.",
+              "polarity": "SUPPORTS"
+            },
+            {
+              "text": "Energy Information Administration, State Energy Data System.",
+              "polarity": "SUPPORTS"
+            }
+          ]
+        },
+        {
+          "id": "src-5",
+          "url": "https://eia.gov/electricity/annual/html/epa_02_10.html",
+          "canonicalUrl": "https://eia.gov/electricity/annual/html/epa_02_10.html",
+          "publishedAt": null,
+          "sourceClass": "primary",
+          "markdown": "| | Residential | | Commercial | | Industrial | | Transportation | | All Sectors | |\n| Census Division and State | Year 2025 | Year 2024 | Year 2025 | Year 2024 | Year 2025 | Year 2024 | Year 2025 | Year 2024 | Year 2025 | Year 2024 |\n|---|---|---|---|---|---|---|---|---|---|---|\n| New England | 28.84 | 27.68 | 22.51 | 20.55 | 17.50 | 16.28 | 13.21 | 12.99 | 24.56 | 23.03 |\n| Connecticut | 29.31 | 28.75 | 22.92 | 21.21 | 18.43 | 17.12 | 18.36 | 17.77 | 25.56 | 24.37 |\n| Maine | 27.69 | 24.29 | 20.86 | 18.22 | 14.88 | 12.46 | -- | -- | 22.52 | 19.66 |\n| Massachusetts | 30.41 | 29.35 | 23.10 | 20.90 | 19.04 | 18.19 | 9.43 | 9.22 | 25.50 | 23.94 |\n| New Hampshire | 24.53 | 23.40 | 20.11 | 19.40 | 16.82 | 16.21 | -- | -- | 21.58 | 20.60 |\n| Rhode Island | 29.48 | 28.65 | 23.40 | 21.09 | 21.40 | 19.70 | 23.30 | 21.53 | 25.79 | 24.15 |\n| Vermont | 22.79 | 21.90 | 19.78 | 18.89 | 12.23 | 11.58 | -- | -- | 19.26 | 18.41 |\n| Middle Atlantic | 22.67 | 20.63 | 17.56 | 15.69 | 9.86 | 8.52 | 15.30 | 13.67 | 18.04 | 16.11 |\n| New Jersey | 22.48 | 19.34 | 16.53 | 14.64 | 13.79 | 11.93 | 11.92 | 11.11 | 18.72 | 16.29 |\n| New York | 26.39 | 24.43 | 20.97 | 18.77 | 9.87 | 9.17 | 16.87 | 14.70 | 21.62 | 19.66 |\n| Pennsylvania | 19.29 | 17.77 | 12.42 | 11.03 | 9.34 | 7.87 | 9.32 | 9.96 | 14.10 | 12.51 |\n| East North Central | 17.62 | 16.48 | 12.99 | 12.13 | 8.82 | 8.08 | 9.15 | 7.99 | 13.18 | 12.22 |\n| Illinois | 17.67 | 15.87 | 13.10 | 11.81 | 9.63 | 8.83 | 8.86 | 7.76 | 13.56 | 12.21 |\n| Indiana | 15.96 | 14.77 | 13.70 | 12.44 | 8.66 | 8.15 | 13.76 | 12.31 | 12.36 | 11.38 |\n| Michigan | 20.03 | 19.30 | 14.48 | 14.01 | 8.51 | 8.26 | 13.67 | 14.09 | 14.70 | 14.16 |\n| Ohio | 16.90 | 15.99 | 11.58 | 10.66 | 8.39 | 7.10 | 9.73 | 7.32 | 12.37 | 11.29 |\n| Wisconsin | 18.08 | 17.18 | 13.06 | 12.63 | 8.94 | 8.54 | 17.87 | 18.36 | 13.34 | 12.72 |\n| West North Central | 13.83 | 13.47 | 10.43 | 10.25 | 8.00 | 7.72 | 11.74 | 10.98 | 10.82 | 10.52 |\n| Iowa | 13.62 | 13.40 | 10.84 | 10.22 | 7.15 | 6.80 | -- | -- | 9.66 | 9.34 |\n| Kansas | 14.44 | 14.15 | 11.19 | 11.19 | 8.04 | 7.73 | -- | -- | 11.42 | 11.21 |\n| Minnesota | 15.83 | 15.45 | 12.35 | 12.15 | 9.31 | 9.15 | 12.65 | 12.71 | 12.70 | 12.35 |\n| Missouri | 13.30 | 12.91 | 10.46 | 10.26 | 8.25 | 7.87 | 11.23 | 9.94 | 11.41 | 11.06 |\n| Nebraska | 12.05 | 11.53 | 8.50 | 8.39 | 8.05 | 7.66 | -- | -- | 9.37 | 9.07 |\n| North Dakota | 11.82 | 11.51 | 7.36 | 7.19 | 7.59 | 7.25 | -- | -- | 8.22 | 7.93 |\n| South Dakota | 13.32 | 12.86 | 10.61 | 10.55 | 8.65 | 8.28 | -- | -- | 11.20 | 10.87 |\n| South Atlantic | 15.32 | 14.51 | 11.39 | 10.69 | 8.22 | 7.76 | 10.74 | 10.02 | 12.65 | 11.92 |\n| Delaware | 17.15 | 16.57 | 12.68 | 12.20 | 9.62 | 8.49 | -- | -- | 14.21 | 13.56 |\n| District of Columbia | 21.92 | 17.71 | 20.43 | 17.07 | 14.82 | 10.80 | 10.08 | 9.66 | 20.34 | 16.88 |\n| Florida | 15.21 | 14.14 | 11.53 | 10.99 | 8.91 | 8.50 | 10.93 | 10.87 | 13.37 | 12.53 |\n| Georgia | 14.74 | 14.08 | 11.53 | 10.87 | 7.88 | 7.21 | 7.88 | 7.64 | 12.06 | 11.40 |\n| Maryland | 19.53 | 17.86 | 14.72 | 12.96 | 12.52 | 10.01 | 13.42 | 11.55 | 16.84 | 15.04 |\n| North Carolina | 14.00 | 14.13 | 10.22 | 10.56 | 7.79 | 7.77 | 9.80 | 10.28 | 11.52 | 11.65 |\n| South Carolina | 15.12 | 14.23 | 11.18 | 10.64 | 7.26 | 6.84 | -- | -- | 11.59 | 10.90 |\n| Virginia | 15.28 | 14.41 | 9.95 | 8.72 | 9.49 | 8.99 | 9.38 | 9.25 | 11.61 | 10.62 |\n| West Virginia | 15.39 | 15.07 | 11.73 | 11.62 | 8.11 | 7.81 | -- | -- | 11.38 | 11.05 |\n| East South Central | 14.09 | 13.40 | 13.09 | 12.36 | 7.12 | 6.72 | -- | -- | 11.59 | 10.99 |\n| Alabama | 16.09 | 15.18 | 14.60 | 13.64 | 7.73 | 7.25 | -- | -- | 12.63 | 11.90 |\n| Kentucky | 13.13 | 12.79 | 11.75 | 11.50 | 6.78 | 6.50 | -- | -- | 10.43 | 10.07 |\n| Mississippi | 14.03 | 13.39 | 13.20 | 12.32 | 7.28 | 6.81 | -- | -- | 11.61 | 10.93 |\n| Tennessee | 13.22 | 12.42 | 12.87 | 12.05 | 6.59 | 6.21 | -- | -- | 11.54 | 10.90 |\n| West South Central | 14.61 | 14.04 | 9.00 | 8.88 | 6.34 | 6.05 | 7.20 | 7.76 | 9.85 | 9.58 |\n| Arkansas | 12.87 | 12.32 | 10.76 | 10.24 | 6.69 | 6.61 | 13.20 | 13.23 | 9.85 | 9.59 |\n| Louisiana | 12.52 | 11.73 | 11.19 | 10.46 | 6.18 | 5.61 | 11.15 | 11.54 | 9.48 | 8.80 |\n| Oklahoma | 13.21 | 12.24 | 9.09 | 8.92 | 6.14 | 5.84 | -- | -- | 9.52 | 9.09 |\n| Texas | 15.40 | 14.94 | 8.56 | 8.55 | 6.35 | 6.12 | 3.81 | 4.35 | 9.97 | 9.79 |\n| Mountain | 14.35 | 14.12 | 11.24 | 11.03 | 7.88 | 7.70 | 12.50 | 10.61 | 11.41 | 11.23 |\n| Arizona | 15.26 | 14.91 | 12.45 | 12.23 | 8.05 | 7.90 | 11.07 | 10.95 | 12.95 | 12.74 |\n| Colorado | 15.69 | 14.92 | 12.37 | 11.71 | 9.02 | 8.62 | 12.87 | 9.66 | 12.67 | 12.07 |\n| Idaho | 11.83 | 11.52 | 9.29 | 9.17 | 7.88 | 7.69 | -- | -- | 9.72 | 9.51 |\n| Montana | 12.99 | 12.66 | 11.88 | 11.87 | 7.03 | 7.59 | -- | -- | 10.90 | 10.83 |\n| Nevada | 13.26 | 15.00 | 9.21 | 10.19 | 8.09 | 8.64 | 9.19 | 10.66 | 10.30 | 11.47 |\n| New Mexico | 14.85 | 14.20 | 11.01 | 10.54 | 5.85 | 5.43 | -- | -- | 9.45 | 9.18 |\n| Utah | 13.02 | 12.22 | 10.06 | 9.39 | 8.45 | 7.86 | 12.64 | 12.07 | 10.67 | 9.97 |\n| Wyoming | 13.37 | 12.47 | 9.53 | 9.27 | 8.65 | 7.96 | -- | -- | 9.74 | 9.14 |\n| Pacific Contiguous | 24.28 | 24.23 | 20.56 | 20.36 | 15.40 | 15.38 | 16.40 | 16.10 | 20.94 | 20.79 |\n| California | 31.35 | 31.97 | 26.16 | 25.54 | 20.96 | 21.53 | 17.09 | 16.79 | 27.03 | 27.04 |\n| Oregon | 15.46 | 14.70 | 9.80 | 10.11 | 8.20 | 8.05 | 13.72 | 12.54 | 11.29 | 11.11 |\n| Washington | 13.17 | 11.90 | 10.97 | 9.99 | 7.00 | 6.61 | 12.24 | 11.64 | 11.12 | 10.13 |\n| Pacific Noncontiguous | 34.34 | 34.95 | 29.62 | 30.22 | 28.17 | 29.93 | -- | -- | 30.64 | 31.62 |\n| Alaska | 26.11 | 24.82 | 22.35 | 21.57 | 19.86 | 19.31 | -- | -- | 23.03 | 22.17 |\n| Hawaii | 40.40 | 42.86 | 36.31 | 38.18 | 31.45 | 34.13 | -- | -- | 35.65 | 38.00 |\n| U.S. Total | 17.23 | 16.48 | 13.37 | 12.75 | 8.51 | 8.13 | 13.87 | 12.75 | 13.56 | 12.94 |",
+          "outboundRoots": [],
+          "quotes": []
+        },
+        {
+          "id": "src-6",
+          "url": "http://eia.gov/beta/state?sid=IA",
+          "canonicalUrl": "https://eia.gov/beta/state?sid=IA",
+          "publishedAt": null,
+          "sourceClass": "unfetchable",
+          "markdown": "",
+          "outboundRoots": [],
+          "quotes": []
+        },
+        {
+          "id": "src-7",
+          "url": "https://eia.gov/state/seds/sep_fuel/html/pdf/fuel_re.pdf",
+          "canonicalUrl": "https://eia.gov/state/seds/sep_fuel/html/pdf/fuel_re.pdf",
+          "publishedAt": null,
+          "sourceClass": "primary",
+          "markdown": "U.S. Energy Information Administration | State Energy Data System 2024:  Updates by energy source\nTable F47:  Total renewable energy consumption estimates, 2024\nState\nResidential Commercial Industrial Transportation a Electric power Total a\nTrillion Btu\nAlabama 3.9 1.1 164.7 32.5 33.3 235.5\nAlaska 2.4 1.7 0.2 0.0 5.6 9.9\nArizona 21.5 5.5 2.7 25.9 66.8 122.5\nArkansas 7.8 2.0 55.2 16.2 18.9 100.1\nCalifornia 112.3 39.0 52.6 567.1 402.5 1,173.5\nColorado 11.2 3.3 9.6 17.8 83.7 125.5\nConnecticut 15.9 3.9 4.7 14.0 11.8 50.3\nDelaware 1.5 0.4 0.3 4.5 0.8 7.6\nDist. of Col. 0.6 1.2 (s) 0.9 0.1 2.9\nFlorida 49.5 13.9 65.7 84.3 93.0 306.4\nGeorgia 6.0 2.0 176.5 45.7 67.9 298.1\nHawaii 5.6 4.9 0.4 4.0 6.4 21.3\nIdaho 6.2 2.2 18.6 5.4 46.4 78.9\nIllinois 15.6 5.0 89.7 50.5 99.5 260.3\nIndiana 11.8 6.9 91.7 29.7 48.5 188.5\nIowa 5.3 3.4 248.9 24.5 158.4 440.4\nKansas 3.2 1.5 31.0 13.6 102.7 152.1\nKentucky 6.6 2.0 28.0 21.9 16.2 74.8\nLouisiana 2.5 1.3 118.3 23.3 8.4 153.9\nMaine 9.4 5.0 34.7 6.1 39.5 94.7\nMaryland 9.8 2.7 1.2 22.2 18.1 54.0\nMassachusetts 15.9 19.2 5.1 23.3 19.2 82.7\nMichigan 32.2 7.9 66.1 39.3 63.4 208.8\nMinnesota 16.3 5.4 97.4 39.6 68.6 227.4\nMississippi 1.4 1.1 43.8 17.7 7.0 71.0\nMissouri 9.9 4.0 19.5 29.9 28.0 91.3\nMontana 5.2 1.2 1.8 3.9 52.7 64.7\nNebraska 2.2 1.3 109.4 9.6 46.1 168.6\nNevada 9.7 2.1 1.1 10.0 62.8 85.8\nNew Hampshire 9.0 2.5 3.4 6.5 15.9 37.3\nNew Jersey 14.9 14.0 1.9 33.8 9.9 74.4\nNew Mexico 7.7 1.7 0.5 9.3 67.2 86.4\nNew York 34.1 31.1 28.9 49.2 136.5 279.8\nNorth Carolina 10.0 3.1 64.8 46.6 66.4 190.9\nNorth Dakota 0.9 0.6 29.4 5.0 57.4 93.2\nOhio 26.8 6.9 57.0 45.4 26.5 162.5\nOklahoma 6.5 2.8 30.9 19.6 136.3 196.2\nOregon 15.0 4.2 44.3 52.1 139.2 254.7\nPennsylvania 31.2 11.6 56.3 42.4 39.9 181.3\nRhode Island 4.3 0.9 0.3 3.6 4.7 13.7\nSouth Carolina 3.5 1.1 91.0 26.4 25.5 147.5\nSouth Dakota 2.2 1.3 74.4 5.2 58.0 141.1\nTennessee 4.9 1.5 49.1 32.9 35.1 123.6\nTexas 24.0 5.8 89.2 155.7 569.5 844.3\nUtah 6.4 2.0 1.0 9.4 25.3 44.2\nVermont 5.0 1.4 0.3 2.5 12.2 21.5\nVirginia 23.0 13.7 62.6 38.7 54.3 192.2\nWashington 13.4 3.8 72.8 49.0 244.9 383.9\nWest Virginia 4.9 1.0 3.0 7.8 10.6 27.3\nWisconsin 17.3 4.3 83.0 24.8 37.6 167.0\nWyoming 1.5 0.8 0.3 2.6 35.6 40.8\nUnited States 667.9 267.2 2,383.2 1,895.3 3,485.0 8,698.6\na U.S. total includes other biofuels not allocated to the states.\nWhere shown, (s) = Physical unit value less than 0.5 or Btu value less than 0.05.\nNotes: · Total renewable energy includes biodiesel, fuel ethanol, geothermal energy, hydroelectric\npower, renewable diesel, solar energy, wind energy, wood, biomass waste, and other biofuels.\nThere are no direct fuel costs for biofuels or noncombustible renewable energy. See wood and\nbiomass waste for renewable energy prices and expenditures. · Totals may not equal sum of\ncomponents due to independent rounding.\nData source: U.S. Energy Information Administration, State Energy Data System. See technical\nnotes. https://www.eia.gov/state/seds/",
+          "outboundRoots": [
+            "https://eia.gov/state/seds"
+          ],
+          "quotes": [
+            {
+              "text": "Notes: · Total renewable energy includes biodiesel, fuel ethanol, geothermal energy, hydroelectric power, renewable diesel, solar energy, wind energy, wood, biomass waste, and other biofuels.",
+              "polarity": "SUPPORTS"
+            },
+            {
+              "text": "There are no direct fuel costs for biofuels or noncombustible renewable energy.",
+              "polarity": "SUPPORTS"
+            },
+            {
+              "text": "See wood and biomass waste for renewable energy prices and expenditures.",
+              "polarity": "SUPPORTS"
+            }
+          ]
+        },
+        {
+          "id": "src-8",
+          "url": "https://uspowergauge.com/fuel-mix/iowa",
+          "canonicalUrl": "https://uspowergauge.com/fuel-mix/iowa",
+          "publishedAt": null,
+          "sourceClass": "secondary",
+          "markdown": "# Where Iowa Gets Its Electricity\n\nNet generation by source · 12-month average, September 2025 – August 2026.\n\nRenewable\n61.4%\n\n7th highest of the 50 states and DC\n\nCarbon-free\n61.4%\n\nRenewables plus nuclear\n\nLargest source\nWind\n\n57.7%\n\n## Generation mix\n\n28%\n\n58%\n\nIowa electricity generation by source, September 2025 – August 2026\n\n| Source | Share | Generation |\n|---|---|---|\n| Natural gas | 10.9% | 8,184 GWh |\n| Coal | 27.6% | 20,777 GWh |\n| Nuclear | 0.0% | 0 GWh |\n| Wind | 57.7% | 43,455 GWh |\n| Solar | 1.8% | 1,324 GWh |\n| Hydro | 1.7% | 1,277 GWh |\n| Other | 0.4% | 276 GWh |\n\n75.3 TWh generated over the 12 months to August 2026. Shares are of net generation within Iowa, which is not the same as what the state consumes — power crosses state lines.\n\n## Counting rooftop solar\n\nUtility-scale solar\n\n1.8%\n\nIncluding rooftop\n\n2.5%\n\nEIA reports small-scale solar — mostly rooftop panels on homes and businesses — separately, and leaves it out of the state generation total that the mix above is a share of. Iowa generated 608 GWh that way. Counting it on both sides of the ratio takes solar from 1.8% to 2.5%.\n\n## How the mix has shifted since 2001\n\nShare of generation by source in 2001 and 2025\n\n| Source | 2001 | 2025 | Change |\n|---|---|---|---|\n| Natural gas | 1.5% | 11.7% | +10.2 pts |\n| Coal | 85.3% | 25.7% | −59.5 pts |\n| Nuclear | 9.5% | 0.0% | −9.5 pts |\n| Wind | 1.2% | 58.9% | +57.7 pts |\n| Solar | 0.0% | 1.8% | +1.8 pts |\n| Hydro | 2.1% | 1.4% | −0.7 pts |\n| Other | 0.5% | 0.5% | −0.1 pts |\n\n## Compared with the U.S. and nearby states\n\n| Where | Renewable | Carbon-free | Largest source |\n|---|---|---|---|\n| Iowa | 61.4% | 61.4% | Wind 57.7% |\n| U.S. average | 25.4% | 43.0% | Natural gas 40.9% |\n| [South Dakota](https://uspowergauge.com/fuel-mix/south-dakota) | 81.8% | 81.8% | Wind |\n| [Minnesota](https://uspowergauge.com/fuel-mix/minnesota) | 35.0% | 57.6% | Wind |\n| [Nebraska](https://uspowergauge.com/fuel-mix/nebraska) | 32.2% | 49.1% | Coal |\n| [Illinois](https://uspowergauge.com/fuel-mix/illinois) | 18.2% | 67.5% | Nuclear |\n| [Missouri](https://uspowergauge.com/fuel-mix/missouri) | 15.5% | 29.3% | Coal |\n| [Wisconsin](https://uspowergauge.com/fuel-mix/wisconsin) | 14.8% | 30.3% | Natural gas |\n\n## Iowa's generation mix in context\n\nWind supplied 57.7% of Iowa's electricity generation in the twelve months from September 2025 to August 2026, making it by far the largest source. Coal accounted for 27.6%, with gas at 10.9% and the remainder split among hydro at 1.7%, solar at 1.8% (or 2.5% when rooftop solar is included), and other sources at 0.4%. Renewable generation reached 61.4% of the total, ranking Iowa 7th among the 50 states and DC. Carbon-free sources, which add nuclear to the renewables, made up the same 61.4% because Iowa generated no nuclear power. Both figures far exceeded the national renewable share of 25.4% and the national carbon-free share of 43%.\n\nIowa's generation mix has shifted dramatically since 2001. Wind rose from 1.2% in 2001 to 58.9% in 2025, while coal collapsed from 85.3% to 25.7% over the same span. Renewable generation as a whole grew from 3.5% to 62.4%, an increase of 58.9 percentage points. Nuclear declined from 9.5% to 0%, and gas grew from 1.5% to 11.7%. Solar emerged from nothing to reach 1.8% by 2025, and hydro fell slightly from 2.1% to 1.4%.\n\nAmong Iowa's six bordering states, only South Dakota exceeds its renewable share, at 81.8%. The other five—Minnesota at 35%, Nebraska at 32.2%, Illinois at 18.2%, Wisconsin at 14.8%, and Missouri at 15.5%—all fall well below Iowa's 61.4%. Wind is the largest source in both Iowa and South Dakota, and in Minnesota; coal leads in Nebraska and Missouri, while Illinois and Wisconsin rely primarily on nuclear and gas respectively.\n\nWritten from the EIA figures on this page, covering data through August 2026.\n\n## Frequently asked questions\n\n›What percentage of Iowa's electricity comes from renewable energy?\n61.4% of the electricity generated in Iowa comes from renewable sources — wind, solar, hydro, geothermal and biomass — over the 12 months to August 2026. That compares with 25.4% nationally. Counting nuclear as well, 61.4% of Iowa's generation is carbon-free.\n\n›What percentage of Iowa's power comes from solar?\nUtility-scale solar farms supply 1.8% of Iowa's electricity generation. Adding small-scale rooftop solar, which EIA reports separately and leaves out of the state total, takes it to 2.5%. Nationally, utility-scale solar is 7.6%.\n\n›Where does Iowa get most of its electricity?\nWind is the largest single source of electricity generated in Iowa, at 57.7% of the total. The rest breaks down as natural gas 10.9%, coal 27.6%, solar 1.8%, hydro 1.7%.\n\n›Does Iowa still burn coal for electricity?\nYes. Coal supplies 27.6% of Iowa's electricity generation, compared with 15.4% nationally. In 2001 it was 85.3%, so the share has fallen since.\n\n›Is Iowa getting greener?\nRenewables have gone from 3.5% of Iowa's generation in 2001 to 62.4% in 2025, a rise of 58.8 percentage points. Over the same period coal went from 85.3% to 25.7% and natural gas from 1.5% to 11.7%.\n\n## How this is measured\n\nFigures are net generation reported to the U.S. Energy Information Administration for all sectors — utilities, independent power producers, and industrial and commercial plants that generate their own power. Shares are of the 12 months to August 2026, rather than a single month, because generation is strongly seasonal: solar peaks in summer and hydro with the spring melt, so one month says more about the weather than about the grid.\n\n“Other” is the reported total minus the six named sources, so the shares add to exactly 100%. It holds geothermal, biomass, petroleum, other gases, and pumped storage — the last of which consumes more electricity than it returns, and so can be negative. Geothermal and biomass are renewable, which is why the renewable share above is slightly larger than wind, solar and hydro added together.\n\nThis is generation, not consumption. Electricity crosses state lines freely, so a state can generate more than it uses or rely on imports for a large part of its supply; neither shows up here.",
+          "outboundRoots": [
+            "https://uspowergauge.com/fuel-mix/south-dakota",
+            "https://uspowergauge.com/fuel-mix/minnesota",
+            "https://uspowergauge.com/fuel-mix/nebraska",
+            "https://uspowergauge.com/fuel-mix/illinois",
+            "https://uspowergauge.com/fuel-mix/missouri",
+            "https://uspowergauge.com/fuel-mix/wisconsin"
+          ],
+          "quotes": [
+            {
+              "text": "Where Iowa Gets Its Electricity Net generation by source · 12-month average, September 2025 – August 2026.",
+              "polarity": "SUPPORTS"
+            },
+            {
+              "text": "Shares are of net generation within Iowa, which is not the same as what the state consumes — power crosses state lines.",
+              "polarity": "SUPPORTS"
+            },
+            {
+              "text": "and nearby states | Where | Renewable | Carbon-free | Largest source | |---|---|---|---| | Iowa | 61.4% | 61.4% | Wind 57.7% | | U.S.",
+              "polarity": "SUPPORTS"
+            }
+          ]
+        }
+      ],
+      "leakageFilteredL1": 0,
+      "leakageFilteredL2": 0,
+      "nFetched": 6
+    }
+  ],
+  "derivedFrom": "gate-b-retrieval-AV-01.json",
+  "polarityFix": "v2-negation (researcher.ts classifyQuotePolarity, Hari 4)",
+  "flips": 0
+}

@@ -19,6 +19,7 @@
 // Gate B run and applies identically to B0/B1/B2.
 
 import { scoreAssertion } from "../graph/scorer";
+import { SCORER_V1_CAL, type ScorerParams } from "../graph/types";
 import type {
   EvidenceSource,
   ScorerOutput,
@@ -66,6 +67,8 @@ export interface ClaimRunOptions {
   runArbiter: boolean;
   /** Replay a checkpointed Stage 1+2 snapshot instead of live calls. */
   snapshot?: RetrievalSnapshot;
+  /** Calibratable thresholds; defaults to the frozen Scorer v1.0-cal. */
+  scorerParams?: ScorerParams;
 }
 
 export interface ClaimRunResult {
@@ -122,16 +125,22 @@ function scoreOneAssertion(
   assertion: AtomicAssertion,
   research: ResearchResult,
   stageFailed: boolean,
+  scorerParams: ScorerParams,
 ): AssertionRunResult {
   const { groundedBySource, hallucinatedBlocked } = groundAllSources(
     research.sources,
   );
-  const scored = scoreGroundedEvidence(research.sources, groundedBySource, {
-    stageFailed,
-    isSubjective: false,
-    requiresPrivateData: assertion.requires_private_data,
-    nFetched: research.nFetched,
-  });
+  const scored = scoreGroundedEvidence(
+    research.sources,
+    groundedBySource,
+    {
+      stageFailed,
+      isSubjective: false,
+      requiresPrivateData: assertion.requires_private_data,
+      nFetched: research.nFetched,
+    },
+    scorerParams,
+  );
   return {
     claim: "",
     assertion,
@@ -159,6 +168,7 @@ export async function runClaimFull(
   opts: ClaimRunOptions,
 ): Promise<ClaimRunResult> {
   const fromSnapshot = Boolean(opts.snapshot);
+  const scorerParams = opts.scorerParams ?? SCORER_V1_CAL;
   const assertions = opts.snapshot
     ? opts.snapshot.assertions
     : await decomposeClaim(claim, deps.gemini);
@@ -225,7 +235,7 @@ export async function runClaimFull(
     } else {
       research = await researchAssertion(assertion, deps.keenable);
     }
-    let result = scoreOneAssertion(assertion, research, false);
+    let result = scoreOneAssertion(assertion, research, false, scorerParams);
     result = { ...result, claim };
 
     // Stage 3 — Skeptic (per assertion, over the merged evidence).
@@ -237,6 +247,7 @@ export async function runClaimFull(
       const s = await runSkepticStage(result, {
         skeptic,
         keenable: deps.keenable,
+        scorerParams,
       });
       result = { ...s.merged, claim };
       if (s.skepticFailed) skepticFailed = true;

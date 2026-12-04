@@ -1,0 +1,125 @@
+{
+  "run_at_utc": "2026-12-04T05:09:06.885Z",
+  "method": "Deterministic re-extraction from stored Gate B snapshot markdown (same URLs + markdown, 0 LLM/search calls). Only polarity changed; quote texts asserted identical.",
+  "totalFlips": 7,
+  "perClaim": {
+    "ASA-01": {
+      "flips": 0,
+      "quotes": 21
+    },
+    "ASA-02": {
+      "flips": 0,
+      "quotes": 15
+    },
+    "ASA-04": {
+      "flips": 0,
+      "quotes": 27
+    },
+    "ASA-05": {
+      "flips": 0,
+      "quotes": 20
+    },
+    "ASA-07": {
+      "flips": 0,
+      "quotes": 8
+    },
+    "ASA-13": {
+      "flips": 0,
+      "quotes": 19
+    },
+    "ASA-17": {
+      "flips": 0,
+      "quotes": 26
+    },
+    "CL-01": {
+      "flips": 0,
+      "quotes": 57
+    },
+    "CL-02": {
+      "flips": 0,
+      "quotes": 22
+    },
+    "CL-04": {
+      "flips": 0,
+      "quotes": 21
+    },
+    "AV-01": {
+      "flips": 0,
+      "quotes": 13
+    },
+    "AV-02": {
+      "flips": 0,
+      "quotes": 17
+    },
+    "AV-03": {
+      "flips": 7,
+      "quotes": 21
+    },
+    "AV-04": {
+      "flips": 0,
+      "quotes": 48
+    },
+    "AV-05": {
+      "flips": 0,
+      "quotes": 45
+    }
+  },
+  "flips": [
+    {
+      "claimId": "AV-03",
+      "sourceId": "src-1",
+      "url": "https://covid19treatmentguidelines.nih.gov/therapies/miscellaneous-drugs/ivermectin",
+      "from": "SUPPORTS",
+      "to": "CONTRADICTS",
+      "text": "See the FDA webpage Why You Should Not Use Ivermectin to Treat or Prevent COVID-19 for more information."
+    },
+    {
+      "claimId": "AV-03",
+      "sourceId": "src-1",
+      "url": "https://covid19treatmentguidelines.nih.gov/therapies/miscellaneous-drugs/ivermectin",
+      "from": "SUPPORTS",
+      "to": "CONTRADICTS",
+      "text": "Recommendation The Panel recommends against the use of ivermectin for the treatment of COVID-19 ()."
+    },
+    {
+      "claimId": "AV-03",
+      "sourceId": "src-2",
+      "url": "https://fda.gov/consumers/consumer-updates/ivermectin-and-covid-19",
+      "from": "SUPPORTS",
+      "to": "CONTRADICTS",
+      "text": "The FDA has not authorized or approved ivermectin for use in preventing or treating COVID-19 in humans or animals."
+    },
+    {
+      "claimId": "AV-03",
+      "sourceId": "src-3",
+      "url": "https://fda.gov/animal-veterinary/product-safety-information/faq-covid-19-and-ivermectin-intended-animals",
+      "from": "SUPPORTS",
+      "to": "CONTRADICTS",
+      "text": "While there are approved uses for ivermectin in people and animals, it is not approved for the prevention or treatment of COVID-19."
+    },
+    {
+      "claimId": "AV-03",
+      "sourceId": "src-4",
+      "url": "https://fda.gov/consumers/consumer-updates/why-you-should-not-use-Ivermectin-treat-or-prevent-covid-19",
+      "from": "SUPPORTS",
+      "to": "CONTRADICTS",
+      "text": "In some instances, it can be highly dangerous to use a medicine for the prevention or treatment of COVID-19 that has not been approved by or has not received emergency use authorization from the FDA."
+    },
+    {
+      "claimId": "AV-03",
+      "sourceId": "src-6",
+      "url": "https://who.int/news-room/feature-stories/detail/who-advises-that-ivermectin-only-be-used-to-treat-covid-19-within-clinical-trials",
+      "from": "SUPPORTS",
+      "to": "CONTRADICTS",
+      "text": "WHO advises that ivermectin only be used to treat COVID-19 within clinical trials Reading time: The current evidence on the use of ivermectin to treat COVID-19 patients is inconclusive."
+    },
+    {
+      "claimId": "AV-03",
+      "sourceId": "src-7",
+      "url": "https://who.int/docs/default-source/coronaviruse/2021.4-lg-therapeutics-and-covid-19-2021-12-07-en.pdf",
+      "from": "SUPPORTS",
+      "to": "CONTRADICTS",
+      "text": "Not recommended, regardless of COVID-19 disease severity • a conditional recommendation against remdesivir; • a strong recommendation against hydroxychloroquine; • a strong recommendation against lopi"
+    }
+  ]
+}

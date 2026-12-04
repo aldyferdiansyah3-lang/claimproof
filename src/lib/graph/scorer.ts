@@ -2,7 +2,7 @@
 // Spec: docs/02-scorer-collapse-spec.md §2 (decision table), §3 (confidence),
 // §6.3 (Brier p_sup mapping). Frozen v1.0 thresholds in types.ts SCORER_V1.
 
-import { SCORER_V1 } from "./types";
+import { SCORER_V1, type ScorerParams } from "./types";
 import type { ScorerInput, ScorerOutput, VerdictStatus } from "./types";
 
 /** Recency decay for one cluster root: half-life 5y, floor 0.50.
@@ -32,8 +32,14 @@ export function independenceScore(eis: number): number {
 /**
  * Decide the verdict status (first-match-wins, priorities 1-5) and compute
  * the closed-form confidence. The Arbiter may not override either.
+ * @param params calibratable thresholds; defaults to the frozen v1.0
+ *   values. The calibration grid search passes grid values; production
+ *   passes SCORER_V1_CAL (see run-assertion / run-claim defaults).
  */
-export function scoreAssertion(input: ScorerInput): ScorerOutput {
+export function scoreAssertion(
+  input: ScorerInput,
+  params: ScorerParams = SCORER_V1,
+): ScorerOutput {
   const reasons: string[] = [];
   const capped = input.eis < 2 || input.stageFailed;
 
@@ -82,9 +88,9 @@ export function scoreAssertion(input: ScorerInput): ScorerOutput {
   }
 
   // Priority 4 — Substantiated: all 5 conditions at once.
-  const vgrOk = input.vgr >= SCORER_V1.vgrThreshold;
+  const vgrOk = input.vgr >= params.vgrThreshold;
   const contradictionOk =
-    input.wCon < SCORER_V1.contradictionRatio * input.wSup;
+    input.wCon < params.contradictionRatio * input.wSup;
   const substantiated =
     !input.stageFailed &&
     input.eisSup >= 2 &&
@@ -100,13 +106,13 @@ export function scoreAssertion(input: ScorerInput): ScorerOutput {
       pSup: confidence,
       capped: false,
       reasons: [
-        `EIS_sup=${input.eisSup} >= 2, primer >= 1, VGR=${input.vgr.toFixed(2)} >= ${SCORER_V1.vgrThreshold}, W_con < ${SCORER_V1.contradictionRatio}·W_sup.`,
+        `EIS_sup=${input.eisSup} >= 2, primer >= 1, VGR=${input.vgr.toFixed(2)} >= ${params.vgrThreshold}, W_con < ${params.contradictionRatio}·W_sup.`,
       ],
     };
   }
 
   // Priority 5 — Unsupported (everything else with grounded evidence).
-  if (!vgrOk) reasons.push(`VGR=${input.vgr.toFixed(2)} < ${SCORER_V1.vgrThreshold}.`);
+  if (!vgrOk) reasons.push(`VGR=${input.vgr.toFixed(2)} < ${params.vgrThreshold}.`);
   if (input.eisSup < 2) reasons.push(`EIS_sup=${input.eisSup} < 2 (echo-chamber runtuh / bukti tipis).`);
   if (input.eisPrimary < 1) reasons.push("Tidak ada sumber primer pendukung.");
   if (!contradictionOk) reasons.push("Bukti kontra melebihi ambang toleransi.");

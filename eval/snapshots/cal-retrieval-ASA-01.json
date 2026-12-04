@@ -1,0 +1,203 @@
+{
+  "manifestId": "ASA-01",
+  "claim": "Nike tennis polo shirts are made from 'Sustainable Materials'.",
+  "runAtUtc": "2026-12-04T05:09:06.712Z",
+  "assertions": [
+    {
+      "text": "Nike tennis polo shirts are made from 'Sustainable Materials'.",
+      "is_subjective": false,
+      "requires_private_data": false,
+      "search_queries": [
+        "Nike tennis polo shirts sustainable materials definition",
+        "Nike sustainable materials criteria for apparel",
+        "Nike tennis polo shirt composition recycled organic"
+      ]
+    }
+  ],
+  "researchByAssertion": [
+    {
+      "assertionIndex": 0,
+      "sources": [
+        {
+          "id": "src-1",
+          "url": "https://niketeam-asset-download.nike.net/catalogs/2026/2026_M&W_Tennis_01_16_26.pdf?cb=09302022",
+          "canonicalUrl": "https://niketeam-asset-download.nike.net/catalogs/2026/2026_M&W_Tennis_01_16_26.pdf?cb=09302022",
+          "publishedAt": null,
+          "sourceClass": "secondary",
+          "markdown": "NIKE TENNIS\n\n\nMEN’S & WOMEN’S TENNIS\b\n\n2\n\nMEN’S STOCK\n\nNIKECOURT DRI-FIT POLO\n\nDH4933 Page 4\n\nNEW NIKE TEAM DRI-FIT VICTORY SS TOP\n\nHV9126 Page 4\n\nNIKECOURT DRI-FIT SHORT 7IN\n\nFZ5652 Page 5\n\nWOMEN’S STOCK\n\nNIKE DRI-FIT VICTORY DRESS\n\nFZ5747 Page 6\n\nNIKECOURT DRI-FIT VICTORY SS TOP\n\nDV3495 Page 8\n\nNIKE TEAM DRI-FIT VICTORY TANK\n\nFZ5745 Page 7\n\nNIKECOURT VICTORY FLEX SHORT\n\nDH4922 Page 8\n\nNIKE TEAM DRI-FIT VICTORY SKIRT\n\nFZ5746 Page 7\n\n\nNikeTeam.com will now display a sunburst logo next to products made with sustainable materials. \nLook for this logo                     to find products made \nwith at least 50% sustainable materials by weight, \nexclusive of trims. Sustainable materials include recycled\npolyester or organic cotton.\n\nRecycled polyester reduces carbon emissions and waste.\n\nOrganic cotton is grown without synthetic fertilizers and \nwith less water than conventional cotton.\n\nSustainable Materials\n\nMove to Zero is Nike’s journey toward zero carbon and zero waste to help protect \nthe future of sport. We exist to serve athletes everywhere and that’s why we’re on \na mission to help ensure a healthy planet. For us, there is no finish line.\n\nFor more information on Nike Sustainability please visit nike.com/sustainability or purpose.nike.com.\n\nHelping Protect The Future Of Sport For All Athletes*\n\nTENNIS \nSTOCK\n\nNIKE TEAM DRY POLO \nCJ1537 $45.00\n\nSIZES: S, M, L, XL, 2XL, 3XL  \nFABRIC: 100% recycled polyester.\nOFFER DATE: 01/01/20 END DATE: 01/01/22\nHit the court in total comfort in the NikeCourt Dri-FIT Polo. Dri-FIT fabric helps you stay dry, comfortable \nand focused. A classic, two-button placket personalizes fit while rolled-back shoulder seams help you \nmove freely and keep that court-side look. The slim-fitting silhouette forms to your body for optimized \nmovement while the knitted fabric feels soft and comfortable. A lower back hem extends coverage during \nplay.Tipped sleeve cuffs and polo collar complete the classic look. Body width: 22.75\", Body length: \n29.75\" (size large).\nPart of Stock Embellishment Program.\n\n012 Black/White/(White) \n100 White/White/(Black) \n342 Dark Green/White/(White)\n420 Navy/White/(White) \n494 Royal/White/(White) \n612 Cardinal/White/(White)\n658 Scarlet/White/(White)\n\nSustainable Materials\n\n\nMEN’S TENNIS\b\nSTOCK\n\n4\n\nNIKECOURT DRI-FIT POLO\nDH4933 $47.00\n\nSIZES: XS, S, M, L, XL, 2XL, 3XL\nFABRIC: 100% polyester.\nOFFER DATE: 01/01/22\nEND DATE: 01/01/28\n\nHit the court in comfort in the NikeCourt Dri-FIT Polo. It’s made from at least 75% recycled polyester fibers \nand features sweat-wicking technology so you can focus on perfecting your serve. The blade collar offers \na modernized look while custom colors and details let you create a coordinated look for your team. Knit \nfabric is lightweight and soft. Blade collar lies flat against your neck for a smooth finish. Shoulder seams \nare rolled back at an angle so you can move feely. 2-button placket.\nBody width: 22.75\", Body length: 29.5\" (size large). \nPart of Stock Embellishment Program.\n\n010 Black/(White) \n100 White/(Black) \n342 Team Dark Green/(White)\n420 Team Navy/(White) \n494 Team Royal/(White) \n612 Team Cardinal/(White)\n658 Team Scarlet/(White)\n\nNEW\nNIKE TEAM DRI-FIT VICTORY SS TOP\nHV9126 $45.00\n\nSIZES: XS, S, M, L, XL, 2XL, 3XL, 4XL, ST, MT, LT, XLT, 2XLT, 3XLT, 4XLT\nFABRIC: 100% polyester.\nOFFER DATE: 01/01/26\nEND DATE: 01/01/31\n\nBody width: 22\", Body length: 29\" (size large). \n\nTall body length: +1.25\", Tall sleeve length: +1\" (all sizes).\nPart of Stock Embellishment Program.\n\n010 Black/(White) \n100 White/(Black) \n341 Gorge Green/(White)\n419 College Navy/(White) \n493 Game Royal/(White) \n610 Team Maroon/(White)\n657 University Red/(White)\n\nSustainable Materials\n\nSustainable Materials\n\n\nMEN’S TENNIS\b\nSTOCK\n\n5\n\nNIKECOURT TEAM DRI-FIT SHORT 7IN\nFZ5652 $47.00\n\nSIZES: XS, S, M, L, XL, 2XL\nFABRIC: 100% polyester.\nOFFER DATE: 01/01/25\nEND DATE: 01/01/29\n\nHelp keep your players comfortable on the court in the NikeCourt Victory short. Woven fabric with Dri-FIT \ntechnology helps players move freely and stay dry. Side pockets allow for ball storage during games and \nhold essentials during breaks. This product is made with 100% recycled polyester fibers.\n\nHip width: 23.25\", Inseam length: 7\" (size medium).\n\n010 Black/(White) \n100 White/(Black) \n341 Gorge Green/(White)\n419 College Navy/(White) \n493 Game Royal/(White) \n545 Field Purple/(White)\n610 Team Maroon/(White) \n657 University Red/(White) \n669 Deep Maroon/(White)\n\n\nWOMEN’S TENNIS\b\nSTOCK\n\n6\n\nNEW\nNIKE TEAM DRI-FIT VICTORY DRESS\nFZ5747 $85.00\n\nSIZES: XS, S, M, L, XL, 2XL\nFABRIC: Body: 79% polyester/21% spandex. Rib: 88% polyester/12% spandex.\nOFFER DATE: 01/01/25\nEND DATE: 01/01/29\n\nLet your athletes take to the court in the timeless look and feel of the Nike Victory tennis dress. High \nneckline helps with sun protection while razor back shape allows for increased mobility and provides \n\nbra coverage. Sweat-wicking knit fabric and paneling in the underarm increases stretch in an already \n\nhigh-stretch design. This product is made with at least 75% recycled polyester fibers.\n\nBody width: 17\", Body length: 30.25\" (size medium).\n\n010 Black/(White) \n100 White/(Black) \n341 Gorge Green/(White)\n419 College Navy/(White) \n493 Game Royal/(White) \n545 Field Purple/(White)\n610 Team Maroon/(White) \n657 University Red/(White) \n669 Deep Maroon/(White)\n\nBACK VIEW\n\n\nWOMEN’S TENNIS\b\nSTOCK\n\n7\n\nNEW\nNIKE TEAM DRI-FIT VICTORY TANK\nFZ5745 $45.00\n\nSIZES: XS, S, M, L, XL, 2XL\nFABRIC: Body: 79% polyester/21% spandex. Rib: 88% polyester/12% spandex.\nOFFER DATE: 01/01/25\nEND DATE: 01/01/29\n\nHigh neckline helps with sun protection while razor back shape allows for increased mobility and provides \nbra coverage. Sweat-wicking knit fabric and paneling in the underarm increases stretch in an already high-\nstretch design. This product is made with at least 75% recycled polyester fibers.\n\nBody width: 16\", Body length: 20.25\" (size medium).\n\n010 Black/(White) \n100 White/(Black) \n341 Gorge Green/(White)\n419 College Navy/(White) \n493 Game Royal/(White) \n545 Field Purple/(White)\n610 Team Maroon/(White) \n657 University Red/(White) \n669 Deep Maroon/(White)\n\nNEW\nNIKE TEAM DRI-FIT VICTORY SKIRT\nFZ5746 $60.00\n\nSIZES: XS, S, M, L, XL, 2XL\nFABRIC: Body: 79% polyester/21% spandex. Tight/Waist Lining: 82% polyester/18% spandex. \n\nGusset Lining: 100% polyester.\nOFFER DATE: 01/01/25\nEND DATE: 01/01/29\n\nThe Nike Victory tennis skirt features built-in shorts with pockets, offering storage for essentials and \ncoverage during play. Stretchy knit fabric with Dri-FIT technology helps your players move freely and stay \ndry during matches. This product is made with at least 50% recycled polyester fibers.\n\nFront length: 13.25\", Back length: 14.5\" (size medium).\n\n010 Black/(White) \n100 White/(Black) \n341 Gorge Green/(White)\n419 College Navy/(White) \n493 Game Royal/(White) \n545 Field Purple/(White)\n610 Team Maroon/(White) \n657 University Red/(White) \n669 Deep Maroon/(White)\n\nSustainable Materials\n\nSustainable Materials\n\nBACK VIEW\n\n\nWOMEN’S TENNIS\b\nSTOCK\n\n8\n\nNIKECOURT DRI-FIT VICTORY SS TOP\nDV3495 $52.00\n\nSIZES: XS, S, M, L, XL\nFABRIC: 89% polyester/11% spandex.\nOFFER DATE: 01/01/23\nEND DATE: 01/01/27\n\nThe NikeCourt Dri-FIT Victory Top features cap sleeves and a scoop out crew neckline for a roomy fit, \nallowing for both comfort and optimal range of motion. Swoosh design trademark on right chest. \n\nBody width: 18.25\", Body length: 21.25\" (size medium).\nPart of Stock Embellishment Program.\n\n010 Black/(White) \n100 White/(Black) \n341 Team Dark Green/(White)\n419 Team Navy/(White) \n493 Team Royal/(White) \n545 Team Purple/(White)\n610 Team Cardinal/(White) \n657 Team Scarlet/(White) \n669 Team Dark Maroon/(White)\n\nSustainable Materials\n\nNIKECOURT VICTORY FLEX SHORT\nDH4922 $52.00\n\nSIZES: XS, S, M, L, XL\nFABRIC: Body: 88% polyester/12% spandex. Tights: 80% polyester/20% spandex. \n\nWaistband: 89% polyester/11% spandex. Gusset lining: 100% polyester.\nOFFER DATE: 01/01/22\nEND DATE: 01/01/29\n\nSuper-stretchy fabric gives you an edge on the court. Run and slide worry-free in the NikeCourt Victory \nFlex Shorts, featuring customizable colors and details so you can create a team-right look. Hem vents \ncreate a comfortable fit that moves with you. Angled hems offer extra mobility and easier access to the \ninner shorts. Inner shorts let you tuck spare balls under the hem for convenient storage.\nHip width: 22\" (size medium), Inseam length: 4\" (all sizes).\n\n010 Black/(White) \n100 White/(Black) \n342 Team Dark Green/(White)\n420 Team Navy/(White) \n494 Team Royal/(White) \n546 Team Purple/(White)\n612 Team Cardinal/(White) \n658 Team Scarlet/(White)\n\nSIDE VIEW\n\n",
+          "outboundRoots": [],
+          "quotes": [
+            {
+              "text": "Look for this logo to find products made with at least 50% sustainable materials by weight, exclusive of trims.",
+              "polarity": "SUPPORTS"
+            },
+            {
+              "text": "Sustainable materials include recycled polyester or organic cotton.",
+              "polarity": "SUPPORTS"
+            },
+            {
+              "text": "Sustainable Materials Move to Zero is Nike’s journey toward zero carbon and zero waste to help protect the future of sport.",
+              "polarity": "SUPPORTS"
+            }
+          ]
+        },
+        {
+          "id": "src-2",
+          "url": "https://nike.com/sk/t/nikecourt-dri-fit-tennis-polo-KQpwhn/DD8372-100",
+          "canonicalUrl": "https://nike.com/sk/t/nikecourt-dri-fit-tennis-polo-KQpwhn/DD8372-100",
+          "publishedAt": null,
+          "sourceClass": "secondary",
+          "markdown": "Sustainable Materials NikeCourt Dri-FIT Men's Tennis Polo €54.99 This product is made from 100% recycled polyester fibres A traditional polo through and through, the NikeCourt Dri-FIT Polo is an instant classic. Its fabric—which is made from 100% recycled polyester fibres—has pique texture that gives it a smooth look. Colour Shown:White/Black Style:DD8372-100 Country/Region of Origin: Vietnam NikeCourt Dri-FIT €54.99 CLASSIC COMFORT. A traditional polo through and through, the NikeCourt Dri-FIT Polo is an instant classic. Its fabric—which is made from 100% recycled polyester fibres—has pique texture that gives it a smooth look. Benefits Nike Dri-FIT Technology moves sweat away from your skin for quicker evaporation, helping you stay dry and comfortable. Knit fabric has a pique texture that gives it a classic look. Product Details Fold-over collar 2-button placket 100% polyester Machine wash Imported Colour Shown: White/Black Style: DD8372-100 Country/Region of Origin: Vietnam Size & Fit Standard fit: easy and traditional Size Guide Free Delivery and Returns How This Was Made The recycled polyester used in Nike products begins as recycled plastic bottles, which are cleaned, shredded into flakes and converted into pellets. From there, the pellets are spun into new, high-quality yarn used in our products, delivering peak performance with a lower impact on the environment. In addition to reducing waste, recycled polyester produces up to 30% lower carbon emissions than virgin polyester. Nike diverts an average of 1 billion plastic bottles annually from landfill and waterways. Learn more about our Move to Zero journey towards zero carbon and zero waste, including how we're working to design product with sustainability in mind and help protect thefuture ofwhere we live and play. NoStars",
+          "outboundRoots": [],
+          "quotes": [
+            {
+              "text": "Sustainable Materials NikeCourt Dri-FIT Men's Tennis Polo €54.99 This product is made from 100% recycled polyester fibres A traditional polo through and through, the NikeCourt Dri-FIT Polo is an instant classic.",
+              "polarity": "SUPPORTS"
+            },
+            {
+              "text": "Its fabric—which is made from 100% recycled polyester fibres—has pique texture that gives it a smooth look.",
+              "polarity": "SUPPORTS"
+            },
+            {
+              "text": "Colour Shown:White/Black Style:DD8372-100 Country/Region of Origin: Vietnam NikeCourt Dri-FIT €54.99 CLASSIC COMFORT.",
+              "polarity": "SUPPORTS"
+            }
+          ]
+        },
+        {
+          "id": "src-3",
+          "url": "https://nike.com/t/nikecourt-dri-fit-mens-tennis-polo-wbq1P3/CW6288-698",
+          "canonicalUrl": "https://nike.com/t/nikecourt-dri-fit-mens-tennis-polo-wbq1P3/CW6288-698",
+          "publishedAt": "2021-05-25",
+          "sourceClass": "secondary",
+          "markdown": "Men's Tennis Polo NikeCourt Dri-FIT $45 Sustainable Materials Hit the court in comfort in the NikeCourt Dri-FIT Polo. It's made from 100% recycled polyester fibers with plenty of stretch so you can serve and hit overheads with ease. This product is made with 100% recycled polyester fibers. Shown: Elemental Pink/White Style: CW6288-698 Size & Fit Model is wearing size M and is 6'2\"/188cm Standard fit for a relaxed, easy feel Free Shipping & Returns How This Was Made The recycled polyester used in Nike products begins as recycled plastic bottles, which are cleaned, shredded into flakes and converted into pellets. From there, the pellets are spun into new, high-quality yarn used in our products, delivering peak performance with a lower impact on the environment. In addition to reducing waste, recycled polyester reduces carbon emissions by up to 30% compared to virgin polyester. Nike diverts an average of 1 billion plastic bottles annually from landfills and waterways. Learn more about our Move to Zero, including how we're working to make product responsibly and help protect the environment where we live and play. Reviews (2) 4Stars Comfortable yet a little short on the lenght. P L. - May 25, 2021 Width is perfect, fits comfortable and feels strech and light. I would like it to be a little longer. Very nice shirt Osborn T. - May 19, 2021 I got a 2XL I wish they had a 3XLin this shirt very nice shirt.",
+          "outboundRoots": [],
+          "quotes": [
+            {
+              "text": "Men's Tennis Polo NikeCourt Dri-FIT $45 Sustainable Materials Hit the court in comfort in the NikeCourt Dri-FIT Polo.",
+              "polarity": "SUPPORTS"
+            },
+            {
+              "text": "It's made from 100% recycled polyester fibers with plenty of stretch so you can serve and hit overheads with ease.",
+              "polarity": "SUPPORTS"
+            },
+            {
+              "text": "This product is made with 100% recycled polyester fibers.",
+              "polarity": "SUPPORTS"
+            }
+          ]
+        },
+        {
+          "id": "src-4",
+          "url": "https://nike.com/ch/en/t/nikecourt-slam-dri-fit-adv-tennis-polo-8Dw5lC/FD5291-100",
+          "canonicalUrl": "https://nike.com/ch/en/t/nikecourt-slam-dri-fit-adv-tennis-polo-8Dw5lC/FD5291-100",
+          "publishedAt": null,
+          "sourceClass": "secondary",
+          "markdown": "Sustainable Materials NikeCourt Slam Men's Dri-FIT ADV Tennis Polo CHF 110 This product is made with 100% recycled fibres We built this slim-fit Slam polo using insights from our elite athletes to optimise your on-court performance. Stretchy, breathable fabric lets you move effortlessly from baseline to net. The innovative sleeve design lets your arms move freely during every rally. Colour Shown:White/Black Style:FD5291-100 Country/Region of Origin: Cambodia NikeCourt Slam CHF 110 We built this slim-fit Slam polo using insights from our elite athletes to optimise your on-court performance. Stretchy, breathable fabric lets you move effortlessly from baseline to net. The innovative sleeve design lets your arms move freely during every rally. Advanced cooling Nike Dri-FIT ADV technology combines moisture-wicking fabric with advanced engineering and features to help you stay dry and comfortable. Smooth knit fabric is lightweight and breathable so you can focus on your performance. Maximum range The wraparound seam design at the shoulders helps provide better mobility on the court while you serve and hit. Easy to wear The front zip lets you personalise your on-court look and makes the top easy to get on and off. Product details Sleeve vents Ribbed collar 100% polyester Machine wash Imported Colour Shown: White/Black Style: FD5291-100 Country/Region of Origin: Cambodia Size & Fit Model is wearing size M and is 6′2″ (188cm approx.) Slim fit: sleek and tailored Size Guide Free Delivery and Returns How This Was Made The recycled polyester used in Nike products begins as recycled plastic bottles, which are cleaned, shredded into flakes and converted into pellets. From there, the pellets are spun into new, high-quality yarn used in our products, delivering peak performance with a lower impact on the environment. In addition to reducing waste, recycled polyester produces up to 30% lower carbon emissions than virgin polyester. Nike diverts an average of 1 billion plastic bottles annually from landfill and waterways. Learn more about our Move to Zero journey towards zero carbon and zero waste, including how we're working to design product with sustainability in mind and help protect thefuture ofwhere we live and play. NoStars",
+          "outboundRoots": [],
+          "quotes": [
+            {
+              "text": "Sustainable Materials NikeCourt Slam Men's Dri-FIT ADV Tennis Polo CHF 110 This product is made with 100% recycled fibres We built this slim-fit Slam polo using insights from our elite athletes to optimise your on-court performance.",
+              "polarity": "SUPPORTS"
+            },
+            {
+              "text": "Colour Shown:White/Black Style:FD5291-100 Country/Region of Origin: Cambodia NikeCourt Slam CHF 110 We built this slim-fit Slam polo using insights from our elite athletes to optimise your on-court performance.",
+              "polarity": "SUPPORTS"
+            },
+            {
+              "text": "Advanced cooling Nike Dri-FIT ADV technology combines moisture-wicking fabric with advanced engineering and features to help you stay dry and comfortable.",
+              "polarity": "SUPPORTS"
+            }
+          ]
+        },
+        {
+          "id": "src-5",
+          "url": "https://sustainability.nike.com/sustainable-materials",
+          "canonicalUrl": "https://sustainability.nike.com/sustainable-materials",
+          "publishedAt": null,
+          "sourceClass": "unfetchable",
+          "markdown": "",
+          "outboundRoots": [],
+          "quotes": []
+        },
+        {
+          "id": "src-6",
+          "url": "https://purpose.nike.com/sustainable-products-materials",
+          "canonicalUrl": "https://purpose.nike.com/sustainable-products-materials",
+          "publishedAt": null,
+          "sourceClass": "secondary",
+          "markdown": "For nearly 30 years, we’ve been pioneers in sustainability. From creating important tools to developing new processes and metrics, we continue to hold ourselves accountable as we eliminate waste from our products. We’re pursuing unprecedented levels of innovation and collaboration by developing tools and new ideas that encourage an industry-wide change.\n\nOur Approach\n\nSustainability as an Ethos\n\nSustainability at Nike is more than a single-product principle. It’s an ethos we want to embed and scale across our company and infusing into every brand, every category, and every product from start to finish. We are creating a culture of sustainability.\n\nClick [here](https://web.microsoftstream.com/video/58aa2928-d1a2-476c-b327-a5f5a8d54eba) to watch the full video with closed captions.\n\nTools to Measure and Make\n\nMeasurement tools help keep us accountable. To evaluate the environmental sustainability of our products, we use our Material Sustainability Index, Apparel Sustainability Index, and Footwear Sustainability Index. Then, our designers and product developers see each of their designs scored on environmental impact and supplier practices. They use these scores to make better choices in materials selection, product planning, design, and development.\n\nWorking with the Best Suppliers\n\nWe only work with the best suppliers to help us source materials responsibly and sustainably. This means working side by side with suppliers in pursuit of transparency and sustainability practices. It also means amending or ending supplier relationships that don’t meet our standards.\n\nMaterials Made Sustainably\n\nWe’re pushing the limits of our business and obsessing over what goes into our products. We use the most sustainable version of the best possible materials. We also look at how the material is grown, harvested, and processed. This means working hard to:\n\n- Source raw materials we’re proud of\n- Use materials made with only the natural resources required and no more\n- Use materials that are sourced responsibly and sustainably\n\nTo reduce our impact, we also prioritize more sustainable options under each of our three material categories:\n\n- Grown\n- Derived\n- Raised\n\nOur ultimate goal is to develop a new generation of products that achieve maximum athletic performance with minimal environmental impact.\n\nCreating Processes for a Sustainable Future\n\nEmbedding sustainability into business functions is key to improving business process and decisions. That’s why we implemented sustainability leads in key areas including:\n\n- Material manufacturing\n- Dyeing processes\n- Finishing\n\nLeading the Way, Together\n\nWe have taken a leadership role in the development of the Sustainable Apparel Coalition’s Higg 3.0 Facility Environment Module as well as the development and proliferation of the Zero Discharge of Hazardous Chemicals (ZDHC) Foundation’s Wastewater Guidelines. We’ve also continued the evolution of the Leather Working Group for better tanning practices. Through these efforts, we aim to drive systemic change within water efficiency and wastewater treatment across our industry.",
+          "outboundRoots": [
+            "https://web.microsoftstream.com/video/58aa2928-d1a2-476c-b327-a5f5a8d54eba"
+          ],
+          "quotes": [
+            {
+              "text": "Our Approach Sustainability as an Ethos Sustainability at Nike is more than a single-product principle.",
+              "polarity": "SUPPORTS"
+            },
+            {
+              "text": "They use these scores to make better choices in materials selection, product planning, design, and development.",
+              "polarity": "SUPPORTS"
+            },
+            {
+              "text": "Working with the Best Suppliers We only work with the best suppliers to help us source materials responsibly and sustainably.",
+              "polarity": "SUPPORTS"
+            }
+          ]
+        },
+        {
+          "id": "src-7",
+          "url": "https://sustainability.nike.com/product-material-sustainability-indices",
+          "canonicalUrl": "https://sustainability.nike.com/product-material-sustainability-indices",
+          "publishedAt": null,
+          "sourceClass": "secondary",
+          "markdown": "MEASURING PRODUCT & MATERIALS SUSTAINABILITY\n\nThe materials used in our products – from growing crops to manufacturing finished goods – have the greatest environmental impact in the entire product lifecycle, so reducing this impact is among the greatest levers we have for improving our overall environmental performance. We have worked for a number of years to create sustainability scoring tools and indices that give our product creation teams the information they need to make better decisions about the materials they use and the processes they adopt. Two key levers help improve a product’s score: reducing waste by improving pattern efficiency and using more sustainable materials.[1]\n\nWe use more than 16,000 materials in our products each year, and a single pair of shoes may contain up to 30 materials. The Nike Materials Sustainability Index (MSI) helps our teams choose better materials from better vendors by allowing them to compare the environmental impacts of 57,000 different materials, supplied by more than 700 vendors.\n\nThe MSI provides scores based on a variety of relevant environmental criteria and forms the basis for how we measure the sustainability of products. The index takes into account the energy, water and chemicals used to make materials, as well as waste generation. It also rewards material suppliers for participating in sustainability programs. By leveraging the MSI, our teams can choose materials with verifiably lighter environmental footprints.\n\nThe materials score feeds our product indices – the Footwear Sustainability Index (FSI) and the Apparel Sustainability Index (ASI). These indices provide a way for our product creation teams to measure the complete environmental profile of each product and make better choices in planning, designing and developing our products. The materials score from the MSI accounts for more than 50 percent of the score for both footwear and apparel, which helps teams understand that materials choices impact much more than just the shoe. The MSI also helps teams understand how to improve the sustainability scores of products through using better materials, such as cotton that is recycled, organic or Better Cotton Initiative-certified, or materials that require fewer chemicals or less energy in manufacturing.\n\n> [1] We define more sustainable materials as those that reduce the environmental impact of a product through better chemistry, lower resource intensity, less waste and/or recyclability.",
+          "outboundRoots": [],
+          "quotes": [
+            {
+              "text": "MEASURING PRODUCT & MATERIALS SUSTAINABILITY The materials used in our products – from growing crops to manufacturing finished goods – have the greatest environmental impact in the entire product lifecycle, so reducing this impact is among the greatest levers we have for improving our overall environmental performance.",
+              "polarity": "SUPPORTS"
+            },
+            {
+              "text": "We have worked for a number of years to create sustainability scoring tools and indices that give our product creation teams the information they need to make better decisions about the materials they use and the processes they adopt.",
+              "polarity": "SUPPORTS"
+            },
+            {
+              "text": "Two key levers help improve a product’s score: reducing waste by improving pattern efficiency and using more sustainable materials.[1] We use more than 16,000 materials in our products each year, and a single pair of shoes may contain up to 30 materials.",
+              "polarity": "SUPPORTS"
+            }
+          ]
+        },
+        {
+          "id": "src-8",
+          "url": "https://sustainability.nike.com/sustainable-apparel-coalition",
+          "canonicalUrl": "https://sustainability.nike.com/sustainable-apparel-coalition",
+          "publishedAt": null,
+          "sourceClass": "secondary",
+          "markdown": "COLLABORATING WITH THE SAC\n\nWe know that no single company or organization can solve today’s toughest sustainability challenges alone. We have a long history of advocating for a system-wide approach to tackling sustainability challenges within the apparel and footwear industry.\n\nOne challenge is the patchwork of systems and tools for measuring sustainability. Measuring is critical, but having so many different methods makes our whole industry less transparent and less effective.\n\nThe Sustainable Apparel Coalition (SAC) — with its membership of more than 170 leading brands, retailers, suppliers and academic institutions — is an ideal collaboration platform for leading the way to a universal set of performance measurement standards. It’s come a long way since 2009 when 14 companies, including Nike, came together to develop an industry-standard framework for measuring social and environmental performance in the apparel and footwear value chain.\n\nThe result was a suite of online assessment tools known collectively as the “Higg Index” that standardize the measurement of environmental and social impacts of apparel, footwear and home textiles products.\n\nThe SAC has made significant progress toward developing and scaling the Higg Index. We’re committed to making the Higg Index the industry standard. We also believe the focus on creating an all-encompassing industry tool is an important aspect of creating a platform for faster and more efficient integration.\n\nIn addition, we will continue our active participation to support further innovation, development and evolution of the SAC.\n\nORIGINAL THINKING\n\nWe are proud to be creators in this space. In 2012, Nike created the original Materials Sustainability Index before sharing it with the SAC to be used as an industry tool. For nearly a decade, Nike has used material scores from its original version of the MSI in the company’s internal product line management system, a way of scoring all the material we use. This helps product creation teams choose better materials based on a single number.\n\nVALUE CHAIN FOOTPRINT\n\nAnnually we assess the environmental footprint of our entire value chain, from raw material extraction to logistics, owned and operated facilities, and end of life (disposal of shoes and apparel).\n\nHistorically, we used a variety of databases and tools to get the data for the raw materials and materials processing analysis. We’re now planning to use Higg MSI to describe environmental impacts of materials in all our reporting. We believe the Higg MSI provides more consistent quantifiable material environmental impacts. It also articulates the differences in material creation including the raw material content and method of make (e.g., yarn or fabric formation). For example, the Higg MSI describes the environmental impacts of different types of raw material sources for polyester fabric including virgin polyester from fossil fuels, chemically recycled polyester from used textile material, and mechanically recycled polyester from plastic bottles.",
+          "outboundRoots": [],
+          "quotes": [
+            {
+              "text": "The Sustainable Apparel Coalition (SAC) — with its membership of more than 170 leading brands, retailers, suppliers and academic institutions — is an ideal collaboration platform for leading the way to a universal set of performance measurement standards.",
+              "polarity": "SUPPORTS"
+            },
+            {
+              "text": "It’s come a long way since 2009 when 14 companies, including Nike, came together to develop an industry-standard framework for measuring social and environmental performance in the apparel and footwear value chain.",
+              "polarity": "SUPPORTS"
+            },
+            {
+              "text": "The SAC has made significant progress toward developing and scaling the Higg Index.",
+              "polarity": "SUPPORTS"
+            }
+          ]
+        }
+      ],
+      "leakageFilteredL1": 1,
+      "leakageFilteredL2": 0,
+      "nFetched": 7
+    }
+  ],
+  "derivedFrom": "gate-b-retrieval-ASA-01.json",
+  "polarityFix": "v2-negation (researcher.ts classifyQuotePolarity, Hari 4)",
+  "flips": 0
+}

@@ -14,6 +14,7 @@ import { canonicalizeUrl } from "../graph/normalize";
 import type {
   EvidenceSource,
   GroundedQuote,
+  ScorerParams,
 } from "../graph/types";
 import type {
   SearchProvider,
@@ -76,6 +77,8 @@ export async function runSkepticStage(
     keenable: SearchProvider;
     /** Override for tests (default 30_000 ms). */
     retryDelayMs?: number;
+    /** Calibratable thresholds; defaults to frozen v1.0 in scoring. */
+    scorerParams?: ScorerParams;
   },
 ): Promise<SkepticStageResult> {
   const assertion = base.assertion;
@@ -112,7 +115,7 @@ export async function runSkepticStage(
 
   if (!attack || attack.counterQueries.length === 0) {
     const merged: AssertionRunResult = skepticFailed
-      ? rescoreWithStageFailed(base)
+      ? rescoreWithStageFailed(base, deps.scorerParams)
       : base;
     return {
       attack,
@@ -170,14 +173,19 @@ export async function runSkepticStage(
       ).length,
     0,
   );
-  const scored = scoreGroundedEvidence(mergedSources, groundedBySource, {
-    stageFailed: base.stageFailed || skepticFailed,
-    isSubjective: false,
-    requiresPrivateData: assertion.requires_private_data,
-    nFetched:
-      base.sources.filter((s) => s.sourceClass !== "unfetchable").length +
-      counterSources.filter((s) => s.sourceClass !== "unfetchable").length,
-  });
+  const scored = scoreGroundedEvidence(
+    mergedSources,
+    groundedBySource,
+    {
+      stageFailed: base.stageFailed || skepticFailed,
+      isSubjective: false,
+      requiresPrivateData: assertion.requires_private_data,
+      nFetched:
+        base.sources.filter((s) => s.sourceClass !== "unfetchable").length +
+        counterSources.filter((s) => s.sourceClass !== "unfetchable").length,
+    },
+    deps.scorerParams,
+  );
 
   const merged: AssertionRunResult = {
     claim: base.claim,
@@ -207,17 +215,25 @@ export async function runSkepticStage(
 }
 
 /** Re-score the base evidence with stageFailed = true (Skeptic down). */
-function rescoreWithStageFailed(base: AssertionRunResult): AssertionRunResult {
+function rescoreWithStageFailed(
+  base: AssertionRunResult,
+  scorerParams?: ScorerParams,
+): AssertionRunResult {
   const groundedBySource = new Map<string, GroundedQuote[]>(
     Object.entries(base.groundedBySource),
   );
-  const scored = scoreGroundedEvidence(base.sources, groundedBySource, {
-    stageFailed: true,
-    isSubjective: false,
-    requiresPrivateData: base.assertion?.requires_private_data ?? false,
-    nFetched: base.sources.filter((s) => s.sourceClass !== "unfetchable")
-      .length,
-  });
+  const scored = scoreGroundedEvidence(
+    base.sources,
+    groundedBySource,
+    {
+      stageFailed: true,
+      isSubjective: false,
+      requiresPrivateData: base.assertion?.requires_private_data ?? false,
+      nFetched: base.sources.filter((s) => s.sourceClass !== "unfetchable")
+        .length,
+    },
+    scorerParams,
+  );
   return {
     ...base,
     collapse: scored.collapse,

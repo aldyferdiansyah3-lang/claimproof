@@ -6,7 +6,7 @@
 import { collapseSources, toCollapsible } from "../graph/collapse";
 import { sourceWeight } from "../graph/leakage";
 import { recencyFactor, scoreAssertion } from "../graph/scorer";
-import { SCORER_V1 } from "../graph/types";
+import { SCORER_V1, type ScorerParams } from "../graph/types";
 import type {
   CollapseResult,
   EvidenceSource,
@@ -31,8 +31,10 @@ export interface ScoredEvidence {
  * Shared deterministic core (Tahap 2b + Tahap 4) used by runAssertion,
  * the Skeptic stage (re-score after merging counter-evidence) and the
  * full claim runner (snapshot replay). Grounding + collapse + scorer are
- * pure code — same inputs always give the same verdict. Thresholds are
- * SCORER_V1 frozen values; this helper never changes them.
+ * pure code — same inputs always give the same verdict.
+ * @param params calibratable thresholds; defaults to SCORER_V1 (frozen
+ *   v1.0). Production callers pass SCORER_V1_CAL; the calibration grid
+ *   search passes grid values. Never mutate SCORER_V1 here.
  */
 export function scoreGroundedEvidence(
   sources: EvidenceSource[],
@@ -43,6 +45,7 @@ export function scoreGroundedEvidence(
     requiresPrivateData: boolean;
     nFetched: number;
   },
+  params: ScorerParams = SCORER_V1,
 ): ScoredEvidence {
   let totalClaimed = 0;
   let totalGrounded = 0;
@@ -55,10 +58,10 @@ export function scoreGroundedEvidence(
   }
   const vgr = verbatimGroundingRate(totalClaimed, totalGrounded);
 
-  // Echo-Chamber Collapse (tau frozen v1.0).
+  // Echo-Chamber Collapse (tau = params.tau).
   const collapse = collapseSources(
     toCollapsible(sources, groundedBySource),
-    SCORER_V1.tau,
+    params.tau,
   );
 
   // Scorer inputs from the collapse (spec 02 §1.2).
@@ -80,22 +83,25 @@ export function scoreGroundedEvidence(
   const meanRecency = recencyCount > 0 ? recencySum / recencyCount : 0;
   const psr = collapse.eis > 0 ? collapse.eisPrimary / collapse.eis : 0;
 
-  const score = scoreAssertion({
-    eis: collapse.eis,
-    eisSup: collapse.eisSup,
-    eisCon: collapse.eisCon,
-    eisPrimary: collapse.eisPrimary,
-    eisPrimaryCon: collapse.eisPrimaryCon,
-    psr,
-    vgr,
-    wSup,
-    wCon,
-    stageFailed: opts.stageFailed,
-    isSubjective: opts.isSubjective,
-    requiresPrivateData: opts.requiresPrivateData,
-    nFetched: opts.nFetched,
-    meanRecency,
-  });
+  const score = scoreAssertion(
+    {
+      eis: collapse.eis,
+      eisSup: collapse.eisSup,
+      eisCon: collapse.eisCon,
+      eisPrimary: collapse.eisPrimary,
+      eisPrimaryCon: collapse.eisPrimaryCon,
+      psr,
+      vgr,
+      wSup,
+      wCon,
+      stageFailed: opts.stageFailed,
+      isSubjective: opts.isSubjective,
+      requiresPrivateData: opts.requiresPrivateData,
+      nFetched: opts.nFetched,
+      meanRecency,
+    },
+    params,
+  );
 
   return {
     collapse,

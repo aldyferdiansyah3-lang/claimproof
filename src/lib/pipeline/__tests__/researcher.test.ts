@@ -3,6 +3,7 @@ import { describe, it, expect } from "vitest";
 import {
   researchAssertion,
   extractPublishedAt,
+  classifyQuotePolarity,
 } from "../researcher";
 import type { AtomicAssertion } from "../decomposer";
 import type { SearchProvider } from "../../providers/types";
@@ -49,6 +50,43 @@ describe("extractPublishedAt", () => {
 
   it("returns null when no date is present", () => {
     expect(extractPublishedAt("No dates anywhere in this text.")).toBeNull();
+  });
+});
+
+describe("classifyQuotePolarity — Hari 4 pola negasi (temuan Gerbang B, AV-03)", () => {
+  it.each([
+    // Kalimat asli dari snapshot Gerbang B AV-03 (dulu salah SUPPORTS).
+    "The Panel recommends against the use of ivermectin for the treatment of COVID-19.",
+    "The FDA has not authorized or approved ivermectin for use in preventing or treating COVID-19 in humans or animals.",
+    "While there are approved uses for ivermectin in people and animals, it is not approved for the prevention or treatment of COVID-19.",
+    "See the FDA webpage Why You Should Not Use Ivermectin to Treat or Prevent COVID-19 for more information.",
+    "WHO advises that ivermectin only be used to treat COVID-19 within clinical trials.",
+    "Not recommended, regardless of COVID-19 disease severity.",
+    // Pola v1 tetap bekerja.
+    "There is no scientific evidence that the average human attention span is 8 seconds.",
+    "This claim is a myth spread by marketers.",
+  ])("CONTRADICTS: %s", (sentence) => {
+    expect(classifyQuotePolarity(sentence)).toBe("CONTRADICTS");
+  });
+
+  it.each([
+    "The study found that 85% of participants improved after treatment.",
+    "Our shoes are made from 100% recycled materials, certified by GRS.",
+    "The company reduced emissions by 40% in 2024 according to its report.",
+  ])("SUPPORTS: %s", (sentence) => {
+    expect(classifyQuotePolarity(sentence)).toBe("SUPPORTS");
+  });
+
+  it("AV-04 rule: quote negation mirroring assertion negation is SUPPORTS", () => {
+    const quote =
+      "They are NOT effective in preventing general public from catching Coronavirus.";
+    const assertion =
+      "The U.S. Surgeon General previously stated that masks are not effective in preventing the general public from catching coronavirus.";
+    // Raw sentence alone reads as a contradiction of "masks work"...
+    expect(classifyQuotePolarity(quote)).toBe("CONTRADICTS");
+    // ...but against an assertion that itself says "not effective", the
+    // quote CONFIRMS the assertion.
+    expect(classifyQuotePolarity(quote, assertion)).toBe("SUPPORTS");
   });
 });
 

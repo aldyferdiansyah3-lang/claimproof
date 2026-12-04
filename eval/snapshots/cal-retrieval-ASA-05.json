@@ -1,0 +1,263 @@
+{
+  "manifestId": "ASA-05",
+  "claim": "UNIQLO fleece jackets are made from 'Recycled Materials'.",
+  "runAtUtc": "2026-12-04T05:09:06.752Z",
+  "assertions": [
+    {
+      "text": "UNIQLO fleece jackets are made from 'Recycled Materials'.",
+      "is_subjective": false,
+      "requires_private_data": false,
+      "search_queries": [
+        "UNIQLO fleece jackets recycled materials content",
+        "UNIQLO sustainability report recycled polyester fleece",
+        "UNIQLO recycled materials verification"
+      ]
+    }
+  ],
+  "researchByAssertion": [
+    {
+      "assertionIndex": 0,
+      "sources": [
+        {
+          "id": "src-1",
+          "url": "https://uniqlo.com/us/en/contents/feature/masterpiece/product/fleece-full-zip-jacket",
+          "canonicalUrl": "https://uniqlo.com/us/en/contents/feature/masterpiece/product/fleece-full-zip-jacket",
+          "publishedAt": null,
+          "sourceClass": "secondary",
+          "markdown": "Simple made better.\n\n# Over 30 years of continuous evolution.\n\nThe fleece, with its outdoor roots, has become an everyday garment worldwide. It's become warmer, softer, and lighter since its debut in 1994.\n\nThe fleece, with its outdoor roots, has become an everyday garment worldwide. It's become warmer, softer, and lighter since its debut in 1994.\n\nProduct Stories\n\n## Fleece made from 100% recycled polyester.\n\nUNIQLO's fleece fabric is made from 100% recycled polyester yarn. The long-beloved texture remains the same, even with a different material. We've made numerous design adjustments based on 30 years of careful consideration. We use 98% recycled materials for zippers and other small parts. The evolution shall continue.\n\n*Body: Pocket fabric: 100% polyester (made of 100% recycled polyester fiber. Attached parts: 98% recycled material.)\n\n## Parents and children. Made with each in mind.\n\nWe have created the ideal fleece for kids, providing a soft, gentle fabric for their skin. The zip is designed for small hands. We've designed the collar with a chin guard to keep the fastener from touching the chin. There's also a name tag on the back side, ensuring comfort for kids and reassurance for parents, all in one garment.\n\n## Fleece made from 100% recycled polyester yarn.\n\nRecycled fiber, made from used plastic products, is the raw material for UNIQLO's fleece. Plastic products are sorted by color, leveraging AI and high-definition cameras. Then they are broken down into crushed flakes; not even the slightest impurity is overlooked. The flakes are transformed into 100% recycled polyester yarn.\n\n## Fabric brushed by masters.\n\nThe UNIQLO staff has poured the wisdom they have cultivated over the years into the production process. \"Fleece is all about brushing\", which creates fluffiness and warmth by applying fine needles to the fabric. There are countless choices in just one process, such as how many times to run it through the fabric brushing machine, how many millimeters to cut the pile, and so on. The more the fabric is brushed, the fluffier and more comfortable it becomes, but the higher the risk of shedding. We pursue the Golden Ratio of comfort and durability. \"There is no perfection. It's all about the accumulation of 'we can do it better.'\"\n\n## Considering the earth when washing your clothes.\n\nSisters Corinna and Theresa Williams run an eco-friendly laundry service in Brooklyn. They pay close attention to the materials used in their clothes, and have been devoted wearers of UNIQLO’s fleece jackets since learning that they are made from 100% recycled polyester yarn. As laundry professionals, they also appreciate the long-lasting softness of UNIQLO’s recycled fleece. They even offer tips on washing clothes at home in an environmentally friendly way.\n\n*The products featured in this video are from past models. Specifications and colors may differ from those of products currently on sale.\n\nFeatured Products\n\nFeatured Products\n\nFeatured Products\n\nFeatured Products",
+          "outboundRoots": [],
+          "quotes": [
+            {
+              "text": "The fleece, with its outdoor roots, has become an everyday garment worldwide.",
+              "polarity": "SUPPORTS"
+            },
+            {
+              "text": "Product Stories  Fleece made from 100% recycled polyester.",
+              "polarity": "SUPPORTS"
+            },
+            {
+              "text": "UNIQLO's fleece fabric is made from 100% recycled polyester yarn.",
+              "polarity": "SUPPORTS"
+            }
+          ]
+        },
+        {
+          "id": "src-2",
+          "url": "https://uniqlo.com/uk/en/product/men-fluffy-fleece-zipped-jacket-440593.html",
+          "canonicalUrl": "https://uniqlo.com/uk/en/product/men-fluffy-fleece-zipped-jacket-440593.html",
+          "publishedAt": null,
+          "sourceClass": "secondary",
+          "markdown": "Product Details Material Composition: 100% Polyester, (30% Usesrecycledpolyester, Fiber) Care Instructions: Machine wash up to 40 degrees, gentle cycle Description: Sustainable fleece made using recycled materials. Fluffy-feeling fabric provides superb warmth.- Long fibers for excellent heat retention and a casual outdoorsy look. - Made with 30? recycled polyester (item is 100? polyester). - Basic stand collar for outdoor and casual styling. - Adjusted front seam for a sleek look around the waist. - A strip of fabric behind the zipper stops it from getting caught on the fibers. - Pocket lining uses different fabric on each side to reduce thickness. - Pockets lined with the same soft, warm fabric as the outer on the palm side, serving as a hand warmer. - The cuffs have binders to keep cold air out and make the sleeves easier to roll up. Delivery & Returns A £2.95 shipping fee will be applied to all online returns. Read more Please note, online orders cannot be returned in store. To reduce paper waste, returns labels are now provided electronically. Learn more Need help? Chat Support Find your answer here > Please ensure the delivery address linked to your PayPal Express account is up to date. Read more",
+          "outboundRoots": [],
+          "quotes": [
+            {
+              "text": "Product Details Material Composition: 100% Polyester, (30% Usesrecycledpolyester, Fiber) Care Instructions: Machine wash up to 40 degrees, gentle cycle Description: Sustainable fleece made using recycled materials.",
+              "polarity": "SUPPORTS"
+            }
+          ]
+        },
+        {
+          "id": "src-3",
+          "url": "https://uniqlo.com/us/en/featured-fleece-w.html",
+          "canonicalUrl": "https://uniqlo.com/us/en/featured-fleece-w.html",
+          "publishedAt": null,
+          "sourceClass": "secondary",
+          "markdown": "Women Men Kids/Baby All You Need Is Fleece Soft UNIQLO fleece keeps you warm while enjoying the outdoors, running errands, or relaxing at home. Lightweight, versatile shapes for layering or wearing alone. Colors and styles for everyone, at a price for all. Easy to wear and care for, today and everyday. Express your personality and stay cozy all season long—just reach for your favorite fleece. GOING OUT UNIQLO's fleece is constantly evolving, without compromising functionality. Versatile designs you can style your own way. New fleece for a new season. Pile-Lined Fleece Single-Breasted Short Coat A cropped outer layer in toasty boa fleece. The contoured cut creates a sleek look. With ribbing at the hem and cuffs, this cropped jacket looks great paired with high-rise pants. A cropped outer layer in toasty boa fleece. The contoured cut creates a sleek look. With ribbing at the hem and cuffs, this cropped jacket looks great paired with high-rise pants. HEATTECH Fleece Turtleneck Top Bio-warming and heat-retaining HEATTECH meets the comfy feel of fleece. Snug turtleneck design for winter styling. Bio-warming and heat-retaining HEATTECH meets the comfy feel of fleece. Snug turtleneck design for winter styling. Pile-Lined Fleece Cropped Long Sleeve Jacket Our warm and lightweight fleece short coat in on-trend boa fleece and a cozy hip-length cut. Our warm and lightweight fleece short coat in on-trend boa fleece and a cozy hip-length cut. ACTIVE Perfect for a long walk, bike ride, or even a camping trip. Layer up fleece to stay warm on any outdoor adventure. Fluffy Yarn Fleece Full-Zip Jacket Sustainable fleece made from recycled materials. 30% of the fabric is made from polyester chips recycled from PET bottles. Sustainable fleece made from recycled materials. 30% of the fabric is made from polyester chips recycled from PET bottles. Fleece Stretch Pants A sleek cut with stretch for ease of movement, plus the lightness and warmth of fleece. A sleek cut with stretch for ease of movement, plus the lightness and warmth of fleece. Windproof Fluffy Yarn Fleece Hoodie Soft thick fleece with a windproof layer to keep cold air out. Designed with meticulous attention to detail, this windproof fleece is a versatile outer layer. Soft thick fleece with a windproof layer to keep cold air out. Designed with meticulous attention to detail, this windproof fleece is a versatile outer layer. Windproof Technology A 0.008-mm windproof film blocks cold air out. Soft, light, and cozy with a smooth fleece lining. AT HOME A fleece is the perfect throw-on layer to warm you up on a chill day. Comfortable, machine-washable winter essentials. Fleece Long-Sleeve Full Zip Jacket This comfy fleece jacket has a genderless appeal. Comfortably fitted around the neck with a premium finish, plus easy-to-open zip pulls. This comfy fleece jacket has a genderless appeal. Comfortably fitted around the neck with a premium finish, plus easy-to-open zip pulls.",
+          "outboundRoots": [],
+          "quotes": [
+            {
+              "text": "Women Men Kids/Baby All You Need Is Fleece Soft UNIQLO fleece keeps you warm while enjoying the outdoors, running errands, or relaxing at home.",
+              "polarity": "SUPPORTS"
+            },
+            {
+              "text": "Express your personality and stay cozy all season long—just reach for your favorite fleece.",
+              "polarity": "SUPPORTS"
+            },
+            {
+              "text": "GOING OUT UNIQLO's fleece is constantly evolving, without compromising functionality.",
+              "polarity": "SUPPORTS"
+            }
+          ]
+        },
+        {
+          "id": "src-4",
+          "url": "https://uniqlo.com/uk/en/news/topics/2021100801",
+          "canonicalUrl": "https://uniqlo.com/uk/en/news/topics/2021100801",
+          "publishedAt": null,
+          "sourceClass": "secondary",
+          "markdown": "Fleece is the perfect choice for keeping warm on cold autumn and winter days. In 1997, we started selling a fleece for everyday wear. Two years later, further refinements resulted in the fleece that became the prototype for our current design. Ever since, we’ve been updating the fleece to create the best comfort for urban settings. We’re nowhere near finished, but our latest design that uses micro polyester fibre has produced our most lightweight and painstakingly-created fleece ever. UNIQLO’s eternal quest is to bring this fleece to perfection. Discover our vast collection of different fleece fabrics and designs in different colours. Shop our women’s, men’s, kids’ and baby fleece collections. 20 colours of fluffy fleece Our popular fluffy fleece is available in twenty different colours this season to celebrate the 20th anniversary of UNIQLO’s first European store. Feel the comfort of light, yet warm fleece and choose your favourite hue. Our gentle and soft fluffy fleece is as light as a bundle of warm air. This season, we adjusted the fabric density and pile length across our men’s, women’s, and kids’ fluffy fleeces. The men’s version has longer pile length for a fluffier texture. For women, it is a little shorter for a more refined, smooth feel. The kids get a less dense knit for even lighter comfort. By designing a comfortable fit for everyone, you can enjoy matching outfits for couples, parents with kids, or the whole family. These super soft fluffy fleece jackets and gilets for women, men, kids, and babies are not only super comfortable, they are also sustainable: 30% of every jacket is made from recycled PET bottles. Learn more about our use of recycled plastic. Fluffy Fleece Zipped Jacket Fluffy Yarn Fleece Vest Fluffy Fleece Zipped Jacket Fleece for every day Soft and cosy yet lightweight, breathable and functional. At home or away, in the city or the great outdoors, take on winter in style in comfy, cosy fleece. Pile Lined Fleece V Neck Vest Fleece Zipped Jacket Fleece Stretch Jacket Fleece Pile Lined Single Breasted Short Coat Fleece for kids and babies Let little ones enjoy the comfort of fleece with our signature fluffy fleece jackets, elastic fleece leggings, stylish vests and more! Fluffy Fleece Zipped Jacket Shop the women's fleece collection. Top Stories Show More RECENT ARTICLES Show More Trending ALL ARTICLES › Top Stories ›",
+          "outboundRoots": [],
+          "quotes": [
+            {
+              "text": "Fleece is the perfect choice for keeping warm on cold autumn and winter days.",
+              "polarity": "SUPPORTS"
+            },
+            {
+              "text": "In 1997, we started selling a fleece for everyday wear.",
+              "polarity": "SUPPORTS"
+            },
+            {
+              "text": "Two years later, further refinements resulted in the fleece that became the prototype for our current design.",
+              "polarity": "SUPPORTS"
+            }
+          ]
+        },
+        {
+          "id": "src-5",
+          "url": "https://uniqlo.com/en/sustainability/report/reuniqlo",
+          "canonicalUrl": "https://uniqlo.com/en/sustainability/report/reuniqlo",
+          "publishedAt": null,
+          "sourceClass": "secondary",
+          "markdown": "# Product Innovations\n\n Fast Retailing is committed to producing high-quality items, and to pursuing sustainability in our clothing and processes. These are the latest developments.\n\n![Product Innovations](https://www.uniqlo.com/en/sustainability/report/reuniqlo/img/cover01.jpg)\n\n### UNIQLO\n\n![UNIQLO](https://www.uniqlo.com/en/sustainability/report/reuniqlo/img/cover_uniqlo.jpg)\n We use recycled polyester material made from post-consumer PET bottles to support the more efficient use of resources. This year, recycled polyester comprises 32% to 75% of the high-performance, quick-drying DRY-EX Polo Shirt, and 30% of the Fluffy Yarn Fleece Full-Zip Jacket, and Fluffy Yarn Fleece Pullover Shirt.\n As the first initiative of product-to-product recycling under our RE.UNIQLO program, we launched our Recycled Down Jacket in November 2020. This item is filled completely with reclaimed down and feathers taken from pieces of 620,000 down products collected in Japan since the start of 2019. The recycling process uses a completely automated down-separation system newly developed by Toray Industries, Inc. The system offers approximately 50 times the processing capability of manual processes, and has enabled large-scale recycling and production. The down and feathers are washed after separation, and those that meet the criteria for cleaning as new ones are recycled as materials to be used in new down products.\n\n### Theory\n\n![Theory](https://www.uniqlo.com/en/sustainability/report/reuniqlo/img/cover_theory.jpg)\n 'Good Wool' products are part of a signature program in 'Theory For Good', the brand's platform for social and environmental responsibility. The 'Good Collection' is consciously designed to make a positive impact on our communities and the planet. Here, the 'Good Wool' is shown in ultra-fine merino wool sourced from responsibly-raised Australian sheep and woven in Italian mills using the latest energy and water-saving technologies.\n\n### GU\n\n![GU](https://www.uniqlo.com/en/sustainability/report/reuniqlo/img/cover_gu.jpg)\n We aim to create jeans with a low impact on the environment. We have reduced water consumption by up to 96%* in the finishing process by reviewing and improving upon the conventional production process. This processing method is used for all GU jeans such as the Tapered Ankle Jeans. The new method requires just a fraction of the water we previously used, without compromising product quality. We do this by using special washing machines with ozone gas cleaning and nano-bubble cleaning functions. In addition, the introduction of eco-stones—long-lasting, artificial stones that do not wear down—has eliminated the need for crushed natural stones and reduced the amount of water required for cleaning.\n\n *the amount of water used in the finishing process for GU’s Tapered Ankle Jeans as compared with conventionally finished products.\n\n### J Brand\n\n![J Brand](https://www.uniqlo.com/en/sustainability/report/reuniqlo/img/cover_jbrand.jpg)\n Our Los Angeles brand is famous for its premium denim such as the Mid-Rise Super Skinny. The jeans are made of traceable cotton and recycled polyester, and are produced with technology to reduce water consumption in their finishing process.\n\n- [ ![OUR PATH TO A POSITIVE WORLD](https://www.uniqlo.com/en/sustainability/report/img/top_contents01.jpg)\n#### OUR PATH TO A POSITIVE WORLD](https://www.uniqlo.com/en/sustainability/report/interview/)\n- [ ![Combating COVID-19](https://www.uniqlo.com/en/sustainability/report/img/top_contents09.jpg)\n#### Combating COVID-19](https://www.uniqlo.com/en/sustainability/covid-19response/)\n- [ ![20 Years of Sustainability Progress](https://www.uniqlo.com/en/sustainability/report/img/top_contents03.jpg)\n#### 20 Years of Sustainability Progress](https://www.uniqlo.com/en/sustainability/report/history/)\n- [ ![Gen Z : Changing the World](https://www.uniqlo.com/en/sustainability/report/img/top_contents04.jpg)\n#### Gen Z : Changing the World](https://www.uniqlo.com/en/sustainability/report/generation/)\n- [ ![Caring for the Environment](https://www.uniqlo.com/en/sustainability/report/img/top_contents05.jpg)\n#### Caring for the Environment](https://www.uniqlo.com/en/sustainability/report/planet/)\n- [ ![Product Innovations](https://www.uniqlo.com/en/sustainability/report/img/top_contents06.jpg)\n#### Product Innovations](https://www.uniqlo.com/en/sustainability/report/reuniqlo/)\n- [ ![Helping Refugees Flourish](https://www.uniqlo.com/en/sustainability/report/img/top_contents07.jpg)\n#### Helping Refugees Flourish](https://www.uniqlo.com/en/sustainability/report/refugees/)\n- [ ![RE.UNIQLO:Rebirth of Clothes](https://www.uniqlo.com/en/sustainability/report/img/top_contents08.jpg)\n#### RE.UNIQLO:Rebirth of Clothes](https://www.uniqlo.com/en/re-uniqlo/)\n- [ ![Putting People First](https://www.uniqlo.com/en/sustainability/report/img/top_contents02.jpg)\n#### Putting People First](https://www.uniqlo.com/en/sustainability/report/people/)\n- [ ![Sport Meets Young Dreams](https://www.uniqlo.com/en/sustainability/report/img/top_contents10.jpg)\n#### Sport Meets Young Dreams](https://www.uniqlo.com/se/en/content/swedish-olympic-committee.html)\n- [ ![Giving Back to the World](https://www.uniqlo.com/en/sustainability/report/img/top_contents11.jpg)\n#### Giving Back to the World](https://www.uniqlo.com/en/sustainability/community/)\n- [ ![Sustainability Statement](https://www.uniqlo.com/en/sustainability/report/img/top_contents12.jpg)\n#### Unlocking the Power\nof Clothing](https://www.fastretailing.com/eng/sustainability/vision/statement.html)\n- [ ![Corporate Governance](https://www.uniqlo.com/en/sustainability/report/img/top_contents13.jpg)\n#### Corporate Governance](https://www.fastretailing.com/eng/sustainability/governance/)\n- [ ![FAST RETAILING WAY](https://www.uniqlo.com/en/sustainability/report/img/top_contents14.png)\n#### FAST RETAILING WAY](https://www.fastretailing.com/eng/about/frway/)\n\n[ ![Sustainability Report TOP](https://www.uniqlo.com/en/sustainability/report/img/sustainability_report_top.svg) ](https://www.uniqlo.com/en/sustainability/report/) ![TOP](https://www.uniqlo.com/en/sustainability/report/img/page_top.svg)",
+          "outboundRoots": [
+            "https://uniqlo.com/en/sustainability/report/reuniqlo/img/cover01.jpg",
+            "https://uniqlo.com/en/sustainability/report/reuniqlo/img/cover_uniqlo.jpg",
+            "https://uniqlo.com/en/sustainability/report/reuniqlo/img/cover_theory.jpg",
+            "https://uniqlo.com/en/sustainability/report/reuniqlo/img/cover_gu.jpg",
+            "https://uniqlo.com/en/sustainability/report/reuniqlo/img/cover_jbrand.jpg",
+            "https://uniqlo.com/en/sustainability/report/img/top_contents01.jpg",
+            "https://uniqlo.com/en/sustainability/report/img/top_contents09.jpg",
+            "https://uniqlo.com/en/sustainability/report/img/top_contents03.jpg",
+            "https://uniqlo.com/en/sustainability/report/img/top_contents04.jpg",
+            "https://uniqlo.com/en/sustainability/report/img/top_contents05.jpg",
+            "https://uniqlo.com/en/sustainability/report/img/top_contents06.jpg",
+            "https://uniqlo.com/en/sustainability/report/img/top_contents07.jpg",
+            "https://uniqlo.com/en/sustainability/report/img/top_contents08.jpg",
+            "https://uniqlo.com/en/sustainability/report/img/top_contents02.jpg",
+            "https://uniqlo.com/en/sustainability/report/img/top_contents10.jpg",
+            "https://uniqlo.com/en/sustainability/report/img/top_contents11.jpg",
+            "https://uniqlo.com/en/sustainability/report/img/top_contents12.jpg",
+            "https://uniqlo.com/en/sustainability/report/img/top_contents13.jpg",
+            "https://uniqlo.com/en/sustainability/report/img/top_contents14.png",
+            "https://uniqlo.com/en/sustainability/report/img/sustainability_report_top.svg",
+            "https://uniqlo.com/en/sustainability/report/img/page_top.svg",
+            "https://uniqlo.com/en/sustainability/report/interview",
+            "https://uniqlo.com/en/sustainability/covid-19response",
+            "https://uniqlo.com/en/sustainability/report/history",
+            "https://uniqlo.com/en/sustainability/report/generation",
+            "https://uniqlo.com/en/sustainability/report/planet",
+            "https://uniqlo.com/en/sustainability/report/reuniqlo",
+            "https://uniqlo.com/en/sustainability/report/refugees",
+            "https://uniqlo.com/en/re-uniqlo",
+            "https://uniqlo.com/en/sustainability/report/people",
+            "https://uniqlo.com/se/en/content/swedish-olympic-committee.html",
+            "https://uniqlo.com/en/sustainability/community",
+            "https://fastretailing.com/eng/sustainability/vision/statement.html",
+            "https://fastretailing.com/eng/sustainability/governance",
+            "https://fastretailing.com/eng/about/frway",
+            "https://uniqlo.com/en/sustainability/report"
+          ],
+          "quotes": [
+            {
+              "text": "!Product Innovations  UNIQLO !UNIQLO We use recycled polyester material made from post-consumer PET bottles to support the more efficient use of resources.",
+              "polarity": "SUPPORTS"
+            },
+            {
+              "text": "This year, recycled polyester comprises 32% to 75% of the high-performance, quick-drying DRY-EX Polo Shirt, and 30% of the Fluffy Yarn Fleece Full-Zip Jacket, and Fluffy Yarn Fleece Pullover Shirt.",
+              "polarity": "SUPPORTS"
+            },
+            {
+              "text": "As the first initiative of product-to-product recycling under our RE.UNIQLO program, we launched our Recycled Down Jacket in November 2020.",
+              "polarity": "SUPPORTS"
+            }
+          ]
+        },
+        {
+          "id": "src-6",
+          "url": "https://uniqlo.com/us/en/special-feature/sustainability/sustainability-goals",
+          "canonicalUrl": "https://uniqlo.com/us/en/special-feature/sustainability/sustainability-goals",
+          "publishedAt": null,
+          "sourceClass": "secondary",
+          "markdown": "![Sustainability in Motion](https://image.uniqlo.com/UQ/ST3/jp/imagesother/sustainability/kv/goals_kv.jpg) ![Sustainability in Motion](https://image.uniqlo.com/UQ/ST3/jp/imagesother/sustainability/kv/goals_kv.jpg)\n\n# SUSTAINABILITY IN MOTION\n\nLifeWear clothing is designed to make everyone's life better. Driven by that philosophy, UNIQLO aspires to create a new industry that pursues business activities and sustainability in tandem. That means developing products based on customer feedback; making, transporting, and delivering just the right amount of clothing at the exact time that it is needed; encouraging customers to wear their favorite clothes for longer; and maximizing the value of clothes by not throwing them away when they are no longer needed. That’s the future we aspire to achieve. We are only able to conduct our business because we live in a stable society. We aspire to create a business that encourages more and more people to choose LifeWear and to see the world steer in a better direction. Here, we introduce what progress has been made, along with specific figures and targets.\n\n## Reducing Greenhouse Gas Emissions\n\nTo mitigate our impact on climate change and biodiversity, Fast Retailing acknowledges the greenhouse gas (GHG) emission long-range targets set under the United Nations Framework Convention on Climate Change (the Paris Agreement) to reduce GHG emissions by 2050. We are working to identify and reduce GHG emissions across all our business activities, from product manufacturing to product disposal, to help achieve these goals.\n\n### Fast Retailing operations (stores and main offices)\n\nTarget FY2030(vs. FY2019 base)\n\nTarget FY2030(vs. FY2019 base)\n\n90% reduction\n\nProgress FY2024\n\nProgress FY2024\n\n83.3%\n\n#### Reducing GHG emissions through more efficiency energy usage\n\nWe strive to reduce GHG emissions by promoting energy savings and reducing electricity usage at stores. Since spring/summer 2014, we have been installing LED lighting in all UNIQLO and GU stores in Japan. We are also working to install LED lighting systems at UNIQLO stores globally. Currently, we are striving to achieve our emissions reduction target by the fiscal year ending August 2030 and further promoting energy efficiency by installing an air conditioning system that controls overtime use and automatically adjusts to a preset temperature. In addition to implementing measures such as adjusting lighting and air conditioning, we are developing new, highly energy-efficient roadside store format, starting from store-design stage. The UNIQLO Maebashi Minami IC Store, which opened in April 2023, has obtained ZEB Ready* certification for its store design, which combines energy conservation and energy generation. We will continue to increase the number of stores designed in line with this new format both in Japan and overseas.\n\n*A highly insulated building with efficient energy-saving equipment enabling reduced energy consumption, which makes efforts to achieve ZEB (net-zero energy building), which is a building with net-zero or negative annual primary energy consumption.\n\nRenewable electricity use Target FY2030\n\nRenewable electricity use Target FY2030\n\n100%\n\nProgress FY2024\n\nProgress FY2024\n\n84.7%\n\nAchieved substantively 100% renewable electricity use at UNIQLO in Europe (excluding certain countries), North America, and Vietnam\n\n#### Introducing energy-saving initiatives at our stores, accelerating switchover to renewable electricity\n\nAiming for 100% sourcing of renewable electricity by the fiscal year ending August 2030, we have introduced renewable energy at stores and offices through initiatives such as an on-site installation* of solar power generation equipment, purchasing green electricity products provided by energy suppliers and renewable energy certificates.\n\n### Supply chain initiatives\n\nTarget FY2030(vs. FY2019 base)\n\nTarget FY2030(vs. FY2019 base)\n\n30% reduction\n\nThe target has been raised from 20% to 30% as of November 2025.\n\nProgress FY2024\n\nProgress FY2024\n\n18.6%\n\n#### Promote GHG emission reduction plan through strong relationships with production partners\n\nFor many years, Fast Retailing has sought to grow alongside its production partners by exploring and solving any challenges that those factories faced together. These strong partnerships are now enabling us to steadily reduce GHG emissions in our supply chain. We have formulated a GHG emission reduction plan together with partner factories accounting for roughly 90% of UNIQLO and GU manufacturing. We are promoting the plan, which incorporates the introduction of energy-efficiency measures, decarbonization, and renewable energy initiatives, through regular dialogue with core production partners.\n\n### Product-related initiatives\n\nRatio of recycled materials used Target FY2030 Approx.\n\nRatio of recycled materials used Target FY2030 Approx.\n\n50%\n\nProgress FY2025\n\nProgress FY2025\n\n18.2%\n\n#### R&D to reduce GHG emissions in the sourcing of raw materials\n\nTo reduce greenhouse gas emissions in raw material production, we aim to replace approximately 50% of all materials used with low-emission alternatives, such as recycled materials, by FY 2030. For polyester, recycled polyester was used in 47.4% of all polyester materials in our 2024 planned products. Polyester fiber is relatively easy to switch to recycled materials due to advanced recycling technology, and its adoption is progressing in products like Dry EX and Furry Fleece. For natural materials like cotton and wool, we are advancing research and development with our business partners, working to develop materials that achieve the same quality and comfort as existing products.\n\n### Promoting our Ariake Project\n\n#### Reduce environmental impact by utilizing digital technology and integrating sustainability and business activities\n\nWe create products that are inspired by customer needs, analyzing abundant customer requests and insights gathered through our stores and our e-commerce operations worldwide. We have already developed and delivered several highly functional ranges including AIRism, Ultra Light Down, and HEATTECH. By taking our Ariake Project to an even higher level, we hope to make, transport, and sell only the clothes that customers truly want, thereby increasing customer satisfaction and mitigating our environmental impact.\n\n### Promoting RE.UNIQLO\n\n#### Aim to reduce environmental impact through efficient resource use\n\nUNIQLO launched its RE.UNIQLO initiative that encourages customer participation in recovering clothes that they no longer need and giving them new value and a new lease of life. In addition to the clothing support that we have provided for refugees and internally displaced persons through our All-Product Recycling Campaign since 2006 (REUSE), we also encourage recycling efforts that help transform used clothes into new items of clothing or materials (RECYCLE). We leverage these initiatives to help reduce excess waste, GHG emissions, and resource use throughout the product life cycle (REDUCE). Now, RE.UNIQLO STUDIO booths in UNIQLO stores offer customized REPAIR and REMAKE services so that customers can wear their favorite clothes for longer.\n\n## Promoting social contribution activities worldwide\n\nUNIQLO aspires to grow and prosper alongside the local communities where we do business, proactively contributing to solutions for society in individual markets and regions. We believe it is important to help ensure stable economic and social conditions in each community, so we engage in activities that benefit local society through our stores, human resources, products, expertise, and anything else we have to offer.\n\n### Investment in social contribution activities\n\nInvestment in social contribution activities Target FY2025\n\nInvestment in social contribution activities Target FY2025\n\n10billion JPY level\n\nProgress FY2023 investment total\n\nProgress FY2023 investment total\n\n8.2billion JPY\n\n*Actual combined investment by the Fast Retailing Group, Fast Retailing Foundation, Yanai Tadashi Foundation, and Yanai family\n\n#### Active investment to meet local community needs and solve issues\n\nAs part of Fast Retailing's social contribution investment program, we launched a project in September 2022 together with the United Nations High Commissioner for Refugees (UNHCR) to help Rohingya refugee women in Bangladesh develop greater self-reliance. At the request of UNHCR, we donated 1 million euros (roughly 140 million yen) following the Turkey-Syria earthquake in February 2023. We also work with our UNIQLO ambassadors to nurture future generations. In April 2023, we held an event to support future wheelchair tennis players together with Shingo Kunieda and Gordon Reid. In August, we held an event with Roger Federer that brought together the themes of art, tennis and culture to encourage children to play an active role in the world. Meanwhile, the Fast Retailing Foundation joined the Philanthropy Asia Alliance (PAA) which brings together philanthropic organizations from around the world to catalyze solutions to challenges surrounding the natural environment, education and public health in Asia. The Fast Retailing Foundation committed to contributing 25 million US dollars (roughly 3.74 billion yen) over a 10-year period to PAA. We also started a new scholarship exchange program for Vietnamese students, with six students entering Japanese universities in fall 2023 in the first phase of the program.\n\n### Providing clothing support\n\nTarget FY2025\n\nTarget FY2025\n\n10million items per year\n\nProgress FY2024\n\nProgress FY2024\n\n4.7million items\n\n*Including new and secondhand items\n\n#### Collect and recycle used clothes to support self-reliance programs for socially vulnerable people and provide emergency support\n\nOur partnerships with UNHCR and other organizations such as international NGO JOICFP enable UNIQLO, GU, Theory and Comptoir des Cotonniers to put collected garments to good use: by donating them to refugees and internally displaced persons worldwide; by helping women and young people gain more independence, or; as clothing relief in times of natural disaster. Some of the secondhand UNIQLO clothes collected for recycling or reinvention through the RE.UNIQLO program are also being used to support refugees. It is very important to gain detailed knowledge of local needs so we can deliver clothes that will be the most useful to people who need them. We work with UNHCR, non-profit organizations, and NGOs around the world, carefully checking the number and type of clothes required and the potential delivery routes to ensure only the clothes people really need get to where they need to go. We have donated approximately 58.97 million items of clothing since we started these activities (2006 to end 2024).\n\n#### Recipients: Refugees and people in socially vulnerable positions, future leaders, people in the arts, culture, and sport\n\nTarget FY2025\n\nTarget FY2025\n\n10million people\n\nProgress FY2024\n\nProgress FY2024\n\n2.34million people\n\n#### Grow and prosper with local communities Provide consistent support for a stable and invigorated society\n\nWe believe it is important to provide consistent support to people in socially vulnerable positions to promote a stable and flourishing society, and to grow and prosper together with the communities we serve. For example, we offer comprehensive support to refugees that includes self-reliance and vocational training and job-hunting to help them regain their independence. We aim to provide consistent support to all people who have been forced to flee their homes, regardless of their country of birth or circumstances. Supporting young people and children who will grow up to steer our future society is another part of our community engagement. We support education and provide opportunities for social advancement by offering outreach classes taught by Fast Retailing employees, work experience opportunities, and university scholarship programs. Through our support for culture and the arts, we develop activities that enable local people to experience art first hand, and offer children opportunities to interact with athletes, discover their favorite sport, and lead active lifestyles.\n\n## Improving supply chain transparency and establishing traceability\n\nFast Retailing believes that respecting fundamental human rights and ensuring the health, safety, and security of all workers in our supply chain is our most important responsibility. We have a zero-tolerance policy regarding human rights violations (especially child labor, forced labor, harassment, discrimination, and violence), and work with our production partners to build systems and ensure compliance.\n\n### Disclosing information that gives customers peace of mind\n\n#### We aim to improve transparency as we establish greater traceability\n\nWe want our customers to be able pick up our products with trust and use them for a long time, so we have started to provide information on where and how each individual product was made. From August 2023, UNIQLO and GU online stores in some countries created a new item on individual product pages, entitled “Impact on the planet and society.” Currently, this column displays information on where each product was produced. Going forward, we plan to expand this initiative to other markets, and explore exactly what information our customers really need so we can expand the amount of information offered.\n\n### Workplace monitoring and evaluation\n\n#### Implement more effective monitoring to improve working environments\n\nFast Retailing requires its partner factories comply with the Code of Conduct for Production Partners set up in 2004 and monitors working environments based on this code. Employees from the Production Department, which is responsible for product quality and production process management, are assigned to our production offices in Shanghai, Ho Chi Minh City, Dhaka, Jakarta, and Bangalore and visit supplier factories on a weekly basis. There, they can gain a clear understanding of how the factories operate, offer guidance on correct production process, and promote responsible procurement hand in hand with our production partners. We also publish lists of all our garment factories and core fabric mills, and factories to which some parts of the production process are outsourced.\n\n### Empowerment program for women in Bangladesh\n\n#### Career-building support for aspiring female managers\n\nIn March 2023, we added targets to our Women’s Empowerment Program in Bangladesh as part of our ongoing efforts to help women working in the garment industry advance their careers. More specifically, we set targets to ensure (1) 1,500 female employees receive management training, (2) the ratio of female managers at target factories is increased to an average of 30% or higher, and (3) all female employees can get easy access to daycare centers and services, services that promote better physical and mental health, and a safe means for commuting to work. We aim to achieve these targets by the end of 2025 with the help of eight of our core garment factories in Bangladesh. As of the end of August 2025, we have achieved both numerical targets: 2,834 training participants and a female management ratio of 32%. We are also steadily progressing in creating an environment where women can work with peace of mind, such as introducing new childcare facilities at major factories in collaboration with specialized providers. Moving forward, we will consider and implement what is necessary for Bangladesh's apparel industry to sustainably develop as a field where women can thrive. We believe this will lead to continuously enhancing the value we provide to our customers through improved factory productivity and quality.\n\n## Other\n\n### Eliminate discharge of hazardous chemicals\n\n(FY2030 target)\n\n(FY2030 target)\n\n0contamination\n\nZDHC wastewater compliance rate for major sewing and fabric factories: 99.7% (As of end 2024)\n\n### Increase ratio of women in all management positions globally\n\n50% (FY2030 target)\n\nRatio of women in management positions throughout the Group rose to 46.1% in FY2024.\n\n### Promote ethical and responsible raw materials procurement\n\nDefined recommended and prohibited materials for each material type in our Raw Materials Procurement Guidelines. Began clarifying guideline compliance status and confirmation procedures.\n\n### Reduce water consumption\n\n10% (FY2030 target)\n\n51% of target factories achieved their commitment to reduce per-unit water usage by 10% compared to 2020 levels (As of end of 2023)\n\n### Reduce waste\n\nWe take responsibility for managing waste generated in the process of delivering clothes to our customers. By reducing and recycling plastic bags used in packaging, and promoting the use of recycled materials in both packaging supplies and product packaging, we work to minimize environmental impact throughout our supply chain.",
+          "outboundRoots": [
+            "https://image.uniqlo.com/UQ/ST3/jp/imagesother/sustainability/kv/goals_kv.jpg"
+          ],
+          "quotes": [
+            {
+              "text": "Driven by that philosophy, UNIQLO aspires to create a new industry that pursues business activities and sustainability in tandem.",
+              "polarity": "SUPPORTS"
+            },
+            {
+              "text": "Here, we introduce what progress has been made, along with specific figures and targets.",
+              "polarity": "SUPPORTS"
+            },
+            {
+              "text": "Since spring/summer 2014, we have been installing LED lighting in all UNIQLO and GU stores in Japan.",
+              "polarity": "SUPPORTS"
+            }
+          ]
+        },
+        {
+          "id": "src-7",
+          "url": "https://faq-us.uniqlo.com/articles/en_US/Knowledge/Does-UNIQLO-utilize-recycled-polyester",
+          "canonicalUrl": "https://faq-us.uniqlo.com/articles/en_US/Knowledge/Does-UNIQLO-utilize-recycled-polyester",
+          "publishedAt": null,
+          "sourceClass": "secondary",
+          "markdown": "## Does UNIQLO utilize recycled polyester?\n\n## Does UNIQLO utilize recycled polyester?\n\nYes. We produce thread from post-consumer PET bottles to create new clothing, which helps reduce waste and our use of oil.\n\nSome of our most popular items contain recycled polyester, such as the [Fluffy Yarn Fleece Full-Zip Jacket](https://www.uniqlo.com/us/en/products/E450198-000/00?colorDisplayCode=08&sizeDisplayCode=003), [Women’s AIRism Soft Cropped Leggings](https://www.uniqlo.com/sg/en/products/E445859-000?colorCode=COL09&sizeCode=SMA003), and [Men’s DRY-EX Shorts](https://www.uniqlo.com/sg/en/products/E456790-000?colorCode=COL66&sizeCode=SMA003).\n\nThis goes toward the FR Sustainability target to use 50% recycled materials by 2030.\n\nTo learn more, [click here](https://www.uniqlo.com/jp/en/contents/sustainability/planet/products/material/recycle_pet/).\n\n*If this article did not address your concerns, please ask our ChatBot.",
+          "outboundRoots": [
+            "https://uniqlo.com/us/en/products/E450198-000/00?colorDisplayCode=08&sizeDisplayCode=003",
+            "https://uniqlo.com/sg/en/products/E445859-000?colorCode=COL09&sizeCode=SMA003",
+            "https://uniqlo.com/sg/en/products/E456790-000?colorCode=COL66&sizeCode=SMA003",
+            "https://uniqlo.com/jp/en/contents/sustainability/planet/products/material/recycle_pet"
+          ],
+          "quotes": [
+            {
+              "text": "Some of our most popular items contain recycled polyester, such as the Fluffy Yarn Fleece Full-Zip Jacket, Women’s AIRism Soft Cropped Leggings, and Men’s DRY-EX Shorts.",
+              "polarity": "SUPPORTS"
+            },
+            {
+              "text": "This goes toward the FR Sustainability target to use 50% recycled materials by 2030.",
+              "polarity": "SUPPORTS"
+            }
+          ]
+        },
+        {
+          "id": "src-8",
+          "url": "https://uniqlo.com/en/sustainability/planet/special/recyclepolyester",
+          "canonicalUrl": "https://uniqlo.com/en/sustainability/planet/special/recyclepolyester",
+          "publishedAt": null,
+          "sourceClass": "secondary",
+          "markdown": "[![](https://www.uniqlo.com/en/sustainability/cmn/img/common/logo.svg)](https://www.uniqlo.com/)\n\n# [THE POWER OF CLOTHING / UNIQLO Sustainability](https://www.uniqlo.com/en/sustainability/)\n\n- [HOME](https://www.uniqlo.com/en/sustainability/)\n- [PLANET](https://www.uniqlo.com/en/sustainability/planet/)\n- [Clothing made from plastic bottles](https://www.uniqlo.com/en/sustainability/planet/special/recyclepolyester/)\n\n[to Japanese page](https://www.uniqlo.com/jp/ja/contents/sustainability/planet/special/recyclepolyester/)\n\n![Clothing made from plastic bottles](https://www.uniqlo.com/en/sustainability/planet/special/recyclepolyester/img/fluffyfleece/cover.jpg) ![Clothing made from plastic bottles](https://www.uniqlo.com/en/sustainability/planet/special/recyclepolyester/img/fluffyfleece/cover_sp.jpg)\n\nDRY-EX Polo Shirt\n\nMEN FLUFFY FLEECE\n\n![Collect PET bottles Crush and wash Turn into recycled polyester chips Make yarn Ready to wear](https://www.uniqlo.com/en/sustainability/planet/special/recyclepolyester/img/fluffyfleece/flow.svg)\n\n![Collect PET bottles Crush and wash Turn into recycled polyester chips Make yarn Ready to wear](https://www.uniqlo.com/en/sustainability/planet/special/recyclepolyester/img/fluffyfleece/flow_sp.svg)\n\n![RECYCLED POLYESTER](https://www.uniqlo.com/en/sustainability/planet/special/recyclepolyester/img/fluffyfleece/recycledpolyester.svg)\n 30% of the fabric is made\n from polyester chips\n recycled from PET bottles.\n\n## Related Products\n\n### MEN FLUFFY FLEECE\nZIPPED JACKET\n\n![MEN FLUFFY FLEECE ZIPPED JACKET](https://www.uniqlo.com/en/sustainability/planet/special/recyclepolyester/img/fluffyfleece/fluffyfleece_item01.jpg)\n\n### MEN FLUFFY YARN FLEECE\nPULLOVER SHIRT\n\n![MEN FLUFFY YARN FLEECE PULLOVER SHIRT](https://www.uniqlo.com/en/sustainability/planet/special/recyclepolyester/img/fluffyfleece/fluffyfleece_item02.jpg)\n\n[Online Store](https://www.uniqlo.com)\n\n![COLLECT, GLIND AND WASH, PRODUCE RECYCLED POLYESTER CHIPS, MAKE THREAD, IT’S DONE!](https://www.uniqlo.com/en/sustainability/planet/special/recyclepolyester/img/fluffyfleece/210506_flow_dry.svg)\n\n![COLLECT, GLIND AND WASH, PRODUCE RECYCLED POLYESTER CHIPS, MAKE THREAD, IT’S DONE!](https://www.uniqlo.com/en/sustainability/planet/special/recyclepolyester/img/fluffyfleece/210506_flow_dry_sp.svg)\n\n *1 CO2 emissions generated by the production of polyester chips as a raw material for fibers are approximately one third lower when the chips are made from PET bottle recycled material as opposed to crude oil.\n *2 Estimate made by Toray Industries based on public data issued by Kyoei Sangyo Co., Ltd.\n\n![RECYCLED POLYESTER](https://www.uniqlo.com/en/sustainability/planet/special/recyclepolyester/img/fluffyfleece/recycledpolyester.svg)\n Recycled polyester made from plastic bottles are used as a part of material of Dry-EX Polo Shirt.\n\n## The ratio of recycled polyester used differs for each product and color\n\n### DRY-EX Polo Shirt (short-sleeve)\n\n![DRY-EX Polo Shirt (short-sleeve) Made with recycled polyester 38%](https://www.uniqlo.com/en/sustainability/planet/special/recyclepolyester/img/210222_item01.jpg) ![DRY-EX Polo Shirt (short-sleeve) Made with recycled polyester 38%](https://www.uniqlo.com/en/sustainability/planet/special/recyclepolyester/img/210222_item01_sp.jpg)\n03 Grey/63 Blue/69 Navy\n\n![DRY-EX Polo Shirt (short-sleeve) Made with recycled polyester 75%](https://www.uniqlo.com/en/sustainability/planet/special/recyclepolyester/img/210222_item02.jpg) ![DRY-EX Polo Shirt (short-sleeve) Made with recycled polyester 75%](https://www.uniqlo.com/en/sustainability/planet/special/recyclepolyester/img/210222_item02_sp.jpg)\n00 White/09 Black\n\n*Percentage of fabric",
+          "outboundRoots": [
+            "https://uniqlo.com/en/sustainability/cmn/img/common/logo.svg",
+            "https://uniqlo.com/en/sustainability",
+            "https://uniqlo.com/en/sustainability/planet",
+            "https://uniqlo.com/en/sustainability/planet/special/recyclepolyester",
+            "https://uniqlo.com/jp/ja/contents/sustainability/planet/special/recyclepolyester",
+            "https://uniqlo.com/en/sustainability/planet/special/recyclepolyester/img/fluffyfleece/cover.jpg",
+            "https://uniqlo.com/en/sustainability/planet/special/recyclepolyester/img/fluffyfleece/cover_sp.jpg",
+            "https://uniqlo.com/en/sustainability/planet/special/recyclepolyester/img/fluffyfleece/flow.svg",
+            "https://uniqlo.com/en/sustainability/planet/special/recyclepolyester/img/fluffyfleece/flow_sp.svg",
+            "https://uniqlo.com/en/sustainability/planet/special/recyclepolyester/img/fluffyfleece/recycledpolyester.svg",
+            "https://uniqlo.com/en/sustainability/planet/special/recyclepolyester/img/fluffyfleece/fluffyfleece_item01.jpg",
+            "https://uniqlo.com/en/sustainability/planet/special/recyclepolyester/img/fluffyfleece/fluffyfleece_item02.jpg",
+            "https://uniqlo.com",
+            "https://uniqlo.com/en/sustainability/planet/special/recyclepolyester/img/fluffyfleece/210506_flow_dry.svg",
+            "https://uniqlo.com/en/sustainability/planet/special/recyclepolyester/img/fluffyfleece/210506_flow_dry_sp.svg",
+            "https://uniqlo.com/en/sustainability/planet/special/recyclepolyester/img/210222_item01.jpg",
+            "https://uniqlo.com/en/sustainability/planet/special/recyclepolyester/img/210222_item01_sp.jpg",
+            "https://uniqlo.com/en/sustainability/planet/special/recyclepolyester/img/210222_item02.jpg",
+            "https://uniqlo.com/en/sustainability/planet/special/recyclepolyester/img/210222_item02_sp.jpg",
+            "https://uniqlo.com"
+          ],
+          "quotes": [
+            {
+              "text": "2 Estimate made by Toray Industries based on public data issued by Kyoei Sangyo Co., Ltd.",
+              "polarity": "SUPPORTS"
+            },
+            {
+              "text": "!RECYCLED POLYESTER Recycled polyester made from plastic bottles are used as a part of material of Dry-EX Polo Shirt.",
+              "polarity": "SUPPORTS"
+            }
+          ]
+        }
+      ],
+      "leakageFilteredL1": 1,
+      "leakageFilteredL2": 0,
+      "nFetched": 8
+    }
+  ],
+  "derivedFrom": "gate-b-retrieval-ASA-05.json",
+  "polarityFix": "v2-negation (researcher.ts classifyQuotePolarity, Hari 4)",
+  "flips": 0
+}

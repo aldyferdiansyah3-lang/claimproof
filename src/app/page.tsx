@@ -95,7 +95,11 @@ export default function Home() {
 
         <p className="mt-10 text-xs text-zinc-500 dark:text-zinc-500">
           Built with Gemini · Keenable · Nemotron (NVIDIA NIM). Benchmarks and
-          method: /benchmarks (coming with the Day 5 holdout run).
+          method:{" "}
+          <a href="/benchmarks" className="underline">
+            /benchmarks
+          </a>{" "}
+          — calibration, Gate B ablation, and the sealed holdout table.
         </p>
       </main>
     </div>

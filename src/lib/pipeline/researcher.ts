@@ -13,7 +13,7 @@ import {
   classifySource,
 } from "../graph/leakage";
 import { canonicalizeUrl, extractOutboundUrls } from "../graph/normalize";
-import type { EvidenceSource, SourceQuote } from "../graph/types";
+import type { EvidenceSource, QuotePolarity, SourceQuote } from "../graph/types";
 import type { SearchProvider } from "../providers/types";
 import type { AtomicAssertion } from "./decomposer";
 
@@ -29,8 +29,70 @@ const MAX_QUOTES_PER_SOURCE = 3;
 const MIN_QUOTE_LEN = 40;
 const MAX_QUOTE_LEN = 400;
 
-/** Debunk language (slice-only heuristic, same pattern as the CL-01 slice). */
-const DEBUNK_RE = /myth|no evidence|not true|false|misleading|debunk|no scientific/i;
+const DEBUNK_PATTERNS: RegExp[] = [
+  /myth/i,
+  /no evidence/i,
+  /not true/i,
+  /false/i,
+  /misleading/i,
+  /debunk/i,
+  /no scientific/i,
+];
+
+/**
+ * Pola negasi v2 (Hari 4 — temuan Gerbang B, AV-03): sumber primer yang
+ * MENOLAK klaim jarang memakai kata "myth/false" — mereka memakai negasi
+ * ("recommends against", "has not authorized or approved", "should not
+ * use", "only ... within clinical trials"). Regex v1 hanya berisi 7 kata
+ * di atas, sehingga 7 sumber primer kontra AV-03 semuanya terlabel
+ * SUPPORTS dan klaim diputus Substantiated (conf 0,946) padahal ground
+ * truth Unverifiable.
+ *
+ * Jebakan pola negasi (AV-04): polaritas itu RELATIF terhadap asersi.
+ * Asersi "masks are not effective" DIDUKUNG oleh kutipan "They are NOT
+ * effective..." — negasi di kutipan MENCERMINKAN negasi di asersi, bukan
+ * membantahnya. Karena itu pola negasi HANYA diterapkan bila asersinya
+ * sendiri tidak mengandung negasi; pola debunk klasik tetap selalu
+ * diterapkan. Keterbatasan yang diakui: kutipan positif yang membantah
+ * asersi bernegasi ("masks ARE effective") tetap terlabel SUPPORTS —
+ * heuristik slice-only tidak bisa membedakan itu tanpa LLM.
+ */
+const NEGATION_PATTERNS: RegExp[] = [
+  /recommends?\s+against/i,
+  /recommendation\s+against/i,
+  /not\s+(authorized|approved)/i,
+  /has\s+not\s+(authorized|approved)/i,
+  /have\s+not\s+(authorized|approved)/i,
+  /not\s+been\s+(authorized|approved)/i,
+  /should\s+not\s+(use|be\s+used)/i,
+  /do\s+not\s+use/i,
+  /not\s+recommended/i,
+  /advis(?:e|es|ing)\s+against/i,
+  /warns?\s+against/i,
+  /only\s+be\s+used\b[^.]{0,120}\bwithin\s+clinical\s+trials/i,
+  /\bnot\s+effective\b/i,
+  /\bineffective\b/i,
+];
+
+const ASSERTION_NEGATION_RE = /\b(not|never|n't)\b/i;
+
+/**
+ * Polarity of one quote sentence (slice-only heuristic).
+ * @param text quote sentence
+ * @param assertionText assertion the quote is evidence for — when it
+ *   contains a negation, v2 negation patterns are suppressed (AV-04 rule).
+ */
+export function classifyQuotePolarity(
+  text: string,
+  assertionText?: string,
+): QuotePolarity {
+  if (DEBUNK_PATTERNS.some((re) => re.test(text))) return "CONTRADICTS";
+  if (assertionText && ASSERTION_NEGATION_RE.test(assertionText)) {
+    return "SUPPORTS";
+  }
+  if (NEGATION_PATTERNS.some((re) => re.test(text))) return "CONTRADICTS";
+  return "SUPPORTS";
+}
 
 const MONTHS: Record<string, string> = {
   january: "01",
@@ -112,7 +174,11 @@ function assertionKeywords(assertion: string): string[] {
     .filter((t) => t.length >= 3 && !stop.has(t));
 }
 
-function extractQuoteCandidates(
+/** Extract quote candidates from fetched markdown for one assertion.
+ * Exported so the Hari 4 polarity re-checkpoint can re-derive quotes
+ * deterministically from stored snapshot markdown (same URLs, same
+ * markdown — only the polarity classifier changed). */
+export function extractQuoteCandidates(
   markdown: string,
   assertion: AtomicAssertion,
 ): SourceQuote[] {
@@ -145,7 +211,7 @@ function extractQuoteCandidates(
     seen.add(clean);
     out.push({
       text: clean,
-      polarity: DEBUNK_RE.test(clean) ? "CONTRADICTS" : "SUPPORTS",
+      polarity: classifyQuotePolarity(clean, assertion.text),
     });
     if (out.length >= MAX_QUOTES_PER_SOURCE) break;
   }

@@ -1,0 +1,2270 @@
+{
+  "run_id": "calibrate-2026-12-04",
+  "run_at_utc": "2026-12-04T05:16:35.098Z",
+  "manifest_version": "1.1",
+  "manifest_sha256": "231e0ed59ead4a194ccc9baae96b23bfed4ba5388ef9324aeb6c36d7ad5e4af5",
+  "method": "Grid search deterministik 6x5x5=150 kombinasi (tau x theta_VGR x rho_con), replay Tahap 2b+4 B0 (tanpa Skeptic) di atas snapshot kalibrasi pasca-perbaikan polaritas v2-negasi (cal-retrieval-*). 0 panggilan LLM. Objektif leksikografis: min FSR -> min Brier -> maks akurasi -> maks echo-caught -> min jarak L1 ke prior v1.0 (0.50, 0.80, 0.30). Holdout TIDAK disentuh.",
+  "prior_v10": {
+    "tau": 0.5,
+    "vgrThreshold": 0.8,
+    "contradictionRatio": 0.3
+  },
+  "replayValidation": {
+    "statusMismatches": 0,
+    "maxConfidenceDrift": 0.00003,
+    "note": "Confidence drift mikro berasal dari recency wall-clock (half-life 5 thn); vonis harus 0 mismatch."
+  },
+  "baseline_v10_on_cal_snapshots": {
+    "params": {
+      "tau": 0.5,
+      "vgrThreshold": 0.8,
+      "contradictionRatio": 0.3
+    },
+    "fsr": 0.25,
+    "falseSubstantiated": 3,
+    "accuracy": 0.5333,
+    "brierSup": 0.2045,
+    "echoCaught": 2,
+    "rows": [
+      {
+        "id": "ASA-01",
+        "groundTruth": "Unsupported",
+        "status": "Unsupported",
+        "confidence": 0.7178571428571427,
+        "pSup": 0.3589,
+        "eis": 7,
+        "rawSources": 7
+      },
+      {
+        "id": "ASA-02",
+        "groundTruth": "Unsupported",
+        "status": "Unsupported",
+        "confidence": 0.7259257163515993,
+        "pSup": 0.363,
+        "eis": 6,
+        "rawSources": 6
+      },
+      {
+        "id": "ASA-04",
+        "groundTruth": "Contradicted",
+        "status": "Unsupported",
+        "confidence": 0.5543193778665391,
+        "pSup": 0.2772,
+        "eis": 2,
+        "rawSources": 5
+      },
+      {
+        "id": "ASA-05",
+        "groundTruth": "Unsupported",
+        "status": "Unsupported",
+        "confidence": 0.7218749999999999,
+        "pSup": 0.3609,
+        "eis": 8,
+        "rawSources": 8
+      },
+      {
+        "id": "ASA-07",
+        "groundTruth": "Unsupported",
+        "status": "Unsupported",
+        "confidence": 0.6300050277490807,
+        "pSup": 0.315,
+        "eis": 3,
+        "rawSources": 3
+      },
+      {
+        "id": "ASA-13",
+        "groundTruth": "Contradicted",
+        "status": "Unsupported",
+        "confidence": 0.5935416666666666,
+        "pSup": 0.2968,
+        "eis": 7,
+        "rawSources": 7
+      },
+      {
+        "id": "ASA-17",
+        "groundTruth": "Substantiated",
+        "status": "Unsupported",
+        "confidence": 0.7198879021527935,
+        "pSup": 0.3599,
+        "eis": 6,
+        "rawSources": 7
+      },
+      {
+        "id": "CL-01",
+        "groundTruth": "Unsupported",
+        "status": "Unsupported",
+        "confidence": 0.5290330499618344,
+        "pSup": 0.2645,
+        "eis": 3,
+        "rawSources": 7
+      },
+      {
+        "id": "CL-02",
+        "groundTruth": "Unsupported",
+        "status": "Unsupported",
+        "confidence": 0.7250764376488248,
+        "pSup": 0.3625,
+        "eis": 6,
+        "rawSources": 8
+      },
+      {
+        "id": "CL-04",
+        "groundTruth": "Unsupported",
+        "status": "Substantiated",
+        "confidence": 0.8593749999999999,
+        "pSup": 0.8594,
+        "eis": 7,
+        "rawSources": 7
+      },
+      {
+        "id": "AV-01",
+        "groundTruth": "Substantiated",
+        "status": "Substantiated",
+        "confidence": 0.7842779109335882,
+        "pSup": 0.7843,
+        "eis": 3,
+        "rawSources": 6
+      },
+      {
+        "id": "AV-02",
+        "groundTruth": "Contradicted",
+        "status": "Substantiated",
+        "confidence": 0.6112926136363636,
+        "pSup": 0.6113,
+        "eis": 6,
+        "rawSources": 6
+      },
+      {
+        "id": "AV-03",
+        "groundTruth": "Unverifiable",
+        "status": "Unsupported",
+        "confidence": 0.567692826211532,
+        "pSup": 0.2838,
+        "eis": 6,
+        "rawSources": 7
+      },
+      {
+        "id": "AV-04",
+        "groundTruth": "Unsupported",
+        "status": "Substantiated",
+        "confidence": 0.7359343112244897,
+        "pSup": 0.7359,
+        "eis": 7,
+        "rawSources": 8
+      },
+      {
+        "id": "AV-05",
+        "groundTruth": "Substantiated",
+        "status": "Substantiated",
+        "confidence": 0.858703928697537,
+        "pSup": 0.8587,
+        "eis": 3,
+        "rawSources": 7
+      }
+    ]
+  },
+  "winner": {
+    "params": {
+      "tau": 0.5,
+      "vgrThreshold": 0.8,
+      "contradictionRatio": 0.25
+    },
+    "fsr": 0.1667,
+    "falseSubstantiated": 2,
+    "accuracy": 0.5333,
+    "brierSup": 0.1858,
+    "echoCaught": 2,
+    "l1ToPrior": 0.04999999999999999,
+    "deterministicReplay": true,
+    "deterministicReplayMaxConfDrift": 1e-8,
+    "rows": [
+      {
+        "id": "ASA-01",
+        "groundTruth": "Unsupported",
+        "status": "Unsupported",
+        "confidence": 0.7178571428571427,
+        "pSup": 0.3589,
+        "eis": 7,
+        "rawSources": 7
+      },
+      {
+        "id": "ASA-02",
+        "groundTruth": "Unsupported",
+        "status": "Unsupported",
+        "confidence": 0.7259257098717907,
+        "pSup": 0.363,
+        "eis": 6,
+        "rawSources": 6
+      },
+      {
+        "id": "ASA-04",
+        "groundTruth": "Contradicted",
+        "status": "Unsupported",
+        "confidence": 0.5543193778665391,
+        "pSup": 0.2772,
+        "eis": 2,
+        "rawSources": 5
+      },
+      {
+        "id": "ASA-05",
+        "groundTruth": "Unsupported",
+        "status": "Unsupported",
+        "confidence": 0.7218749999999999,
+        "pSup": 0.3609,
+        "eis": 8,
+        "rawSources": 8
+      },
+      {
+        "id": "ASA-07",
+        "groundTruth": "Unsupported",
+        "status": "Unsupported",
+        "confidence": 0.6300050216177341,
+        "pSup": 0.315,
+        "eis": 3,
+        "rawSources": 3
+      },
+      {
+        "id": "ASA-13",
+        "groundTruth": "Contradicted",
+        "status": "Unsupported",
+        "confidence": 0.5935416666666666,
+        "pSup": 0.2968,
+        "eis": 7,
+        "rawSources": 7
+      },
+      {
+        "id": "ASA-17",
+        "groundTruth": "Substantiated",
+        "status": "Unsupported",
+        "confidence": 0.7198878940574379,
+        "pSup": 0.3599,
+        "eis": 6,
+        "rawSources": 7
+      },
+      {
+        "id": "CL-01",
+        "groundTruth": "Unsupported",
+        "status": "Unsupported",
+        "confidence": 0.5290330319426414,
+        "pSup": 0.2645,
+        "eis": 3,
+        "rawSources": 7
+      },
+      {
+        "id": "CL-02",
+        "groundTruth": "Unsupported",
+        "status": "Unsupported",
+        "confidence": 0.725076431346794,
+        "pSup": 0.3625,
+        "eis": 6,
+        "rawSources": 8
+      },
+      {
+        "id": "CL-04",
+        "groundTruth": "Unsupported",
+        "status": "Substantiated",
+        "confidence": 0.8593749999999999,
+        "pSup": 0.8594,
+        "eis": 7,
+        "rawSources": 7
+      },
+      {
+        "id": "AV-01",
+        "groundTruth": "Substantiated",
+        "status": "Substantiated",
+        "confidence": 0.7842779109335882,
+        "pSup": 0.7843,
+        "eis": 3,
+        "rawSources": 6
+      },
+      {
+        "id": "AV-02",
+        "groundTruth": "Contradicted",
+        "status": "Unsupported",
+        "confidence": 0.6112926136363636,
+        "pSup": 0.3056,
+        "eis": 6,
+        "rawSources": 6
+      },
+      {
+        "id": "AV-03",
+        "groundTruth": "Unverifiable",
+        "status": "Unsupported",
+        "confidence": 0.5676928229035363,
+        "pSup": 0.2838,
+        "eis": 6,
+        "rawSources": 7
+      },
+      {
+        "id": "AV-04",
+        "groundTruth": "Unsupported",
+        "status": "Substantiated",
+        "confidence": 0.7359343112244897,
+        "pSup": 0.7359,
+        "eis": 7,
+        "rawSources": 8
+      },
+      {
+        "id": "AV-05",
+        "groundTruth": "Substantiated",
+        "status": "Substantiated",
+        "confidence": 0.8587039230864911,
+        "pSup": 0.8587,
+        "eis": 3,
+        "rawSources": 7
+      }
+    ]
+  },
+  "grid": [
+    {
+      "params": {
+        "tau": 0.5,
+        "vgrThreshold": 0.8,
+        "contradictionRatio": 0.25
+      },
+      "fsr": 0.1667,
+      "falseSubstantiated": 2,
+      "accuracy": 0.5333,
+      "brierSup": 0.1858,
+      "echoCaught": 2,
+      "l1ToPrior": 0.04999999999999999
+    },
+    {
+      "params": {
+        "tau": 0.5,
+        "vgrThreshold": 0.85,
+        "contradictionRatio": 0.25
+      },
+      "fsr": 0.1667,
+      "falseSubstantiated": 2,
+      "accuracy": 0.5333,
+      "brierSup": 0.1858,
+      "echoCaught": 2,
+      "l1ToPrior": 0.09999999999999992
+    },
+    {
+      "params": {
+        "tau": 0.45,
+        "vgrThreshold": 0.8,
+        "contradictionRatio": 0.25
+      },
+      "fsr": 0.1667,
+      "falseSubstantiated": 2,
+      "accuracy": 0.5333,
+      "brierSup": 0.1858,
+      "echoCaught": 2,
+      "l1ToPrior": 0.09999999999999998
+    },
+    {
+      "params": {
+        "tau": 0.5,
+        "vgrThreshold": 0.8,
+        "contradictionRatio": 0.2
+      },
+      "fsr": 0.1667,
+      "falseSubstantiated": 2,
+      "accuracy": 0.5333,
+      "brierSup": 0.1858,
+      "echoCaught": 2,
+      "l1ToPrior": 0.09999999999999998
+    },
+    {
+      "params": {
+        "tau": 0.5,
+        "vgrThreshold": 0.75,
+        "contradictionRatio": 0.25
+      },
+      "fsr": 0.1667,
+      "falseSubstantiated": 2,
+      "accuracy": 0.5333,
+      "brierSup": 0.1858,
+      "echoCaught": 2,
+      "l1ToPrior": 0.10000000000000003
+    },
+    {
+      "params": {
+        "tau": 0.55,
+        "vgrThreshold": 0.8,
+        "contradictionRatio": 0.25
+      },
+      "fsr": 0.1667,
+      "falseSubstantiated": 2,
+      "accuracy": 0.5333,
+      "brierSup": 0.1858,
+      "echoCaught": 2,
+      "l1ToPrior": 0.10000000000000003
+    },
+    {
+      "params": {
+        "tau": 0.45,
+        "vgrThreshold": 0.85,
+        "contradictionRatio": 0.25
+      },
+      "fsr": 0.1667,
+      "falseSubstantiated": 2,
+      "accuracy": 0.5333,
+      "brierSup": 0.1858,
+      "echoCaught": 2,
+      "l1ToPrior": 0.1499999999999999
+    },
+    {
+      "params": {
+        "tau": 0.5,
+        "vgrThreshold": 0.85,
+        "contradictionRatio": 0.2
+      },
+      "fsr": 0.1667,
+      "falseSubstantiated": 2,
+      "accuracy": 0.5333,
+      "brierSup": 0.1858,
+      "echoCaught": 2,
+      "l1ToPrior": 0.1499999999999999
+    },
+    {
+      "params": {
+        "tau": 0.4,
+        "vgrThreshold": 0.8,
+        "contradictionRatio": 0.25
+      },
+      "fsr": 0.1667,
+      "falseSubstantiated": 2,
+      "accuracy": 0.5333,
+      "brierSup": 0.1858,
+      "echoCaught": 2,
+      "l1ToPrior": 0.14999999999999997
+    },
+    {
+      "params": {
+        "tau": 0.45,
+        "vgrThreshold": 0.8,
+        "contradictionRatio": 0.2
+      },
+      "fsr": 0.1667,
+      "falseSubstantiated": 2,
+      "accuracy": 0.5333,
+      "brierSup": 0.1858,
+      "echoCaught": 2,
+      "l1ToPrior": 0.14999999999999997
+    },
+    {
+      "params": {
+        "tau": 0.5,
+        "vgrThreshold": 0.9,
+        "contradictionRatio": 0.25
+      },
+      "fsr": 0.1667,
+      "falseSubstantiated": 2,
+      "accuracy": 0.5333,
+      "brierSup": 0.1858,
+      "echoCaught": 2,
+      "l1ToPrior": 0.14999999999999997
+    },
+    {
+      "params": {
+        "tau": 0.55,
+        "vgrThreshold": 0.85,
+        "contradictionRatio": 0.25
+      },
+      "fsr": 0.1667,
+      "falseSubstantiated": 2,
+      "accuracy": 0.5333,
+      "brierSup": 0.1858,
+      "echoCaught": 2,
+      "l1ToPrior": 0.14999999999999997
+    },
+    {
+      "params": {
+        "tau": 0.6,
+        "vgrThreshold": 0.8,
+        "contradictionRatio": 0.25
+      },
+      "fsr": 0.1667,
+      "falseSubstantiated": 2,
+      "accuracy": 0.5333,
+      "brierSup": 0.1858,
+      "echoCaught": 2,
+      "l1ToPrior": 0.14999999999999997
+    },
+    {
+      "params": {
+        "tau": 0.45,
+        "vgrThreshold": 0.75,
+        "contradictionRatio": 0.25
+      },
+      "fsr": 0.1667,
+      "falseSubstantiated": 2,
+      "accuracy": 0.5333,
+      "brierSup": 0.1858,
+      "echoCaught": 2,
+      "l1ToPrior": 0.15000000000000002
+    },
+    {
+      "params": {
+        "tau": 0.5,
+        "vgrThreshold": 0.75,
+        "contradictionRatio": 0.2
+      },
+      "fsr": 0.1667,
+      "falseSubstantiated": 2,
+      "accuracy": 0.5333,
+      "brierSup": 0.1858,
+      "echoCaught": 2,
+      "l1ToPrior": 0.15000000000000002
+    },
+    {
+      "params": {
+        "tau": 0.55,
+        "vgrThreshold": 0.8,
+        "contradictionRatio": 0.2
+      },
+      "fsr": 0.1667,
+      "falseSubstantiated": 2,
+      "accuracy": 0.5333,
+      "brierSup": 0.1858,
+      "echoCaught": 2,
+      "l1ToPrior": 0.15000000000000002
+    },
+    {
+      "params": {
+        "tau": 0.5,
+        "vgrThreshold": 0.7,
+        "contradictionRatio": 0.25
+      },
+      "fsr": 0.1667,
+      "falseSubstantiated": 2,
+      "accuracy": 0.5333,
+      "brierSup": 0.1858,
+      "echoCaught": 2,
+      "l1ToPrior": 0.15000000000000008
+    },
+    {
+      "params": {
+        "tau": 0.55,
+        "vgrThreshold": 0.75,
+        "contradictionRatio": 0.25
+      },
+      "fsr": 0.1667,
+      "falseSubstantiated": 2,
+      "accuracy": 0.5333,
+      "brierSup": 0.1858,
+      "echoCaught": 2,
+      "l1ToPrior": 0.15000000000000008
+    },
+    {
+      "params": {
+        "tau": 0.4,
+        "vgrThreshold": 0.85,
+        "contradictionRatio": 0.25
+      },
+      "fsr": 0.1667,
+      "falseSubstantiated": 2,
+      "accuracy": 0.5333,
+      "brierSup": 0.1858,
+      "echoCaught": 2,
+      "l1ToPrior": 0.1999999999999999
+    },
+    {
+      "params": {
+        "tau": 0.45,
+        "vgrThreshold": 0.85,
+        "contradictionRatio": 0.2
+      },
+      "fsr": 0.1667,
+      "falseSubstantiated": 2,
+      "accuracy": 0.5333,
+      "brierSup": 0.1858,
+      "echoCaught": 2,
+      "l1ToPrior": 0.1999999999999999
+    },
+    {
+      "params": {
+        "tau": 0.6,
+        "vgrThreshold": 0.85,
+        "contradictionRatio": 0.25
+      },
+      "fsr": 0.1667,
+      "falseSubstantiated": 2,
+      "accuracy": 0.5333,
+      "brierSup": 0.1858,
+      "echoCaught": 2,
+      "l1ToPrior": 0.1999999999999999
+    },
+    {
+      "params": {
+        "tau": 0.4,
+        "vgrThreshold": 0.8,
+        "contradictionRatio": 0.2
+      },
+      "fsr": 0.1667,
+      "falseSubstantiated": 2,
+      "accuracy": 0.5333,
+      "brierSup": 0.1858,
+      "echoCaught": 2,
+      "l1ToPrior": 0.19999999999999996
+    },
+    {
+      "params": {
+        "tau": 0.45,
+        "vgrThreshold": 0.9,
+        "contradictionRatio": 0.25
+      },
+      "fsr": 0.1667,
+      "falseSubstantiated": 2,
+      "accuracy": 0.5333,
+      "brierSup": 0.1858,
+      "echoCaught": 2,
+      "l1ToPrior": 0.19999999999999996
+    },
+    {
+      "params": {
+        "tau": 0.5,
+        "vgrThreshold": 0.9,
+        "contradictionRatio": 0.2
+      },
+      "fsr": 0.1667,
+      "falseSubstantiated": 2,
+      "accuracy": 0.5333,
+      "brierSup": 0.1858,
+      "echoCaught": 2,
+      "l1ToPrior": 0.19999999999999996
+    },
+    {
+      "params": {
+        "tau": 0.55,
+        "vgrThreshold": 0.85,
+        "contradictionRatio": 0.2
+      },
+      "fsr": 0.1667,
+      "falseSubstantiated": 2,
+      "accuracy": 0.5333,
+      "brierSup": 0.1858,
+      "echoCaught": 2,
+      "l1ToPrior": 0.19999999999999996
+    },
+    {
+      "params": {
+        "tau": 0.6,
+        "vgrThreshold": 0.8,
+        "contradictionRatio": 0.2
+      },
+      "fsr": 0.1667,
+      "falseSubstantiated": 2,
+      "accuracy": 0.5333,
+      "brierSup": 0.1858,
+      "echoCaught": 2,
+      "l1ToPrior": 0.19999999999999996
+    },
+    {
+      "params": {
+        "tau": 0.35,
+        "vgrThreshold": 0.8,
+        "contradictionRatio": 0.25
+      },
+      "fsr": 0.1667,
+      "falseSubstantiated": 2,
+      "accuracy": 0.5333,
+      "brierSup": 0.1858,
+      "echoCaught": 2,
+      "l1ToPrior": 0.2
+    },
+    {
+      "params": {
+        "tau": 0.4,
+        "vgrThreshold": 0.75,
+        "contradictionRatio": 0.25
+      },
+      "fsr": 0.1667,
+      "falseSubstantiated": 2,
+      "accuracy": 0.5333,
+      "brierSup": 0.1858,
+      "echoCaught": 2,
+      "l1ToPrior": 0.2
+    },
+    {
+      "params": {
+        "tau": 0.45,
+        "vgrThreshold": 0.75,
+        "contradictionRatio": 0.2
+      },
+      "fsr": 0.1667,
+      "falseSubstantiated": 2,
+      "accuracy": 0.5333,
+      "brierSup": 0.1858,
+      "echoCaught": 2,
+      "l1ToPrior": 0.2
+    },
+    {
+      "params": {
+        "tau": 0.55,
+        "vgrThreshold": 0.9,
+        "contradictionRatio": 0.25
+      },
+      "fsr": 0.1667,
+      "falseSubstantiated": 2,
+      "accuracy": 0.5333,
+      "brierSup": 0.1858,
+      "echoCaught": 2,
+      "l1ToPrior": 0.2
+    },
+    {
+      "params": {
+        "tau": 0.6,
+        "vgrThreshold": 0.75,
+        "contradictionRatio": 0.25
+      },
+      "fsr": 0.1667,
+      "falseSubstantiated": 2,
+      "accuracy": 0.5333,
+      "brierSup": 0.1858,
+      "echoCaught": 2,
+      "l1ToPrior": 0.2
+    },
+    {
+      "params": {
+        "tau": 0.45,
+        "vgrThreshold": 0.7,
+        "contradictionRatio": 0.25
+      },
+      "fsr": 0.1667,
+      "falseSubstantiated": 2,
+      "accuracy": 0.5333,
+      "brierSup": 0.1858,
+      "echoCaught": 2,
+      "l1ToPrior": 0.20000000000000007
+    },
+    {
+      "params": {
+        "tau": 0.5,
+        "vgrThreshold": 0.7,
+        "contradictionRatio": 0.2
+      },
+      "fsr": 0.1667,
+      "falseSubstantiated": 2,
+      "accuracy": 0.5333,
+      "brierSup": 0.1858,
+      "echoCaught": 2,
+      "l1ToPrior": 0.20000000000000007
+    },
+    {
+      "params": {
+        "tau": 0.55,
+        "vgrThreshold": 0.75,
+        "contradictionRatio": 0.2
+      },
+      "fsr": 0.1667,
+      "falseSubstantiated": 2,
+      "accuracy": 0.5333,
+      "brierSup": 0.1858,
+      "echoCaught": 2,
+      "l1ToPrior": 0.20000000000000007
+    },
+    {
+      "params": {
+        "tau": 0.55,
+        "vgrThreshold": 0.7,
+        "contradictionRatio": 0.25
+      },
+      "fsr": 0.1667,
+      "falseSubstantiated": 2,
+      "accuracy": 0.5333,
+      "brierSup": 0.1858,
+      "echoCaught": 2,
+      "l1ToPrior": 0.20000000000000012
+    },
+    {
+      "params": {
+        "tau": 0.4,
+        "vgrThreshold": 0.85,
+        "contradictionRatio": 0.2
+      },
+      "fsr": 0.1667,
+      "falseSubstantiated": 2,
+      "accuracy": 0.5333,
+      "brierSup": 0.1858,
+      "echoCaught": 2,
+      "l1ToPrior": 0.2499999999999999
+    },
+    {
+      "params": {
+        "tau": 0.6,
+        "vgrThreshold": 0.85,
+        "contradictionRatio": 0.2
+      },
+      "fsr": 0.1667,
+      "falseSubstantiated": 2,
+      "accuracy": 0.5333,
+      "brierSup": 0.1858,
+      "echoCaught": 2,
+      "l1ToPrior": 0.2499999999999999
+    },
+    {
+      "params": {
+        "tau": 0.35,
+        "vgrThreshold": 0.85,
+        "contradictionRatio": 0.25
+      },
+      "fsr": 0.1667,
+      "falseSubstantiated": 2,
+      "accuracy": 0.5333,
+      "brierSup": 0.1858,
+      "echoCaught": 2,
+      "l1ToPrior": 0.24999999999999994
+    },
+    {
+      "params": {
+        "tau": 0.4,
+        "vgrThreshold": 0.9,
+        "contradictionRatio": 0.25
+      },
+      "fsr": 0.1667,
+      "falseSubstantiated": 2,
+      "accuracy": 0.5333,
+      "brierSup": 0.1858,
+      "echoCaught": 2,
+      "l1ToPrior": 0.24999999999999994
+    },
+    {
+      "params": {
+        "tau": 0.45,
+        "vgrThreshold": 0.9,
+        "contradictionRatio": 0.2
+      },
+      "fsr": 0.1667,
+      "falseSubstantiated": 2,
+      "accuracy": 0.5333,
+      "brierSup": 0.1858,
+      "echoCaught": 2,
+      "l1ToPrior": 0.24999999999999994
+    },
+    {
+      "params": {
+        "tau": 0.6,
+        "vgrThreshold": 0.9,
+        "contradictionRatio": 0.25
+      },
+      "fsr": 0.1667,
+      "falseSubstantiated": 2,
+      "accuracy": 0.5333,
+      "brierSup": 0.1858,
+      "echoCaught": 2,
+      "l1ToPrior": 0.24999999999999994
+    },
+    {
+      "params": {
+        "tau": 0.35,
+        "vgrThreshold": 0.8,
+        "contradictionRatio": 0.2
+      },
+      "fsr": 0.1667,
+      "falseSubstantiated": 2,
+      "accuracy": 0.5333,
+      "brierSup": 0.1858,
+      "echoCaught": 2,
+      "l1ToPrior": 0.25
+    },
+    {
+      "params": {
+        "tau": 0.4,
+        "vgrThreshold": 0.75,
+        "contradictionRatio": 0.2
+      },
+      "fsr": 0.1667,
+      "falseSubstantiated": 2,
+      "accuracy": 0.5333,
+      "brierSup": 0.1858,
+      "echoCaught": 2,
+      "l1ToPrior": 0.25
+    },
+    {
+      "params": {
+        "tau": 0.55,
+        "vgrThreshold": 0.9,
+        "contradictionRatio": 0.2
+      },
+      "fsr": 0.1667,
+      "falseSubstantiated": 2,
+      "accuracy": 0.5333,
+      "brierSup": 0.1858,
+      "echoCaught": 2,
+      "l1ToPrior": 0.25
+    },
+    {
+      "params": {
+        "tau": 0.6,
+        "vgrThreshold": 0.75,
+        "contradictionRatio": 0.2
+      },
+      "fsr": 0.1667,
+      "falseSubstantiated": 2,
+      "accuracy": 0.5333,
+      "brierSup": 0.1858,
+      "echoCaught": 2,
+      "l1ToPrior": 0.25
+    },
+    {
+      "params": {
+        "tau": 0.35,
+        "vgrThreshold": 0.75,
+        "contradictionRatio": 0.25
+      },
+      "fsr": 0.1667,
+      "falseSubstantiated": 2,
+      "accuracy": 0.5333,
+      "brierSup": 0.1858,
+      "echoCaught": 2,
+      "l1ToPrior": 0.25000000000000006
+    },
+    {
+      "params": {
+        "tau": 0.4,
+        "vgrThreshold": 0.7,
+        "contradictionRatio": 0.25
+      },
+      "fsr": 0.1667,
+      "falseSubstantiated": 2,
+      "accuracy": 0.5333,
+      "brierSup": 0.1858,
+      "echoCaught": 2,
+      "l1ToPrior": 0.25000000000000006
+    },
+    {
+      "params": {
+        "tau": 0.45,
+        "vgrThreshold": 0.7,
+        "contradictionRatio": 0.2
+      },
+      "fsr": 0.1667,
+      "falseSubstantiated": 2,
+      "accuracy": 0.5333,
+      "brierSup": 0.1858,
+      "echoCaught": 2,
+      "l1ToPrior": 0.25000000000000006
+    },
+    {
+      "params": {
+        "tau": 0.6,
+        "vgrThreshold": 0.7,
+        "contradictionRatio": 0.25
+      },
+      "fsr": 0.1667,
+      "falseSubstantiated": 2,
+      "accuracy": 0.5333,
+      "brierSup": 0.1858,
+      "echoCaught": 2,
+      "l1ToPrior": 0.25000000000000006
+    },
+    {
+      "params": {
+        "tau": 0.55,
+        "vgrThreshold": 0.7,
+        "contradictionRatio": 0.2
+      },
+      "fsr": 0.1667,
+      "falseSubstantiated": 2,
+      "accuracy": 0.5333,
+      "brierSup": 0.1858,
+      "echoCaught": 2,
+      "l1ToPrior": 0.2500000000000001
+    },
+    {
+      "params": {
+        "tau": 0.35,
+        "vgrThreshold": 0.85,
+        "contradictionRatio": 0.2
+      },
+      "fsr": 0.1667,
+      "falseSubstantiated": 2,
+      "accuracy": 0.5333,
+      "brierSup": 0.1858,
+      "echoCaught": 2,
+      "l1ToPrior": 0.29999999999999993
+    },
+    {
+      "params": {
+        "tau": 0.4,
+        "vgrThreshold": 0.9,
+        "contradictionRatio": 0.2
+      },
+      "fsr": 0.1667,
+      "falseSubstantiated": 2,
+      "accuracy": 0.5333,
+      "brierSup": 0.1858,
+      "echoCaught": 2,
+      "l1ToPrior": 0.29999999999999993
+    },
+    {
+      "params": {
+        "tau": 0.6,
+        "vgrThreshold": 0.9,
+        "contradictionRatio": 0.2
+      },
+      "fsr": 0.1667,
+      "falseSubstantiated": 2,
+      "accuracy": 0.5333,
+      "brierSup": 0.1858,
+      "echoCaught": 2,
+      "l1ToPrior": 0.29999999999999993
+    },
+    {
+      "params": {
+        "tau": 0.35,
+        "vgrThreshold": 0.9,
+        "contradictionRatio": 0.25
+      },
+      "fsr": 0.1667,
+      "falseSubstantiated": 2,
+      "accuracy": 0.5333,
+      "brierSup": 0.1858,
+      "echoCaught": 2,
+      "l1ToPrior": 0.3
+    },
+    {
+      "params": {
+        "tau": 0.35,
+        "vgrThreshold": 0.75,
+        "contradictionRatio": 0.2
+      },
+      "fsr": 0.1667,
+      "falseSubstantiated": 2,
+      "accuracy": 0.5333,
+      "brierSup": 0.1858,
+      "echoCaught": 2,
+      "l1ToPrior": 0.30000000000000004
+    },
+    {
+      "params": {
+        "tau": 0.4,
+        "vgrThreshold": 0.7,
+        "contradictionRatio": 0.2
+      },
+      "fsr": 0.1667,
+      "falseSubstantiated": 2,
+      "accuracy": 0.5333,
+      "brierSup": 0.1858,
+      "echoCaught": 2,
+      "l1ToPrior": 0.30000000000000004
+    },
+    {
+      "params": {
+        "tau": 0.6,
+        "vgrThreshold": 0.7,
+        "contradictionRatio": 0.2
+      },
+      "fsr": 0.1667,
+      "falseSubstantiated": 2,
+      "accuracy": 0.5333,
+      "brierSup": 0.1858,
+      "echoCaught": 2,
+      "l1ToPrior": 0.30000000000000004
+    },
+    {
+      "params": {
+        "tau": 0.35,
+        "vgrThreshold": 0.7,
+        "contradictionRatio": 0.25
+      },
+      "fsr": 0.1667,
+      "falseSubstantiated": 2,
+      "accuracy": 0.5333,
+      "brierSup": 0.1858,
+      "echoCaught": 2,
+      "l1ToPrior": 0.3000000000000001
+    },
+    {
+      "params": {
+        "tau": 0.35,
+        "vgrThreshold": 0.9,
+        "contradictionRatio": 0.2
+      },
+      "fsr": 0.1667,
+      "falseSubstantiated": 2,
+      "accuracy": 0.5333,
+      "brierSup": 0.1858,
+      "echoCaught": 2,
+      "l1ToPrior": 0.35
+    },
+    {
+      "params": {
+        "tau": 0.35,
+        "vgrThreshold": 0.7,
+        "contradictionRatio": 0.2
+      },
+      "fsr": 0.1667,
+      "falseSubstantiated": 2,
+      "accuracy": 0.5333,
+      "brierSup": 0.1858,
+      "echoCaught": 2,
+      "l1ToPrior": 0.3500000000000001
+    },
+    {
+      "params": {
+        "tau": 0.5,
+        "vgrThreshold": 0.8,
+        "contradictionRatio": 0.3
+      },
+      "fsr": 0.25,
+      "falseSubstantiated": 3,
+      "accuracy": 0.5333,
+      "brierSup": 0.2045,
+      "echoCaught": 2,
+      "l1ToPrior": 0
+    },
+    {
+      "params": {
+        "tau": 0.5,
+        "vgrThreshold": 0.85,
+        "contradictionRatio": 0.3
+      },
+      "fsr": 0.25,
+      "falseSubstantiated": 3,
+      "accuracy": 0.5333,
+      "brierSup": 0.2045,
+      "echoCaught": 2,
+      "l1ToPrior": 0.04999999999999993
+    },
+    {
+      "params": {
+        "tau": 0.45,
+        "vgrThreshold": 0.8,
+        "contradictionRatio": 0.3
+      },
+      "fsr": 0.25,
+      "falseSubstantiated": 3,
+      "accuracy": 0.5333,
+      "brierSup": 0.2045,
+      "echoCaught": 2,
+      "l1ToPrior": 0.04999999999999999
+    },
+    {
+      "params": {
+        "tau": 0.5,
+        "vgrThreshold": 0.8,
+        "contradictionRatio": 0.35
+      },
+      "fsr": 0.25,
+      "falseSubstantiated": 3,
+      "accuracy": 0.5333,
+      "brierSup": 0.2045,
+      "echoCaught": 2,
+      "l1ToPrior": 0.04999999999999999
+    },
+    {
+      "params": {
+        "tau": 0.5,
+        "vgrThreshold": 0.75,
+        "contradictionRatio": 0.3
+      },
+      "fsr": 0.25,
+      "falseSubstantiated": 3,
+      "accuracy": 0.5333,
+      "brierSup": 0.2045,
+      "echoCaught": 2,
+      "l1ToPrior": 0.050000000000000044
+    },
+    {
+      "params": {
+        "tau": 0.55,
+        "vgrThreshold": 0.8,
+        "contradictionRatio": 0.3
+      },
+      "fsr": 0.25,
+      "falseSubstantiated": 3,
+      "accuracy": 0.5333,
+      "brierSup": 0.2045,
+      "echoCaught": 2,
+      "l1ToPrior": 0.050000000000000044
+    },
+    {
+      "params": {
+        "tau": 0.45,
+        "vgrThreshold": 0.85,
+        "contradictionRatio": 0.3
+      },
+      "fsr": 0.25,
+      "falseSubstantiated": 3,
+      "accuracy": 0.5333,
+      "brierSup": 0.2045,
+      "echoCaught": 2,
+      "l1ToPrior": 0.09999999999999992
+    },
+    {
+      "params": {
+        "tau": 0.5,
+        "vgrThreshold": 0.85,
+        "contradictionRatio": 0.35
+      },
+      "fsr": 0.25,
+      "falseSubstantiated": 3,
+      "accuracy": 0.5333,
+      "brierSup": 0.2045,
+      "echoCaught": 2,
+      "l1ToPrior": 0.09999999999999992
+    },
+    {
+      "params": {
+        "tau": 0.4,
+        "vgrThreshold": 0.8,
+        "contradictionRatio": 0.3
+      },
+      "fsr": 0.25,
+      "falseSubstantiated": 3,
+      "accuracy": 0.5333,
+      "brierSup": 0.2045,
+      "echoCaught": 2,
+      "l1ToPrior": 0.09999999999999998
+    },
+    {
+      "params": {
+        "tau": 0.45,
+        "vgrThreshold": 0.8,
+        "contradictionRatio": 0.35
+      },
+      "fsr": 0.25,
+      "falseSubstantiated": 3,
+      "accuracy": 0.5333,
+      "brierSup": 0.2045,
+      "echoCaught": 2,
+      "l1ToPrior": 0.09999999999999998
+    },
+    {
+      "params": {
+        "tau": 0.5,
+        "vgrThreshold": 0.9,
+        "contradictionRatio": 0.3
+      },
+      "fsr": 0.25,
+      "falseSubstantiated": 3,
+      "accuracy": 0.5333,
+      "brierSup": 0.2045,
+      "echoCaught": 2,
+      "l1ToPrior": 0.09999999999999998
+    },
+    {
+      "params": {
+        "tau": 0.55,
+        "vgrThreshold": 0.85,
+        "contradictionRatio": 0.3
+      },
+      "fsr": 0.25,
+      "falseSubstantiated": 3,
+      "accuracy": 0.5333,
+      "brierSup": 0.2045,
+      "echoCaught": 2,
+      "l1ToPrior": 0.09999999999999998
+    },
+    {
+      "params": {
+        "tau": 0.6,
+        "vgrThreshold": 0.8,
+        "contradictionRatio": 0.3
+      },
+      "fsr": 0.25,
+      "falseSubstantiated": 3,
+      "accuracy": 0.5333,
+      "brierSup": 0.2045,
+      "echoCaught": 2,
+      "l1ToPrior": 0.09999999999999998
+    },
+    {
+      "params": {
+        "tau": 0.45,
+        "vgrThreshold": 0.75,
+        "contradictionRatio": 0.3
+      },
+      "fsr": 0.25,
+      "falseSubstantiated": 3,
+      "accuracy": 0.5333,
+      "brierSup": 0.2045,
+      "echoCaught": 2,
+      "l1ToPrior": 0.10000000000000003
+    },
+    {
+      "params": {
+        "tau": 0.5,
+        "vgrThreshold": 0.75,
+        "contradictionRatio": 0.35
+      },
+      "fsr": 0.25,
+      "falseSubstantiated": 3,
+      "accuracy": 0.5333,
+      "brierSup": 0.2045,
+      "echoCaught": 2,
+      "l1ToPrior": 0.10000000000000003
+    },
+    {
+      "params": {
+        "tau": 0.5,
+        "vgrThreshold": 0.8,
+        "contradictionRatio": 0.4
+      },
+      "fsr": 0.25,
+      "falseSubstantiated": 3,
+      "accuracy": 0.5333,
+      "brierSup": 0.2045,
+      "echoCaught": 2,
+      "l1ToPrior": 0.10000000000000003
+    },
+    {
+      "params": {
+        "tau": 0.55,
+        "vgrThreshold": 0.8,
+        "contradictionRatio": 0.35
+      },
+      "fsr": 0.25,
+      "falseSubstantiated": 3,
+      "accuracy": 0.5333,
+      "brierSup": 0.2045,
+      "echoCaught": 2,
+      "l1ToPrior": 0.10000000000000003
+    },
+    {
+      "params": {
+        "tau": 0.5,
+        "vgrThreshold": 0.7,
+        "contradictionRatio": 0.3
+      },
+      "fsr": 0.25,
+      "falseSubstantiated": 3,
+      "accuracy": 0.5333,
+      "brierSup": 0.2045,
+      "echoCaught": 2,
+      "l1ToPrior": 0.10000000000000009
+    },
+    {
+      "params": {
+        "tau": 0.55,
+        "vgrThreshold": 0.75,
+        "contradictionRatio": 0.3
+      },
+      "fsr": 0.25,
+      "falseSubstantiated": 3,
+      "accuracy": 0.5333,
+      "brierSup": 0.2045,
+      "echoCaught": 2,
+      "l1ToPrior": 0.10000000000000009
+    },
+    {
+      "params": {
+        "tau": 0.4,
+        "vgrThreshold": 0.85,
+        "contradictionRatio": 0.3
+      },
+      "fsr": 0.25,
+      "falseSubstantiated": 3,
+      "accuracy": 0.5333,
+      "brierSup": 0.2045,
+      "echoCaught": 2,
+      "l1ToPrior": 0.1499999999999999
+    },
+    {
+      "params": {
+        "tau": 0.45,
+        "vgrThreshold": 0.85,
+        "contradictionRatio": 0.35
+      },
+      "fsr": 0.25,
+      "falseSubstantiated": 3,
+      "accuracy": 0.5333,
+      "brierSup": 0.2045,
+      "echoCaught": 2,
+      "l1ToPrior": 0.1499999999999999
+    },
+    {
+      "params": {
+        "tau": 0.6,
+        "vgrThreshold": 0.85,
+        "contradictionRatio": 0.3
+      },
+      "fsr": 0.25,
+      "falseSubstantiated": 3,
+      "accuracy": 0.5333,
+      "brierSup": 0.2045,
+      "echoCaught": 2,
+      "l1ToPrior": 0.1499999999999999
+    },
+    {
+      "params": {
+        "tau": 0.4,
+        "vgrThreshold": 0.8,
+        "contradictionRatio": 0.35
+      },
+      "fsr": 0.25,
+      "falseSubstantiated": 3,
+      "accuracy": 0.5333,
+      "brierSup": 0.2045,
+      "echoCaught": 2,
+      "l1ToPrior": 0.14999999999999997
+    },
+    {
+      "params": {
+        "tau": 0.45,
+        "vgrThreshold": 0.9,
+        "contradictionRatio": 0.3
+      },
+      "fsr": 0.25,
+      "falseSubstantiated": 3,
+      "accuracy": 0.5333,
+      "brierSup": 0.2045,
+      "echoCaught": 2,
+      "l1ToPrior": 0.14999999999999997
+    },
+    {
+      "params": {
+        "tau": 0.5,
+        "vgrThreshold": 0.85,
+        "contradictionRatio": 0.4
+      },
+      "fsr": 0.25,
+      "falseSubstantiated": 3,
+      "accuracy": 0.5333,
+      "brierSup": 0.2045,
+      "echoCaught": 2,
+      "l1ToPrior": 0.14999999999999997
+    },
+    {
+      "params": {
+        "tau": 0.5,
+        "vgrThreshold": 0.9,
+        "contradictionRatio": 0.35
+      },
+      "fsr": 0.25,
+      "falseSubstantiated": 3,
+      "accuracy": 0.5333,
+      "brierSup": 0.2045,
+      "echoCaught": 2,
+      "l1ToPrior": 0.14999999999999997
+    },
+    {
+      "params": {
+        "tau": 0.55,
+        "vgrThreshold": 0.85,
+        "contradictionRatio": 0.35
+      },
+      "fsr": 0.25,
+      "falseSubstantiated": 3,
+      "accuracy": 0.5333,
+      "brierSup": 0.2045,
+      "echoCaught": 2,
+      "l1ToPrior": 0.14999999999999997
+    },
+    {
+      "params": {
+        "tau": 0.6,
+        "vgrThreshold": 0.8,
+        "contradictionRatio": 0.35
+      },
+      "fsr": 0.25,
+      "falseSubstantiated": 3,
+      "accuracy": 0.5333,
+      "brierSup": 0.2045,
+      "echoCaught": 2,
+      "l1ToPrior": 0.14999999999999997
+    },
+    {
+      "params": {
+        "tau": 0.35,
+        "vgrThreshold": 0.8,
+        "contradictionRatio": 0.3
+      },
+      "fsr": 0.25,
+      "falseSubstantiated": 3,
+      "accuracy": 0.5333,
+      "brierSup": 0.2045,
+      "echoCaught": 2,
+      "l1ToPrior": 0.15000000000000002
+    },
+    {
+      "params": {
+        "tau": 0.4,
+        "vgrThreshold": 0.75,
+        "contradictionRatio": 0.3
+      },
+      "fsr": 0.25,
+      "falseSubstantiated": 3,
+      "accuracy": 0.5333,
+      "brierSup": 0.2045,
+      "echoCaught": 2,
+      "l1ToPrior": 0.15000000000000002
+    },
+    {
+      "params": {
+        "tau": 0.45,
+        "vgrThreshold": 0.75,
+        "contradictionRatio": 0.35
+      },
+      "fsr": 0.25,
+      "falseSubstantiated": 3,
+      "accuracy": 0.5333,
+      "brierSup": 0.2045,
+      "echoCaught": 2,
+      "l1ToPrior": 0.15000000000000002
+    },
+    {
+      "params": {
+        "tau": 0.45,
+        "vgrThreshold": 0.8,
+        "contradictionRatio": 0.4
+      },
+      "fsr": 0.25,
+      "falseSubstantiated": 3,
+      "accuracy": 0.5333,
+      "brierSup": 0.2045,
+      "echoCaught": 2,
+      "l1ToPrior": 0.15000000000000002
+    },
+    {
+      "params": {
+        "tau": 0.55,
+        "vgrThreshold": 0.9,
+        "contradictionRatio": 0.3
+      },
+      "fsr": 0.25,
+      "falseSubstantiated": 3,
+      "accuracy": 0.5333,
+      "brierSup": 0.2045,
+      "echoCaught": 2,
+      "l1ToPrior": 0.15000000000000002
+    },
+    {
+      "params": {
+        "tau": 0.6,
+        "vgrThreshold": 0.75,
+        "contradictionRatio": 0.3
+      },
+      "fsr": 0.25,
+      "falseSubstantiated": 3,
+      "accuracy": 0.5333,
+      "brierSup": 0.2045,
+      "echoCaught": 2,
+      "l1ToPrior": 0.15000000000000002
+    },
+    {
+      "params": {
+        "tau": 0.45,
+        "vgrThreshold": 0.7,
+        "contradictionRatio": 0.3
+      },
+      "fsr": 0.25,
+      "falseSubstantiated": 3,
+      "accuracy": 0.5333,
+      "brierSup": 0.2045,
+      "echoCaught": 2,
+      "l1ToPrior": 0.15000000000000008
+    },
+    {
+      "params": {
+        "tau": 0.5,
+        "vgrThreshold": 0.7,
+        "contradictionRatio": 0.35
+      },
+      "fsr": 0.25,
+      "falseSubstantiated": 3,
+      "accuracy": 0.5333,
+      "brierSup": 0.2045,
+      "echoCaught": 2,
+      "l1ToPrior": 0.15000000000000008
+    },
+    {
+      "params": {
+        "tau": 0.5,
+        "vgrThreshold": 0.75,
+        "contradictionRatio": 0.4
+      },
+      "fsr": 0.25,
+      "falseSubstantiated": 3,
+      "accuracy": 0.5333,
+      "brierSup": 0.2045,
+      "echoCaught": 2,
+      "l1ToPrior": 0.15000000000000008
+    },
+    {
+      "params": {
+        "tau": 0.55,
+        "vgrThreshold": 0.75,
+        "contradictionRatio": 0.35
+      },
+      "fsr": 0.25,
+      "falseSubstantiated": 3,
+      "accuracy": 0.5333,
+      "brierSup": 0.2045,
+      "echoCaught": 2,
+      "l1ToPrior": 0.15000000000000008
+    },
+    {
+      "params": {
+        "tau": 0.55,
+        "vgrThreshold": 0.8,
+        "contradictionRatio": 0.4
+      },
+      "fsr": 0.25,
+      "falseSubstantiated": 3,
+      "accuracy": 0.5333,
+      "brierSup": 0.2045,
+      "echoCaught": 2,
+      "l1ToPrior": 0.15000000000000008
+    },
+    {
+      "params": {
+        "tau": 0.55,
+        "vgrThreshold": 0.7,
+        "contradictionRatio": 0.3
+      },
+      "fsr": 0.25,
+      "falseSubstantiated": 3,
+      "accuracy": 0.5333,
+      "brierSup": 0.2045,
+      "echoCaught": 2,
+      "l1ToPrior": 0.15000000000000013
+    },
+    {
+      "params": {
+        "tau": 0.4,
+        "vgrThreshold": 0.85,
+        "contradictionRatio": 0.35
+      },
+      "fsr": 0.25,
+      "falseSubstantiated": 3,
+      "accuracy": 0.5333,
+      "brierSup": 0.2045,
+      "echoCaught": 2,
+      "l1ToPrior": 0.1999999999999999
+    },
+    {
+      "params": {
+        "tau": 0.6,
+        "vgrThreshold": 0.85,
+        "contradictionRatio": 0.35
+      },
+      "fsr": 0.25,
+      "falseSubstantiated": 3,
+      "accuracy": 0.5333,
+      "brierSup": 0.2045,
+      "echoCaught": 2,
+      "l1ToPrior": 0.1999999999999999
+    },
+    {
+      "params": {
+        "tau": 0.35,
+        "vgrThreshold": 0.85,
+        "contradictionRatio": 0.3
+      },
+      "fsr": 0.25,
+      "falseSubstantiated": 3,
+      "accuracy": 0.5333,
+      "brierSup": 0.2045,
+      "echoCaught": 2,
+      "l1ToPrior": 0.19999999999999996
+    },
+    {
+      "params": {
+        "tau": 0.4,
+        "vgrThreshold": 0.9,
+        "contradictionRatio": 0.3
+      },
+      "fsr": 0.25,
+      "falseSubstantiated": 3,
+      "accuracy": 0.5333,
+      "brierSup": 0.2045,
+      "echoCaught": 2,
+      "l1ToPrior": 0.19999999999999996
+    },
+    {
+      "params": {
+        "tau": 0.45,
+        "vgrThreshold": 0.85,
+        "contradictionRatio": 0.4
+      },
+      "fsr": 0.25,
+      "falseSubstantiated": 3,
+      "accuracy": 0.5333,
+      "brierSup": 0.2045,
+      "echoCaught": 2,
+      "l1ToPrior": 0.19999999999999996
+    },
+    {
+      "params": {
+        "tau": 0.45,
+        "vgrThreshold": 0.9,
+        "contradictionRatio": 0.35
+      },
+      "fsr": 0.25,
+      "falseSubstantiated": 3,
+      "accuracy": 0.5333,
+      "brierSup": 0.2045,
+      "echoCaught": 2,
+      "l1ToPrior": 0.19999999999999996
+    },
+    {
+      "params": {
+        "tau": 0.6,
+        "vgrThreshold": 0.9,
+        "contradictionRatio": 0.3
+      },
+      "fsr": 0.25,
+      "falseSubstantiated": 3,
+      "accuracy": 0.5333,
+      "brierSup": 0.2045,
+      "echoCaught": 2,
+      "l1ToPrior": 0.19999999999999996
+    },
+    {
+      "params": {
+        "tau": 0.35,
+        "vgrThreshold": 0.8,
+        "contradictionRatio": 0.35
+      },
+      "fsr": 0.25,
+      "falseSubstantiated": 3,
+      "accuracy": 0.5333,
+      "brierSup": 0.2045,
+      "echoCaught": 2,
+      "l1ToPrior": 0.2
+    },
+    {
+      "params": {
+        "tau": 0.4,
+        "vgrThreshold": 0.75,
+        "contradictionRatio": 0.35
+      },
+      "fsr": 0.25,
+      "falseSubstantiated": 3,
+      "accuracy": 0.5333,
+      "brierSup": 0.2045,
+      "echoCaught": 2,
+      "l1ToPrior": 0.2
+    },
+    {
+      "params": {
+        "tau": 0.4,
+        "vgrThreshold": 0.8,
+        "contradictionRatio": 0.4
+      },
+      "fsr": 0.25,
+      "falseSubstantiated": 3,
+      "accuracy": 0.5333,
+      "brierSup": 0.2045,
+      "echoCaught": 2,
+      "l1ToPrior": 0.2
+    },
+    {
+      "params": {
+        "tau": 0.5,
+        "vgrThreshold": 0.9,
+        "contradictionRatio": 0.4
+      },
+      "fsr": 0.25,
+      "falseSubstantiated": 3,
+      "accuracy": 0.5333,
+      "brierSup": 0.2045,
+      "echoCaught": 2,
+      "l1ToPrior": 0.2
+    },
+    {
+      "params": {
+        "tau": 0.55,
+        "vgrThreshold": 0.85,
+        "contradictionRatio": 0.4
+      },
+      "fsr": 0.25,
+      "falseSubstantiated": 3,
+      "accuracy": 0.5333,
+      "brierSup": 0.2045,
+      "echoCaught": 2,
+      "l1ToPrior": 0.2
+    },
+    {
+      "params": {
+        "tau": 0.55,
+        "vgrThreshold": 0.9,
+        "contradictionRatio": 0.35
+      },
+      "fsr": 0.25,
+      "falseSubstantiated": 3,
+      "accuracy": 0.5333,
+      "brierSup": 0.2045,
+      "echoCaught": 2,
+      "l1ToPrior": 0.2
+    },
+    {
+      "params": {
+        "tau": 0.6,
+        "vgrThreshold": 0.75,
+        "contradictionRatio": 0.35
+      },
+      "fsr": 0.25,
+      "falseSubstantiated": 3,
+      "accuracy": 0.5333,
+      "brierSup": 0.2045,
+      "echoCaught": 2,
+      "l1ToPrior": 0.2
+    },
+    {
+      "params": {
+        "tau": 0.6,
+        "vgrThreshold": 0.8,
+        "contradictionRatio": 0.4
+      },
+      "fsr": 0.25,
+      "falseSubstantiated": 3,
+      "accuracy": 0.5333,
+      "brierSup": 0.2045,
+      "echoCaught": 2,
+      "l1ToPrior": 0.2
+    },
+    {
+      "params": {
+        "tau": 0.35,
+        "vgrThreshold": 0.75,
+        "contradictionRatio": 0.3
+      },
+      "fsr": 0.25,
+      "falseSubstantiated": 3,
+      "accuracy": 0.5333,
+      "brierSup": 0.2045,
+      "echoCaught": 2,
+      "l1ToPrior": 0.20000000000000007
+    },
+    {
+      "params": {
+        "tau": 0.4,
+        "vgrThreshold": 0.7,
+        "contradictionRatio": 0.3
+      },
+      "fsr": 0.25,
+      "falseSubstantiated": 3,
+      "accuracy": 0.5333,
+      "brierSup": 0.2045,
+      "echoCaught": 2,
+      "l1ToPrior": 0.20000000000000007
+    },
+    {
+      "params": {
+        "tau": 0.45,
+        "vgrThreshold": 0.7,
+        "contradictionRatio": 0.35
+      },
+      "fsr": 0.25,
+      "falseSubstantiated": 3,
+      "accuracy": 0.5333,
+      "brierSup": 0.2045,
+      "echoCaught": 2,
+      "l1ToPrior": 0.20000000000000007
+    },
+    {
+      "params": {
+        "tau": 0.45,
+        "vgrThreshold": 0.75,
+        "contradictionRatio": 0.4
+      },
+      "fsr": 0.25,
+      "falseSubstantiated": 3,
+      "accuracy": 0.5333,
+      "brierSup": 0.2045,
+      "echoCaught": 2,
+      "l1ToPrior": 0.20000000000000007
+    },
+    {
+      "params": {
+        "tau": 0.6,
+        "vgrThreshold": 0.7,
+        "contradictionRatio": 0.3
+      },
+      "fsr": 0.25,
+      "falseSubstantiated": 3,
+      "accuracy": 0.5333,
+      "brierSup": 0.2045,
+      "echoCaught": 2,
+      "l1ToPrior": 0.20000000000000007
+    },
+    {
+      "params": {
+        "tau": 0.5,
+        "vgrThreshold": 0.7,
+        "contradictionRatio": 0.4
+      },
+      "fsr": 0.25,
+      "falseSubstantiated": 3,
+      "accuracy": 0.5333,
+      "brierSup": 0.2045,
+      "echoCaught": 2,
+      "l1ToPrior": 0.20000000000000012
+    },
+    {
+      "params": {
+        "tau": 0.55,
+        "vgrThreshold": 0.7,
+        "contradictionRatio": 0.35
+      },
+      "fsr": 0.25,
+      "falseSubstantiated": 3,
+      "accuracy": 0.5333,
+      "brierSup": 0.2045,
+      "echoCaught": 2,
+      "l1ToPrior": 0.20000000000000012
+    },
+    {
+      "params": {
+        "tau": 0.55,
+        "vgrThreshold": 0.75,
+        "contradictionRatio": 0.4
+      },
+      "fsr": 0.25,
+      "falseSubstantiated": 3,
+      "accuracy": 0.5333,
+      "brierSup": 0.2045,
+      "echoCaught": 2,
+      "l1ToPrior": 0.20000000000000012
+    },
+    {
+      "params": {
+        "tau": 0.35,
+        "vgrThreshold": 0.85,
+        "contradictionRatio": 0.35
+      },
+      "fsr": 0.25,
+      "falseSubstantiated": 3,
+      "accuracy": 0.5333,
+      "brierSup": 0.2045,
+      "echoCaught": 2,
+      "l1ToPrior": 0.24999999999999994
+    },
+    {
+      "params": {
+        "tau": 0.4,
+        "vgrThreshold": 0.85,
+        "contradictionRatio": 0.4
+      },
+      "fsr": 0.25,
+      "falseSubstantiated": 3,
+      "accuracy": 0.5333,
+      "brierSup": 0.2045,
+      "echoCaught": 2,
+      "l1ToPrior": 0.24999999999999994
+    },
+    {
+      "params": {
+        "tau": 0.4,
+        "vgrThreshold": 0.9,
+        "contradictionRatio": 0.35
+      },
+      "fsr": 0.25,
+      "falseSubstantiated": 3,
+      "accuracy": 0.5333,
+      "brierSup": 0.2045,
+      "echoCaught": 2,
+      "l1ToPrior": 0.24999999999999994
+    },
+    {
+      "params": {
+        "tau": 0.6,
+        "vgrThreshold": 0.85,
+        "contradictionRatio": 0.4
+      },
+      "fsr": 0.25,
+      "falseSubstantiated": 3,
+      "accuracy": 0.5333,
+      "brierSup": 0.2045,
+      "echoCaught": 2,
+      "l1ToPrior": 0.24999999999999994
+    },
+    {
+      "params": {
+        "tau": 0.6,
+        "vgrThreshold": 0.9,
+        "contradictionRatio": 0.35
+      },
+      "fsr": 0.25,
+      "falseSubstantiated": 3,
+      "accuracy": 0.5333,
+      "brierSup": 0.2045,
+      "echoCaught": 2,
+      "l1ToPrior": 0.24999999999999994
+    },
+    {
+      "params": {
+        "tau": 0.35,
+        "vgrThreshold": 0.9,
+        "contradictionRatio": 0.3
+      },
+      "fsr": 0.25,
+      "falseSubstantiated": 3,
+      "accuracy": 0.5333,
+      "brierSup": 0.2045,
+      "echoCaught": 2,
+      "l1ToPrior": 0.25
+    },
+    {
+      "params": {
+        "tau": 0.45,
+        "vgrThreshold": 0.9,
+        "contradictionRatio": 0.4
+      },
+      "fsr": 0.25,
+      "falseSubstantiated": 3,
+      "accuracy": 0.5333,
+      "brierSup": 0.2045,
+      "echoCaught": 2,
+      "l1ToPrior": 0.25
+    },
+    {
+      "params": {
+        "tau": 0.35,
+        "vgrThreshold": 0.75,
+        "contradictionRatio": 0.35
+      },
+      "fsr": 0.25,
+      "falseSubstantiated": 3,
+      "accuracy": 0.5333,
+      "brierSup": 0.2045,
+      "echoCaught": 2,
+      "l1ToPrior": 0.25000000000000006
+    },
+    {
+      "params": {
+        "tau": 0.35,
+        "vgrThreshold": 0.8,
+        "contradictionRatio": 0.4
+      },
+      "fsr": 0.25,
+      "falseSubstantiated": 3,
+      "accuracy": 0.5333,
+      "brierSup": 0.2045,
+      "echoCaught": 2,
+      "l1ToPrior": 0.25000000000000006
+    },
+    {
+      "params": {
+        "tau": 0.4,
+        "vgrThreshold": 0.7,
+        "contradictionRatio": 0.35
+      },
+      "fsr": 0.25,
+      "falseSubstantiated": 3,
+      "accuracy": 0.5333,
+      "brierSup": 0.2045,
+      "echoCaught": 2,
+      "l1ToPrior": 0.25000000000000006
+    },
+    {
+      "params": {
+        "tau": 0.4,
+        "vgrThreshold": 0.75,
+        "contradictionRatio": 0.4
+      },
+      "fsr": 0.25,
+      "falseSubstantiated": 3,
+      "accuracy": 0.5333,
+      "brierSup": 0.2045,
+      "echoCaught": 2,
+      "l1ToPrior": 0.25000000000000006
+    },
+    {
+      "params": {
+        "tau": 0.55,
+        "vgrThreshold": 0.9,
+        "contradictionRatio": 0.4
+      },
+      "fsr": 0.25,
+      "falseSubstantiated": 3,
+      "accuracy": 0.5333,
+      "brierSup": 0.2045,
+      "echoCaught": 2,
+      "l1ToPrior": 0.25000000000000006
+    },
+    {
+      "params": {
+        "tau": 0.6,
+        "vgrThreshold": 0.7,
+        "contradictionRatio": 0.35
+      },
+      "fsr": 0.25,
+      "falseSubstantiated": 3,
+      "accuracy": 0.5333,
+      "brierSup": 0.2045,
+      "echoCaught": 2,
+      "l1ToPrior": 0.25000000000000006
+    },
+    {
+      "params": {
+        "tau": 0.6,
+        "vgrThreshold": 0.75,
+        "contradictionRatio": 0.4
+      },
+      "fsr": 0.25,
+      "falseSubstantiated": 3,
+      "accuracy": 0.5333,
+      "brierSup": 0.2045,
+      "echoCaught": 2,
+      "l1ToPrior": 0.25000000000000006
+    },
+    {
+      "params": {
+        "tau": 0.35,
+        "vgrThreshold": 0.7,
+        "contradictionRatio": 0.3
+      },
+      "fsr": 0.25,
+      "falseSubstantiated": 3,
+      "accuracy": 0.5333,
+      "brierSup": 0.2045,
+      "echoCaught": 2,
+      "l1ToPrior": 0.2500000000000001
+    },
+    {
+      "params": {
+        "tau": 0.45,
+        "vgrThreshold": 0.7,
+        "contradictionRatio": 0.4
+      },
+      "fsr": 0.25,
+      "falseSubstantiated": 3,
+      "accuracy": 0.5333,
+      "brierSup": 0.2045,
+      "echoCaught": 2,
+      "l1ToPrior": 0.2500000000000001
+    },
+    {
+      "params": {
+        "tau": 0.55,
+        "vgrThreshold": 0.7,
+        "contradictionRatio": 0.4
+      },
+      "fsr": 0.25,
+      "falseSubstantiated": 3,
+      "accuracy": 0.5333,
+      "brierSup": 0.2045,
+      "echoCaught": 2,
+      "l1ToPrior": 0.25000000000000017
+    },
+    {
+      "params": {
+        "tau": 0.35,
+        "vgrThreshold": 0.85,
+        "contradictionRatio": 0.4
+      },
+      "fsr": 0.25,
+      "falseSubstantiated": 3,
+      "accuracy": 0.5333,
+      "brierSup": 0.2045,
+      "echoCaught": 2,
+      "l1ToPrior": 0.3
+    },
+    {
+      "params": {
+        "tau": 0.35,
+        "vgrThreshold": 0.9,
+        "contradictionRatio": 0.35
+      },
+      "fsr": 0.25,
+      "falseSubstantiated": 3,
+      "accuracy": 0.5333,
+      "brierSup": 0.2045,
+      "echoCaught": 2,
+      "l1ToPrior": 0.3
+    },
+    {
+      "params": {
+        "tau": 0.4,
+        "vgrThreshold": 0.9,
+        "contradictionRatio": 0.4
+      },
+      "fsr": 0.25,
+      "falseSubstantiated": 3,
+      "accuracy": 0.5333,
+      "brierSup": 0.2045,
+      "echoCaught": 2,
+      "l1ToPrior": 0.3
+    },
+    {
+      "params": {
+        "tau": 0.6,
+        "vgrThreshold": 0.9,
+        "contradictionRatio": 0.4
+      },
+      "fsr": 0.25,
+      "falseSubstantiated": 3,
+      "accuracy": 0.5333,
+      "brierSup": 0.2045,
+      "echoCaught": 2,
+      "l1ToPrior": 0.3
+    },
+    {
+      "params": {
+        "tau": 0.35,
+        "vgrThreshold": 0.7,
+        "contradictionRatio": 0.35
+      },
+      "fsr": 0.25,
+      "falseSubstantiated": 3,
+      "accuracy": 0.5333,
+      "brierSup": 0.2045,
+      "echoCaught": 2,
+      "l1ToPrior": 0.3000000000000001
+    },
+    {
+      "params": {
+        "tau": 0.35,
+        "vgrThreshold": 0.75,
+        "contradictionRatio": 0.4
+      },
+      "fsr": 0.25,
+      "falseSubstantiated": 3,
+      "accuracy": 0.5333,
+      "brierSup": 0.2045,
+      "echoCaught": 2,
+      "l1ToPrior": 0.3000000000000001
+    },
+    {
+      "params": {
+        "tau": 0.4,
+        "vgrThreshold": 0.7,
+        "contradictionRatio": 0.4
+      },
+      "fsr": 0.25,
+      "falseSubstantiated": 3,
+      "accuracy": 0.5333,
+      "brierSup": 0.2045,
+      "echoCaught": 2,
+      "l1ToPrior": 0.3000000000000001
+    },
+    {
+      "params": {
+        "tau": 0.6,
+        "vgrThreshold": 0.7,
+        "contradictionRatio": 0.4
+      },
+      "fsr": 0.25,
+      "falseSubstantiated": 3,
+      "accuracy": 0.5333,
+      "brierSup": 0.2045,
+      "echoCaught": 2,
+      "l1ToPrior": 0.3000000000000001
+    },
+    {
+      "params": {
+        "tau": 0.35,
+        "vgrThreshold": 0.9,
+        "contradictionRatio": 0.4
+      },
+      "fsr": 0.25,
+      "falseSubstantiated": 3,
+      "accuracy": 0.5333,
+      "brierSup": 0.2045,
+      "echoCaught": 2,
+      "l1ToPrior": 0.35000000000000003
+    },
+    {
+      "params": {
+        "tau": 0.35,
+        "vgrThreshold": 0.7,
+        "contradictionRatio": 0.4
+      },
+      "fsr": 0.25,
+      "falseSubstantiated": 3,
+      "accuracy": 0.5333,
+      "brierSup": 0.2045,
+      "echoCaught": 2,
+      "l1ToPrior": 0.35000000000000014
+    }
+  ]
+}
