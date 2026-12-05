@@ -2,10 +2,12 @@
 // Server component: membaca snapshot JSON hasil run (bukan angka ketik
 // tangan) sehingga yang tampil selalu sama dengan file hasil resmi.
 // Vendor yang disebut hanya yang dipakai produksi: Gemini, Keenable,
-// Nemotron. Holdout (n=15) TETAP tersegel — tabelnya terisi Hari 5.
+// Nemotron. Holdout (n=15) dibuka SEKALI pada Hari 5 — tabelnya terisi
+// dari eval/snapshots/holdout-results.json.
 
 import gateB from "../../../eval/snapshots/gate-b-results.json";
 import calibration from "../../../eval/snapshots/calibration-results.json";
+import holdout from "../../../eval/snapshots/holdout-results.json";
 
 type Row = {
   id: string;
@@ -30,6 +32,35 @@ const CAL = calibration as {
     echoCaught: number;
     rows: Row[];
   };
+};
+
+const HO = holdout as {
+  run_id: string;
+  metrics: {
+    accuracy: number;
+    correct: number;
+    n: number;
+    fsr: number;
+    falseSubstantiated: number;
+    nNonSubstantiated: number;
+    hallucinatedBlockedTotal: number;
+    meanVgr: number;
+    echoChamberCaught: string;
+    brierSup: number;
+    brierVerdict: number;
+    ece: number;
+    latencyMs: { p50: number; p95: number };
+    skepticFailedClaims: number;
+    arbiterViolationsBlockedTotal: number;
+  };
+  reliabilityTable: {
+    bin: string;
+    n: number;
+    meanPred: number | null;
+    actual: number | null;
+    gap: number | null;
+  }[];
+  rows: Row[];
 };
 
 function pct(x: number): string {
@@ -90,10 +121,11 @@ export default function Benchmarks() {
         <p className="mt-4 text-lg leading-8 text-zinc-600 dark:text-zinc-400">
           Every number below comes straight from the run snapshots in{" "}
           <code className="text-sm">eval/snapshots/</code> — calibration (
-          <code className="text-sm">n=15</code>) and the Gate B ablation. The
-          holdout half (<code className="text-sm">n=15</code>) stays sealed
-          until the official Day 5 run; no threshold has been touched after
-          seeing it, because nobody has seen it.
+          <code className="text-sm">n=15</code>), the Gate B ablation, and
+          the official holdout evaluation (
+          <code className="text-sm">n=15</code>, run 5 Des 2026). The
+          holdout was opened exactly once, after feature freeze; no
+          threshold has been touched after seeing it.
         </p>
 
         <section className="mt-12">
@@ -250,11 +282,34 @@ export default function Benchmarks() {
             Holdout — official evaluation (5 Des 2026)
           </h2>
           <p className="mt-2 leading-7 text-zinc-600 dark:text-zinc-400">
-            The holdout half (<code className="text-sm">n=15</code>) is opened
-            exactly once, after feature freeze, scored with the frozen Scorer
-            v1.0-cal. No threshold, weight, prompt, or leakage filter may
-            change after this table is filled.
+            The holdout half (<code className="text-sm">n=15</code>) was
+            opened exactly once, after feature freeze, scored with the frozen
+            Scorer v1.0-cal. No threshold, weight, prompt, or leakage filter
+            may change after this table is filled.
           </p>
+          <div className="mt-4 rounded-xl border border-red-300 bg-red-50 p-5 text-sm leading-6 text-red-900 dark:border-red-800 dark:bg-red-950 dark:text-red-200">
+            <strong>Holdout verdict: calibration did not generalize.</strong>{" "}
+            Accuracy {pct(HO.metrics.accuracy)} ({HO.metrics.correct}/{HO.metrics.n})
+            vs 53.3% on calibration; False-Supported Rate{" "}
+            {pct(HO.metrics.fsr)} ({HO.metrics.falseSubstantiated}/
+            {HO.metrics.nNonSubstantiated}) vs 16.7% on calibration. The
+            pipeline over-substantiates on unseen claims (8/15 verdicts
+            Substantiated, only 2 correct) and the Skeptic rescued none of
+            the 6 false-Substantiated. Brier BS_sup {HO.metrics.brierSup.toFixed(4)},
+            BS_verdict {HO.metrics.brierVerdict.toFixed(4)}, ECE{" "}
+            {HO.metrics.ece.toFixed(4)} — the top confidence bin is severely
+            overconfident (mean predicted 0.8541 vs 0.25 actually
+            Substantiated). Hallucinated quotes blocked:{" "}
+            {HO.metrics.hallucinatedBlockedTotal} (mean VGR{" "}
+            {HO.metrics.meanVgr.toFixed(2)}). Echo-Chamber Collapse caught{" "}
+            {HO.metrics.echoChamberCaught}. Latency p50{" "}
+            {(HO.metrics.latencyMs.p50 / 1000).toFixed(1)}s / p95{" "}
+            {(HO.metrics.latencyMs.p95 / 1000).toFixed(1)}s. Skeptic failed{" "}
+            {HO.metrics.skepticFailedClaims}/15; Arbiter violations blocked{" "}
+            {HO.metrics.arbiterViolationsBlockedTotal}. Cost: not metered
+            (free tiers). False-Substantiated: CL-03, CL-05, AV-06, AV-08,
+            AV-09, AV-10.
+          </div>
           <div className="mt-4 overflow-x-auto">
             <table className="w-full text-left text-sm">
               <thead>
@@ -266,25 +321,27 @@ export default function Benchmarks() {
                   <th className="py-2">Calibration gap</th>
                 </tr>
               </thead>
-              <tbody className="text-zinc-500">
-                {["[0.00, 0.25)", "[0.25, 0.45]", "(0.45, 0.75]", "(0.75, 1.00]"].map(
-                  (b) => (
-                    <tr key={b} className="border-b border-zinc-100 dark:border-zinc-900">
-                      <td className="py-2 pr-3 font-mono text-xs">{b}</td>
-                      <td className="py-2 pr-3">—</td>
-                      <td className="py-2 pr-3">—</td>
-                      <td className="py-2 pr-3">—</td>
-                      <td className="py-2">—</td>
-                    </tr>
-                  ),
-                )}
+              <tbody className="text-zinc-700 dark:text-zinc-300">
+                {HO.reliabilityTable.map((b) => (
+                  <tr key={b.bin} className="border-b border-zinc-100 dark:border-zinc-900">
+                    <td className="py-2 pr-3 font-mono text-xs">{b.bin}</td>
+                    <td className="py-2 pr-3">{b.n}</td>
+                    <td className="py-2 pr-3">{b.meanPred === null ? "—" : b.meanPred.toFixed(4)}</td>
+                    <td className="py-2 pr-3">{b.actual === null ? "—" : b.actual.toFixed(4)}</td>
+                    <td className="py-2">{b.gap === null ? "—" : b.gap.toFixed(4)}</td>
+                  </tr>
+                ))}
               </tbody>
             </table>
           </div>
-          <p className="mt-3 text-sm text-zinc-500">
-            Status: sealed. Filled by the Day 5 holdout run (runbook:{" "}
-            <code className="text-xs">docs/05-holdout-runbook.md</code>).
+          <p className="mt-3 text-sm leading-6 text-zinc-500">
+            Run <code className="text-xs">{HO.run_id}</code> (5 Des 2026).
+            The first attempt was killed by an external SIGTERM during
+            replay (1/15 rows, checkpoints already saved); the second attempt
+            resumed from the identical snapshots with no code or threshold
+            change — the official numbers are the completed second attempt.
           </p>
+          <Table title="Per-claim verdicts — Holdout (n=15)" rows={HO.rows} />
         </section>
 
         <p className="mt-12 text-xs text-zinc-500">
@@ -292,7 +349,9 @@ export default function Benchmarks() {
           decision log: <code className="text-xs">docs/01</code>,{" "}
           <code className="text-xs">02</code>,{" "}
           <code className="text-xs">03-gates.md</code>. Manifest eval v1.1
-          (SHA-256 231e0ed5…e4af5) is locked; holdout sealed until Day 5.
+          (SHA-256 231e0ed5…e4af5) is locked; holdout opened once on Day 5
+          (run <code className="text-xs">holdout-2026-12-05</code>) — feature
+          freeze in force since.
         </p>
       </main>
     </div>

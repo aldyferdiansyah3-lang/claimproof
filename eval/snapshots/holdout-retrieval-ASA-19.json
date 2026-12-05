@@ -1,0 +1,715 @@
+{
+  "manifestId": "ASA-19",
+  "claim": "Shell Energy's LinkedIn video fairly describes its Baker Hughes partnership to decarbonise operations in Italy.",
+  "runAtUtc": "2026-12-05T05:13:19.408Z",
+  "assertions": [
+    {
+      "text": "Shell Energy has a partnership with Baker Hughes.",
+      "is_subjective": false,
+      "requires_private_data": false,
+      "search_queries": [
+        "Shell Energy Baker Hughes partnership",
+        "Shell Baker Hughes collaboration Italy"
+      ]
+    },
+    {
+      "text": "The partnership between Shell Energy and Baker Hughes is to decarbonise operations in Italy.",
+      "is_subjective": false,
+      "requires_private_data": false,
+      "search_queries": [
+        "Shell Baker Hughes Italy decarbonisation project details",
+        "Shell Energy Italy operations carbon reduction"
+      ]
+    },
+    {
+      "text": "Shell Energy released a LinkedIn video describing the partnership with Baker Hughes.",
+      "is_subjective": false,
+      "requires_private_data": false,
+      "search_queries": [
+        "Shell Energy LinkedIn video Baker Hughes",
+        "Shell Energy Italy partnership video"
+      ]
+    },
+    {
+      "text": "The LinkedIn video fairly describes the partnership's role in decarbonising operations in Italy.",
+      "is_subjective": false,
+      "requires_private_data": false,
+      "search_queries": [
+        "ASA ruling Shell Energy LinkedIn video Baker Hughes",
+        "Shell Energy Baker Hughes partnership greenwashing"
+      ]
+    }
+  ],
+  "researchByAssertion": [
+    {
+      "assertionIndex": 0,
+      "sources": [
+        {
+          "id": "src-1",
+          "url": "https://investors.bakerhughes.com/news/press-releases/news-details/2021/Baker-Hughes-and-Shell-Sign-Broad-Collaboration-Agreement-to-Accelerate-Energy-Transition-Achieve-Net-Zero-Emissions-11-10-2021",
+          "canonicalUrl": "https://investors.bakerhughes.com/news/press-releases/news-details/2021/Baker-Hughes-and-Shell-Sign-Broad-Collaboration-Agreement-to-Accelerate-Energy-Transition-Achieve-Net-Zero-Emissions-11-10-2021",
+          "publishedAt": null,
+          "sourceClass": "secondary",
+          "markdown": "[ View all news ](https://investors.bakerhughes.com/news/press-releases/default.aspx)\n\n## Baker Hughes and Shell Sign Broad Collaboration Agreement to Accelerate Energy Transition, Achieve Net-Zero Emissions\n\n11/10/2021\n\nHOUSTON & THE HAGUE, Netherlands--(BUSINESS WIRE)--Nov. 10, 2021-- Energy technology company Baker Hughes (BKR: NYSE) and Shell Global Solutions BV (Shell) have signed a broad strategic collaboration agreement to accelerate the global energy transition by helping each other achieve their respective commitments for net-zero carbon emissions and advancing solutions to decarbonize energy and industrial sectors.\n\nThe memorandum of understanding (MoU) intends to build on the existing relationship between Shell and Baker Hughes in key areas:\n\n- Shell will initially provide selected Baker Hughes U.S. sites with power and renewable energy credits and the companies will negotiate renewable power for Baker Hughes’ sites in Europe and Singapore.\n- Shell and Baker Hughes also agreed to broader collaboration to identify other opportunities to accelerate each other’s transition to net-zero carbon emissions by 2050, such as Baker Hughes providing low-carbon technology solutions for Shell’s LNG fleet.\n- The two companies will further explore potential opportunities to co-invest and participate in new models to decarbonize energy and industrial sectors.\n\n“Our agreement with Shell is another example of how we are collaborating in new ways to meet net-zero targets for our company and for our customers,” said Lorenzo Simonelli, Baker Hughes chairman and CEO. “The urgency around the energy transition to meet Paris Agreement goals requires collaboration to accelerate actionable steps to reduce emissions in various ways.\"\n\nHarry Brekelmans, projects & technology director at Shell, said: “Shell and Baker Hughes both have clear ambitions to decarbonize and have already made progress through technical innovations. I’m proud of the work that has been done so far, and with this new agreement, we are taking it one step further. It will enable us – and our partners – to push the boundaries of what can be achieved and move even closer toward our net-zero targets.”\n\n**Power agreement for certain Baker Hughes sites**\n\nAs a first step in the collaboration, the parties seek to finalize Shell’s supply of certain Baker Hughes U.S. facilities with power and renewable energy credits for a two-year period. In 2020, Baker Hughes’ global renewable electricity consumption was 22%, and with this agreement, it is expected to grow by 2% to 24% annually. Shell and Baker Hughes will also negotiate supply of up to 100 GWh of renewable power for Baker Hughes facilities in Europe and explore the development of an on-site solar solution for Baker Hughes’ chemical blending plant in Singapore.\n\n**Other solutions to meet companies’ net-zero carbon emissions targets**\n\nShell and Baker Hughes will further collaborate to explore additional opportunities to help Baker Hughes accelerate its transition to net-zero carbon equivalent emissions, including Shell providing low-carbon transportation and fuel solutions for Baker Hughes.\n\nIn turn, Shell will evaluate opportunities for Baker Hughes to provide low-carbon solutions for Shell’s LNG fleet through technology upgrades and compressor re-bundles. Baker Hughes will also help Shell develop digital solutions to accelerate decarbonization across Shell’s global assets and operations.\n\n**Exploration of new collaboration models to decarbonize energy and industrial sectors**\n\nIn addition to advancing each other’s own emissions reductions, Shell and Baker Hughes will collaborate to explore opportunities to offer solutions for hard to abate industries globally.\n\nShell and Baker Hughes have already achieved important results through their long-standing relationship, including:\n\n- Baker Hughes was the first supplier to participate in Shell’s ‘Supplier Energy Transition Hub’ - a key collaboration and co-learning platform where suppliers define and estimate their emissions reduction ambitions while learning from other industry experiences.\n- Under the [Open AI Energy Initiative (OAI)](https://investors.bakerhughes.com/news-releases/news-release-details/shell-c3-ai-baker-hughes-and-microsoft-launch-open-ai-energy), Baker Hughes helped Shell develop and bring to market solutions to accelerate decarbonization across Shell’s assets and the wider industry.\n- The two companies also [introduced VitalyX](https://www.shell.com/business-customers/marine/news-and-media-releases/news-and-media-2021/shell-and-baker-hughes-to-deliver-smart-oil-condition-monitoring-and-equipment-health-service.html), a digital lubrication oil monitoring system using the latest digital technologies to ensure the uptime, performance, and optimization of a customers’ marine fleet.\n\nBaker Hughes (NYSE: BKR) is an energy technology company that provides solutions to energy and industrial customers worldwide. Built on a century of experience and with operations in over 120 countries, our innovative technologies and services are taking energy forward – making it safer, cleaner and more efficient for people and the planet. Visit us at [bakerhughes.com](https://www.bakerhughes.com/).\n\n**About Shell**\n\nRoyal Dutch Shell plc is incorporated in England and Wales‚ has its headquarters in The Hague and is listed on the London‚ Amsterdam‚ and New York stock exchanges. Shell companies have operations in more than 70 countries and territories with businesses including oil and gas exploration and production; production and marketing of liquefied natural gas and gas to liquids; manufacturing‚ marketing and shipping of oil products and chemicals and renewable energy projects. For further information‚ visit [www.shell.com](https://www.shell.com/). The companies in which Royal Dutch Shell plc directly and indirectly owns investments are separate legal entities. In this document “Shell” is sometimes used for convenience where references are made to Royal Dutch Shell plc and its subsidiaries in general.\n\nView source version on [businesswire.com:](http://businesswire.com/) [https://www.businesswire.com/news/home/20211110005514/en/](https://www.businesswire.com/news/home/20211110005514/en/)\n\n**Baker Hughes Contacts**\n\n**Baker Hughes Media Relations**:\n Stephanie Price\n +1 281 605 8399\n[stephanie.price@bakerhughes.com](mailto:stephanie.price@bakerhughes.com)\n\n**Baker Hughes Investor Relations:**\n Jud Bailey\n +1 281-809-9088\n[investor.relations@bakerhughes.com](mailto:investor.relations@bakerhughes.com)\n\n**Shell Contacts**\n\n**Shell Media Relations:**\n Laura van Lingen\n +31 70 377 8750\n[media-nl@shell.com](mailto:media-nl@shell.com)\n\nSource: Baker Hughes\n\n**Multimedia Files:**\n\n[ View all news ](https://investors.bakerhughes.com/news/press-releases/default.aspx)",
+          "outboundRoots": [
+            "https://investors.bakerhughes.com/news/press-releases/default.aspx",
+            "https://investors.bakerhughes.com/news-releases/news-release-details/shell-c3-ai-baker-hughes-and-microsoft-launch-open-ai-energy",
+            "https://shell.com/business-customers/marine/news-and-media-releases/news-and-media-2021/shell-and-baker-hughes-to-deliver-smart-oil-condition-monitoring-and-equipment-health-service.html",
+            "https://bakerhughes.com",
+            "https://shell.com",
+            "https://businesswire.com",
+            "https://businesswire.com/news/home/20211110005514/en",
+            "https://businesswire.com/news/home/20211110005514/en/](https://www.businesswire.com/news/home/20211110005514/en"
+          ],
+          "quotes": [
+            {
+              "text": "View all news   Baker Hughes and Shell Sign Broad Collaboration Agreement to Accelerate Energy Transition, Achieve Net-Zero Emissions 11/10/2021 HOUSTON & THE HAGUE, Netherlands--(BUSINESS WIRE)--Nov.",
+              "polarity": "SUPPORTS"
+            },
+            {
+              "text": "10, 2021-- Energy technology company Baker Hughes (BKR: NYSE) and Shell Global Solutions BV (Shell) have signed a broad strategic collaboration agreement to accelerate the global energy transition by helping each other achieve their respective commitments for net-zero carbon emissions and advancing solutions to decarbonize energy and industrial sectors.",
+              "polarity": "SUPPORTS"
+            },
+            {
+              "text": "The memorandum of understanding (MoU) intends to build on the existing relationship between Shell and Baker Hughes in key areas: - Shell will initially provide selected Baker Hughes U.S.",
+              "polarity": "SUPPORTS"
+            }
+          ]
+        },
+        {
+          "id": "src-2",
+          "url": "https://bakerhughes.com/company/news/baker-hughes-power-7-italian-sites-renewable-energy-provided-shell-energy-italia",
+          "canonicalUrl": "https://bakerhughes.com/company/news/baker-hughes-power-7-italian-sites-renewable-energy-provided-shell-energy-italia",
+          "publishedAt": "2023-09-20",
+          "sourceClass": "secondary",
+          "markdown": "Press Release\n\n# Baker Hughes to Power 7 Italian Sites with Renewable Energy Provided by Shell Energy Italia\n\n September 20, 2023\n\n![Shell Energy Italia](https://bakerhughes.com/sites/bakerhughes/files/styles/small_2_1_768x380_/public/2023-09/ppa_release_shell.jpg?h=eba8d993&itok=A31UYEjQ)\n\n Photo courtesy of Shell Energy Italia\n\n· *Eight-year power purchase agreement will help to achieve a reduction of 6.8 Kilotonnes of CO2 equivalent per year, in line with the EU’s long-term climate action 2050 strategy*\n\n· *Agreement follows companies’ 2021 memorandum of understanding to help Baker Hughes to meet 2030 target to reduce operational emissions by 50%*\n\n· *The two companies also agreed on measures to preserve and enhance biodiversity*\n\n**FLORENCE, Italy – Sept. 20, 2023 –** Baker Hughes, an energy technology company, announced Wednesday a new agreement with Shell Energy Italia – an eight-year-long power purchase agreement (PPA) that will see Shell Energy Italia supply seven of Baker Hughes’ Industrial & Energy Technology (IET) Italian facilities with renewable energy, sourced from Shell’s solar photovoltaic farm currently under construction in the Apulia region, in southern Italy.\n\nThe agreement aims to achieve a reduction of 6.8 Kilotonnes (Kton) of CO2 equivalent (CO2e) per year across the sites, resulting in 13% less emissions – equivalent to 1,200 fewer light duty gasoline cars on the road per year.\n\nThe announcement follows a [memorandum of understanding (MoU) signed in 2021](https://investors.bakerhughes.com/news-releases/news-release-details/baker-hughes-and-shell-sign-broad-collaboration-agreement) to enhance collaboration between the two companies as they seek to achieve respective commitments for emissions reduction through advancing technology solutions that help to decarbonize the energy and industrial sectors.\n\n“Today’s announcement marks a significant milestone both in Italy and globally. We’re working together with Shell to invest in vital renewable energy projects that will support both the decarbonization of our manufacturing facilities and create a cleaner, more sustainable energy system for the country,” said Davide Marrani, vice president of operations, Industrial & Energy Technology at Baker Hughes. “This agreement sets us on the right path to achieving our commitment to reduce our CO2 emissions by 50 percent by 2030 and achieve net-zero emissions by 2050.”\n\n“Shell Energy Italia is a major energy supplier, capable of responding to market demands by offering advanced energy commodity management solutions to over 700 major industrial customers,” said Gianluca Formenti, CEO of Shell Energy Italia. “The supply contract signed with Baker Hughes for the Zamboni plant is a tangible confirmation of our ability to create a direct link between our production and demand for energy from renewable sources positioning us as an integrated energy company.”\n\nSustainable progress is a major catalyst of the agreement, and several measures were implemented to protect and enhance local biodiversity where the new solar plant will be built, including restoration of a hitherto uncultivated area; designing structures for spawning and ecological corridors of native plant species to attract nesting sedentary birds and pollinating insects, and improve the health and quality of the soil.\n\nThe PPA complements [a previous agreement Baker Hughes signed in 2019](https://www.bakerhughes.com/company/news/baker-hughes-announces-agreement-purchase-100-percent-renewable-energy-its-170-texas) to cover energy needs of its Texas facilities, as well as several other on-site renewable solutions, including the installation of solar across several Italian sites.\n\n[Baker Hughes’ 2022 corporate sustainability report](https://www.bakerhughes.com/company/news/report-baker-hughes-reduces-scope-1-2-greenhouse-gas-emissions-28-track-meet-netzero) showed a 28% reduction in greenhouse gas emissions by its operating facilities in Scope 1 and 2 because of energy efficiency initiatives, which puts it on track to achieving the company’s net-zero commitments by 2050.\n\n**About Baker Hughes**\n\nBaker Hughes (NASDAQ: BKR) is an energy technology company that provides solutions to energy and industrial customers worldwide. Built on a century of experience and conducting business in over 120 countries, our innovative technologies and services are taking energy forward – making it safer, cleaner and more efficient for people and the planet. Visit us at [bakerhughes.com.](https://www.globenewswire.com/Tracker?data=1TMKn-3HMeAX1AzhdHInuk0REOX_vv8t01ECujLvuq9TwGswr5Z0yXyhhfHaNOrsHO9C9nf3Co3p1WPdlUNs1eOWtPcmVw032AXMQY9vtv0=)",
+          "outboundRoots": [
+            "https://bakerhughes.com/sites/bakerhughes/files/styles/small_2_1_768x380_/public/2023-09/ppa_release_shell.jpg?h=eba8d993&itok=A31UYEjQ",
+            "https://investors.bakerhughes.com/news-releases/news-release-details/baker-hughes-and-shell-sign-broad-collaboration-agreement",
+            "https://bakerhughes.com/company/news/baker-hughes-announces-agreement-purchase-100-percent-renewable-energy-its-170-texas",
+            "https://bakerhughes.com/company/news/report-baker-hughes-reduces-scope-1-2-greenhouse-gas-emissions-28-track-meet-netzero",
+            "https://globenewswire.com/Tracker?data=1TMKn-3HMeAX1AzhdHInuk0REOX_vv8t01ECujLvuq9TwGswr5Z0yXyhhfHaNOrsHO9C9nf3Co3p1WPdlUNs1eOWtPcmVw032AXMQY9vtv0="
+          ],
+          "quotes": [
+            {
+              "text": "The announcement follows a memorandum of understanding (MoU) signed in 2021 to enhance collaboration between the two companies as they seek to achieve respective commitments for emissions reduction through advancing technology solutions that help to decarbonize the energy and industrial sectors.",
+              "polarity": "SUPPORTS"
+            },
+            {
+              "text": "We’re working together with Shell to invest in vital renewable energy projects that will support both the decarbonization of our manufacturing facilities and create a cleaner, more sustainable energy system for the country,” said Davide Marrani, vice president of operations, Industrial & Energy Technology at Baker Hughes.",
+              "polarity": "SUPPORTS"
+            },
+            {
+              "text": "The PPA complements a previous agreement Baker Hughes signed in 2019 to cover energy needs of its Texas facilities, as well as several other on-site renewable solutions, including the installation of solar across several Italian sites.",
+              "polarity": "SUPPORTS"
+            }
+          ]
+        },
+        {
+          "id": "src-3",
+          "url": "https://houstonchronicle.com/business/energy/article/Shell-Baker-Hughes-partner-to-accelerate-energy-16609135.php",
+          "canonicalUrl": "https://houstonchronicle.com/business/energy/article/Shell-Baker-Hughes-partner-to-accelerate-energy-16609135.php",
+          "publishedAt": null,
+          "sourceClass": "secondary",
+          "markdown": "Royal Dutch Shell and Baker Hughes have agreed to help each other achieve their net-zero carbon emissions goals.\n\nThe European oil major and the Houston oilfield services giant on Wednesday said they signed a strategic agreement to “accelerate the energy transition” and develop solutions to decarbonize the energy and industrial sectors.\n\nUnder the agreement, Shell would provide power and renewable energy credits to Baker Hughes facilities in the U.S. and renewable power to its facilities in Europe and Singapore, while Baker Hughes would provide low-carbon technology solutions for Shell’s liquefied natural gas fleet. The two companies, which have both pledged to become net-zero emissions companies by 2050, said they will explore additional opportunities to collaborate on the energy transition.\n\nAdvertisement\n\nArticle continues below this ad\n\n“Our agreement with Shell is another example of how we are collaborating in new ways to meet net-zero targets for our company and for our customers,” Baker Hughes CEO Lorenzo Simonelli said in a statement. “The urgency around the energy transition to meet Paris Agreement goals requires collaboration to accelerate actionable steps to reduce emissions in various ways.\"\n\nThis agreement is the latest example of oil companies forming partnerships in the face of growing concerns about climate change. Oil companies, which have long relied on joint gestures to extract oil and natural gas, are increasingly partnering with each other and their customers to lower emissions, and in some cases, reduce fossil fuels consumption.\n\n###\nWant more Houston Chronicle?\n\nMake us a Preferred Source on Google to see more of us when you search.\n\n[\nAdd Preferred Source\n\n](https://www.google.com/preferences/source?q=houstonchronicle.com)\n\nChevron and Toyota North America in April said they would develop transportation and storage systems for hydrogen-powered vehicles. BP and the Mexican cement-maker Cemex in May formed a partnership to decarbonize the cement industry, one of the largest producers of greenhouse gasses.\n\nAdvertisement\n\nArticle continues below this ad\n\nBP and TotalEnergies this year partnered with the ride-hailing company Uber to accelerate the global adoption of electric vehicles. TotalEnergies worked with Air France-KLM to complete the airline’s first long-haul flight using biofuel made from discarded cooking oils.\n\nUnder Shell and Baker Hughes’ agreement, Shell plans to supply Baker Hughes’ U.S. facilities with power and renewable energy credits over a two-year period. This would allow Baker Hughes to increase its global renewable energy consumption between 2 percent and 24 percent annually, up from its current 22 percent level.\n\nThe two companies are negotiating plans for Shell to supply up to 100 gigawatt hours of renewable power for Baker Hughes’ facilities in Europe, as well as install solar at Baker Hughes’ chemical blending plant in Singapore. They are exploring further opportunities for collaboration, including Shell providing low-carbon transportation and fuel for Baker Hughes.\n\nIn turn, Shell is evaluating opportunities for Baker Hughes to provide low-carbon solutions for technology upgrades and compressors to Shell’s LNG fleet. Baker Hughes will also help Shell develop digital solutions to help Shell decarbonize its oil and gas operations.\n\nAdvertisement\n\nArticle continues below this ad\n\nShell and Baker Hughes have worked together in the past, including collaborating on VitalyX, a digital lubrication oil monitoring system to optimize customers’ shipping fleet.\n\nPaul Takahashi is a former business reporter for the Houston Chronicle.",
+          "outboundRoots": [
+            "https://google.com/preferences/source?q=houstonchronicle.com"
+          ],
+          "quotes": [
+            {
+              "text": "Royal Dutch Shell and Baker Hughes have agreed to help each other achieve their net-zero carbon emissions goals.",
+              "polarity": "SUPPORTS"
+            },
+            {
+              "text": "The European oil major and the Houston oilfield services giant on Wednesday said they signed a strategic agreement to “accelerate the energy transition” and develop solutions to decarbonize the energy and industrial sectors.",
+              "polarity": "SUPPORTS"
+            },
+            {
+              "text": "Under the agreement, Shell would provide power and renewable energy credits to Baker Hughes facilities in the U.S.",
+              "polarity": "SUPPORTS"
+            }
+          ]
+        },
+        {
+          "id": "src-4",
+          "url": "https://gasworld.com/story/shell-baker-hughes-partner-to-hasten-energy-transition/2093035.article.article",
+          "canonicalUrl": "https://gasworld.com/story/shell-baker-hughes-partner-to-hasten-energy-transition/2093035.article.article",
+          "publishedAt": null,
+          "sourceClass": "secondary",
+          "markdown": "[![Image 2: gasworld view logo](https://www.gasworld.com/wp-content/files/2026/04/GW-Logo-Positive-RGB.svg)](https://www.gasworld.com/ \"gasworld\")\n\n[Menu](https://www.gasworld.com/story/shell-baker-hughes-partner-to-hasten-energy-transition/2093035.article/#/)\n\n*   [News](https://www.gasworld.com/ \"News\")\n*   [H2 View](https://www.gasworld.com/h2-view/ \"H2 View\")\n*   [Broadcasting](https://www.gasworld.com/story/shell-baker-hughes-partner-to-hasten-energy-transition/2093035.article/# \"Broadcasting\")\n    *   [Webinars](https://www.gasworld.tv/ \"Webinars\")\n    *   [Podcast](https://www.gasworld.com/the-1895-podcast/ \"Podcast\")\n\n*   [Events](https://www.gasworld.com/events/ \"Events\")\n*   [Intelligence](https://gasworld-intelligence.com/ \"Intelligence\")\n*   [Library](https://www.gasworld.com/library/ \"Library\")\n*   [Directory](https://www.gasworlddirectory.com/ \"Directory\")\n\n Loading... \n\nNews\n\n*   [Home](https://www.gasworld.com/ \"Home\")\n*   [Latest News](https://www.gasworld.com/latest-news/ \"Latest News\")\n*   [Features](https://www.gasworld.com/features/ \"Features\")\n*   [Regions](https://www.gasworld.com/story/shell-baker-hughes-partner-to-hasten-energy-transition/2093035.article/# \"Regions\")\n    *   [Africa](https://www.gasworld.com/regions/africa/ \"Africa\")\n    *   [Asia-Pacific](https://www.gasworld.com/regions/asia-pacific/ \"Asia-Pacific\")\n    *   [Europe](https://www.gasworld.com/regions/europe/ \"Europe\")\n    *   [Middle East](https://www.gasworld.com/regions/middle-east/ \"Middle East\")\n    *   [South America](https://www.gasworld.com/regions/south-america/ \"South America\")\n    *   [North America](https://www.gasworld.com/regions/north-america/ \"North America\")\n\n*   [Topics](https://www.gasworld.com/story/shell-baker-hughes-partner-to-hasten-energy-transition/2093035.article/# \"Topics\")\n    *   [CO2 Zone](https://www.gasworld.com/topics/zones/co2-zone/ \"CO2 Zone\")\n    *   [Decarbonisation Zone](https://www.gasworld.com/topics/zones/decarbonisation-zone/ \"Decarbonisation Zone\")\n    *   [Digitisation Zone](https://www.gasworld.com/topics/zones/digitisation-zone/ \"Digitisation Zone\")\n    *   [Distributor Zone](https://www.gasworld.com/topics/zones/distributor-zone/ \"Distributor Zone\")\n    *   [Helium Zone](https://www.gasworld.com/topics/zones/helium-zone/ \"Helium Zone\")\n    *   [Hydrogen Zone](https://www.gasworld.com/h2-view/ \"Hydrogen Zone\")\n    *   [Medical Oxygen Zone](https://www.gasworld.com/topics/zones/medical-oxygen/ \"Medical Oxygen Zone\")\n    *   [Safety Zone](https://www.gasworld.com/topics/zones/safety-zone/ \"Safety Zone\")\n    *   [Specialty Gas Zone](https://www.gasworld.com/topics/zones/specialty-gas-zone/ \"Specialty Gas Zone\")\n    *   [Air Gases](https://www.gasworld.com/topics/gases/air-gases/ \"Air Gases\")\n    *   [Energy](https://www.gasworld.com/topics/energy/ \"Energy\")\n    *   [Finance](https://www.gasworld.com/topics/finance/ \"Finance\")\n    *   [Technology](https://www.gasworld.com/topics/technology/ \"Technology\")\n    *   [Video](https://www.gasworld.com/topics/all-videos/ \"Video\")\n\n*   [RiskWatch](https://www.gasworld.com/riskwatch/ \"RiskWatch\")\n*   [My News](https://www.gasworld.com/topics/my-news/ \"My News\")\n\n[![Image 3: shell-baker-hughes-partner-to-hasten-energy-transition](https://www.gasworld.com/cdn-cgi/image/width=704,height=396,fit=cover,quality=90,metadata=none,format=auto,gravity=auto/https://www.gasworld.com/wp-content/files/gwml/shutterstock_1896974389_277189.jpg)](https://www.gasworld.com/wp-content/files/gwml/shutterstock_1896974389_277189.jpg \"Enlarge Image - Shell, Baker Hughes partner to hasten energy transition\")\n\n# Shell, Baker Hughes partner to hasten energy transition\n\n[![Image 4](https://www.gasworld.com/cdn-cgi/image/width=48,height=48,fit=cover,quality=90,metadata=none,format=auto,gravity=auto/https://www.gasworld.com/wp-content/files/2022/08/Wright_Anthony_COL.png)](https://www.gasworld.com/contact/anthony-wright/ \"More by Anthony Wright\")\n\n By [Anthony Wright](https://www.gasworld.com/contact/anthony-wright/ \"More by Anthony Wright\")11 Nov 2021 2 min read\n\n[Bookmark](https://www.gasworld.com/story/shell-baker-hughes-partner-to-hasten-energy-transition/2093035.article/#/ \"Save the story in library\")\n\n* * *\n\nShell Global Solutions BV (Shell) has signed a deal with energy technology company Baker Hughes that will see both partners pushing forward with a range of projects to accelerate the energy transition.\n\nAs part of a Memorandum of Understanding (MoU), Shell will provide Baker Hughes US facilities with power and renewable energy credits for a two-year period, in addition to negotiating renewable power supply up to 100 GWh (Gigawatt hours) for Baker Hughes European sites and solar solution developments for the company’s Singapore plant.\n\n Already have an account? [Log in](https://www.gasworld.com/my-account/login/?returl=https://www.gasworld.com/story/shell-baker-hughes-partner-to-hasten-energy-transition/2093035.article/)\n\n## Go beyond the headlines from £5.00/month\n\nThis is Premium insight content.\n\nSubscribe to **Premium** for full access to articles, features, columns, webinar archives, market intelligence and the complete and the complete **gas**world news archive.\n\n[Subscribe](https://www.gasworld.com/subscribe/?product-select=product:245989;yearly)\n\nRelated topics:\n\n[Energy News](https://www.gasworld.com/category/energy)[North America](https://www.gasworld.com/category/north-america-region-signals)[Other](https://www.gasworld.com/category/other)[America - North](https://www.gasworld.com/category/america-north)[United States](https://www.gasworld.com/category/united-states)[Gases | Gas News](https://www.gasworld.com/category/gases)\n\nAdvertisement\n\n[Most recent stories](https://www.gasworld.com/)\n\n[Air Products appoints Ben Hussa as Chief Financial Officer](https://www.gasworld.com/story/air-products-appoints-ben-hussa-as-chief-financial-officer/2265655.article/ \"Air Products appoints Ben Hussa as Chief Financial Officer\")\n\n[News](https://www.gasworld.com/category/news \"News\")13 hours ago 2 min read\n\n[Why chlor-alkali could kick-start but not sustain EU green hydrogen](https://www.gasworld.com/story/why-chlor-alkali-could-kick-start-but-not-sustain-eu-green-hydrogen/2265235.article/ \"Why chlor-alkali could kick-start but not sustain EU green hydrogen\")\n\n[Hydrogen News](https://www.gasworld.com/category/hydrogen \"Hydrogen News\")15 hours ago 5 min read\n\n[Messer expands capacity for chemicals and electronics in Germany](https://www.gasworld.com/story/messer-expands-capacity-for-chemicals-and-electronics-in-germany/2265646.article/ \"Messer expands capacity for chemicals and electronics in Germany\")\n\n[Air Separation Units (ASU)](https://www.gasworld.com/category/air-separation-units-asu \"Air Separation Units (ASU)\")17 hours ago 1 min read\n\n[Video | Why financing is hydrogen infrastructure’s biggest bottleneck](https://www.gasworld.com/story/video-why-financing-is-hydrogen-infrastructures-biggest-bottleneck/2263720.article/ \"Video | Why financing is hydrogen infrastructure’s biggest bottleneck\")\n\n[Video](https://www.gasworld.com/category/video \"Video\")18 hours ago 4min watch\n\nAdvertisement\n\n[Similar stories](https://www.gasworld.com/latest-news/)[View more](https://www.gasworld.com/latest-news/)\n\n[![Image 5](https://www.gasworld.com/cdn-cgi/image/width=264,height=148,fit=cover,quality=90,metadata=none,format=auto,gravity=auto/https://www.gasworld.com/wp-content/files/2026/03/nyk-lines-lng-dual-fuel-pure-car-and-truck-carrier.jpg.img_.1175.medium.jpg)](https://www.gasworld.com/feature/how-does-the-middle-east-crisis-impact-lng-shipping-fuel-outlook/2246629.article/ \"How does the Middle East crisis impact LNG shipping fuel outlook?\")\n\n[How does the Middle East crisis impact LNG shipping fuel outlook?](https://www.gasworld.com/feature/how-does-the-middle-east-crisis-impact-lng-shipping-fuel-outlook/2246629.article/ \"How does the Middle East crisis impact LNG shipping fuel outlook?\")\n\n[LNG](https://www.gasworld.com/category/lng \"LNG\")\n\n15 Apr 2026 4 min read\n\n[![Image 6](https://www.gasworld.com/cdn-cgi/image/width=264,height=148,fit=cover,quality=90,metadata=none,format=auto,gravity=auto/https://www.gasworld.com/wp-content/files/2026/04/shutterstock_2581228697.jpg)](https://www.gasworld.com/story/top-5-trade-issues-arising-from-gulf-ceasefire/2245566.article/ \"Top 5 trade issues arising from Gulf ceasefire\")\n\n[Top 5 trade issues arising from Gulf ceasefire](https://www.gasworld.com/story/top-5-trade-issues-arising-from-gulf-ceasefire/2245566.article/ \"Top 5 trade issues arising from Gulf ceasefire\")\n\n[Middle East](https://www.gasworld.com/category/middle-east \"Middle East\")\n\n09 Apr 2026 3 min read\n\n[![Image 7](https://www.gasworld.com/cdn-cgi/image/width=264,height=148,fit=cover,quality=90,metadata=none,format=auto,gravity=auto/https://www.gasworld.com/wp-content/files/2025/07/Image.jpg)](https://www.gasworld.com/story/world-biogas-summit-biogas-is-climate-critical-no-longer-a-niche-sector/2161441.article/ \"World Biogas Summit: Biogas is “climate-critical”, no longer a niche sector\")\n\n[World Biogas Summit: Biogas is “climate-critical”, no longer a niche sector](https://www.gasworld.com/story/world-biogas-summit-biogas-is-climate-critical-no-longer-a-niche-sector/2161441.article/ \"World Biogas Summit: Biogas is “climate-critical”, no longer a niche sector\")\n\n[Biogas](https://www.gasworld.com/category/biogas \"Biogas\")\n\n10 Jul 2025 4 min read\n\n[](https://www.gasworld.com/story/shell-baker-hughes-partner-to-hasten-energy-transition/2093035.article/#/ \"Previous\")[](https://www.gasworld.com/story/shell-baker-hughes-partner-to-hasten-energy-transition/2093035.article/#/ \"Next\")\n\nAdvertisement\n\n# Search\n\n[![Image 8](https://www.gasworld.com/cdn-cgi/image/width=256,height=140,fit=cover,quality=90,metadata=none,format=auto,gravity=auto/https://www.gasworld.com/wp-content/files/2026/04/shutterstock_1058680397-e1777559343141.jpg)](https://www.gasworld.com/story/air-products-appoints-ben-hussa-as-chief-financial-officer/2265655.article/ \"Read story: Air Products appoints Ben Hussa as Chief Financial Officer\")\n\n[Air Products appoints Ben Hussa as Chief Financial Officer](https://www.gasworld.com/story/air-products-appoints-ben-hussa-as-chief-financial-officer/2265655.article/ \"Air Products appoints Ben Hussa as Chief Financial Officer\")\n\n[News](https://www.gasworld.com/category/news)\n\n13 hours ago 2 min read\n\n[![Image 9](https://www.gasworld.com/cdn-cgi/image/width=256,height=140,fit=cover,quality=90,metadata=none,format=auto,gravity=auto/https://www.gasworld.com/wp-content/files/2026/12/Chlor-Alk-electrolyser-Nobian.jpg)](https://www.gasworld.com/story/why-chlor-alkali-could-kick-start-but-not-sustain-eu-green-hydrogen/2265235.article/ \"Read story: Why chlor-alkali could kick-start but not sustain EU green hydrogen\")\n\n[Why chlor-alkali could kick-start but not sustain EU green hydrogen](https://www.gasworld.com/story/why-chlor-alkali-could-kick-start-but-not-sustain-eu-green-hydrogen/2265235.article/ \"Why chlor-alkali could kick-start but not sustain EU green hydrogen\")\n\n[Hydrogen News](https://www.gasworld.com/category/hydrogen)\n\n15 hours ago 5 min read\n\n[![Image 10](https://www.gasworld.com/cdn-cgi/image/width=256,height=140,fit=cover,quality=90,metadata=none,format=auto,gravity=auto/https://www.gasworld.com/wp-content/files/2024/11/versorgung.jpg)](https://www.gasworld.com/story/messer-expands-capacity-for-chemicals-and-electronics-in-germany/2265646.article/ \"Read story: Messer expands capacity for chemicals and electronics in Germany\")\n\n[Messer expands capacity for chemicals and electronics in Germany](https://www.gasworld.com/story/messer-expands-capacity-for-chemicals-and-electronics-in-germany/2265646.article/ \"Messer expands capacity for chemicals and electronics in Germany\")\n\n[Air Separation Units (ASU)](https://www.gasworld.com/category/air-separation-units-asu)\n\n17 hours ago 1 min read\n\n[04:22](https://www.gasworld.com/# \"Click to play the video\")\n\n[![Image 11](https://www.gasworld.com/cdn-cgi/image/width=256,height=140,fit=cover,quality=90,metadata=none,format=auto,gravity=auto/https://www.gasworld.com/wp-content/files/2026/11/Why-financing-is-hydrogen-infrastructures-biggest-bottleneck.jpg)](https://www.gasworld.com/story/video-why-financing-is-hydrogen-infrastructures-biggest-bottleneck/2263720.article/ \"Read story: Video | Why financing is hydrogen infrastructure’s biggest bottleneck\")\n\n[Video | Why financing is hydrogen infrastructure’s biggest bottleneck](https://www.gasworld.com/story/video-why-financing-is-hydrogen-infrastructures-biggest-bottleneck/2263720.article/ \"Video | Why financing is hydrogen infrastructure’s biggest bottleneck\")\n\n[Video](https://www.gasworld.com/category/video)\n\n18 hours ago 4min watch\n\n[![Image 12](https://www.gasworld.com/cdn-cgi/image/width=256,height=140,fit=cover,quality=90,metadata=none,format=auto,gravity=auto/https://www.gasworld.com/wp-content/files/2026/12/shutterstock_2306693511-scaled.jpg)](https://www.gasworld.com/story/china-explores-plasma-based-route-to-oxygen-production-from-co2-on-mars/2265226.article/ \"Read story: China explores plasma-based route to oxygen production from CO2 on Mars\")\n\n[China explores plasma-based route to oxygen production from CO2 on Mars](https://www.gasworld.com/story/china-explores-plasma-based-route-to-oxygen-production-from-co2-on-mars/2265226.article/ \"China explores plasma-based route to oxygen production from CO2 on Mars\")\n\n[Oxygen](https://www.gasworld.com/category/oxygen-gas-type-commodity)\n\n18 hours ago 3 min read\n\n[![Image 13](https://www.gasworld.com/cdn-cgi/image/width=256,height=140,fit=cover,quality=90,metadata=none,format=auto,gravity=auto/https://www.gasworld.com/wp-content/files/2026/12/Netherlands-Map-and-Flag-scaled.jpeg)](https://www.gasworld.com/story/ec-waves-through-e300m-state-aid-scheme-on-dutch-industrial-hydrogen/2265219.article/ \"Read story: EC waves through €300m state aid scheme on Dutch industrial hydrogen\")\n\n[EC waves through €300m state aid scheme on Dutch industrial hydrogen](https://www.gasworld.com/story/ec-waves-through-e300m-state-aid-scheme-on-dutch-industrial-hydrogen/2265219.article/ \"EC waves through €300m state aid scheme on Dutch industrial hydrogen\")\n\n[Hydrogen News](https://www.gasworld.com/category/hydrogen)\n\n18 hours ago 2 min read\n\n Please wait... \n\n### [![Image 14: gasworld logo](https://www.gasworld.com/wp-content/files/2026/04/gasworld-2025-logo-Header.svg)](https://www.gasworld.com/ \"Visit gasworld\")\n\n### Navigate\n\n*   [News](https://www.gasworld.com/)\n*   [H2 View](https://www.gasworld.com/h2-view/)\n*   [Broadcasting](https://www.gasworld.tv/)\n*   [Events](https://www.gasworld.com/events/)\n*   [Intelligence](https://www.gasworld-intelligence.com/)\n*   [Library](https://www.gasworld.com/library/)\n*   [Directory](https://www.gasworlddirectory.com/)\n\n### Legal\n\n*   [Terms of Use](https://www.gasworld.com/terms-conditions/)\n*   [Event terms](https://www.gasworld.com/events-terms-conditions/)\n*   [Privacy Policy](https://www.gasworld.com/privacy-policy/)\n*   [Cookie Policy](https://www.gasworld.com/cookie-policy/)\n\n### Community\n\n*   [Subscribe](https://www.gasworld.com/subscribe/)\n*   [Register](https://www.gasworld.com/my-account/)\n*   [Advertise](https://www.gasworld.com/advertise/)\n*   [Newsletters](https://www.gasworld.com/my-account/preferences/)\n\n### Contact & Support\n\n*   [Contact](https://www.gasworld.com/contact-us/)\n*   [About us](https://www.gasworld.com/contact-us/)\n*   [Email & communication guidance](https://www.gasworld.com/email-communication-guidance/)\n\n#### Follow us\n\n*   [](https://www.linkedin.com/company/gasworld-com-ltd/)\n*   [](https://x.com/gasworld)\n*   [](https://www.youtube.com/c/gasworldcom/)\n\n Copyright © 2026 GW Global Insights, All rights reserved. \n\nThis website uses cookies to improve user experience. By using our website you consent to all cookies in accordance with our [Privacy Policy](https://www.gasworld.com/privacy-policy/ \"View cookie privacy policy\").\n\n- [x] Functional - [x] Necessary - [x] Performance - [x] Analytics - [x] Advertisement - [x] Others \n\n[Cookie settings](https://www.gasworld.com/story/shell-baker-hughes-partner-to-hasten-energy-transition/2093035.article/)[Accept](https://www.gasworld.com/story/shell-baker-hughes-partner-to-hasten-energy-transition/2093035.article/)[Accept all](https://www.gasworld.com/story/shell-baker-hughes-partner-to-hasten-energy-transition/2093035.article/)\n\nManage Cookie Settings\n\nClose\n\n#### Privacy Overview\n\nThis website uses cookies to improve your experience while you navigate through the website. Out of these cookies, the cookies that are categorized as necessary are stored on your browser as they are essential for the working of basic functionalities of the website.  \n  \n We’re committed to protecting and respecting your privacy and we believe it should be easy for you to understand our data and privacy practices. We aim to explain in clear language what information we collect, how we use it, and the choices and controls you have.  \n  \n You can find our [privacy policy here](https://www.gasworld.com/privacy-policy/).\n\n[](https://www.gasworld.com/story/shell-baker-hughes-partner-to-hasten-energy-transition/2093035.article/)\n\n[Functional](https://www.gasworld.com/story/shell-baker-hughes-partner-to-hasten-energy-transition/2093035.article/)\n\n- [x]  Functional  \n\n Always Enabled \n\nFunctional cookies help to perform certain functionalities like sharing the content of the website on social media platforms, collect feedbacks, and other third-party features. \n\n[Necessary](https://www.gasworld.com/story/shell-baker-hughes-partner-to-hasten-energy-transition/2093035.article/)\n\n- [x]  Necessary  \n\n Always Enabled \n\nNecessary cookies are absolutely essential for the website to function properly. These cookies ensure basic functionalities and security features of the website, anonymously. \n| Cookie | Duration | Description |\n| --- | --- | --- |\n| cookielawinfo-checkbox-analytics | 11 months | This cookie is set by GDPR Cookie Consent plugin. The cookie is used to store the user consent for the cookies in the category \"Analytics\". |\n| cookielawinfo-checkbox-functional | 11 months | The cookie is set by GDPR cookie consent to record the user consent for the cookies in the category \"Functional\". |\n| cookielawinfo-checkbox-necessary | 11 months | This cookie is set by GDPR Cookie Consent plugin. The cookies is used to store the user consent for the cookies in the category \"Necessary\". |\n| cookielawinfo-checkbox-others | 11 months | This cookie is set by GDPR Cookie Consent plugin. The cookie is used to store the user consent for the cookies in the category \"Other. |\n| cookielawinfo-checkbox-performance | 11 months | This cookie is set by GDPR Cookie Consent plugin. The cookie is used to store the user consent for the cookies in the category \"Performance\". |\n| viewed_cookie_policy | 11 months | The cookie is set by the GDPR Cookie Consent plugin and is used to store whether or not user has consented to the use of cookies. It does not store any personal data. |\n\n[Performance](https://www.gasworld.com/story/shell-baker-hughes-partner-to-hasten-energy-transition/2093035.article/)\n\n- [x] performance \n\nPerformance cookies are used to understand and analyze the key performance indexes of the website which helps in delivering a better user experience for the visitors. \n\n[Analytics](https://www.gasworld.com/story/shell-baker-hughes-partner-to-hasten-energy-transition/2093035.article/)\n\n- [x] analytics \n\nAnalytical cookies are used to understand how visitors interact with the website. These cookies help provide information on metrics the number of visitors, bounce rate, traffic source, etc. \n\n[Advertisement](https://www.gasworld.com/story/shell-baker-hughes-partner-to-hasten-energy-transition/2093035.article/)\n\n- [x] advertisement \n\nAdvertisement cookies are used to provide visitors with relevant ads and marketing campaigns. These cookies track visitors across websites and collect information to provide customized ads. \n\n[Others](https://www.gasworld.com/story/shell-baker-hughes-partner-to-hasten-energy-transition/2093035.article/)\n\n- [x] others \n\nOther uncategorized cookies are those that are being analyzed and have not been classified into a category as yet. \n\nPowered by [![Image 17: CookieYes Logo](https://www.gasworld.com/wp-content/plugins/webtoffee-gdpr-cookie-consent/public/images/logo-cookieyes.svg)](https://www.cookieyes.com/)",
+          "outboundRoots": [
+            "https://gasworld.com/wp-content/files/2026/04/GW-Logo-Positive-RGB.svg",
+            "https://gasworld.com/story/shell-baker-hughes-partner-to-hasten-energy-transition/2093035.article",
+            "https://gasworld.com/cdn-cgi/image/width=704,height=396,fit=cover,quality=90,metadata=none,format=auto,gravity=auto/https://www.gasworld.com/wp-content/files/gwml/shutterstock_1896974389_277189.jpg",
+            "https://gasworld.com/cdn-cgi/image/width=48,height=48,fit=cover,quality=90,metadata=none,format=auto,gravity=auto/https://www.gasworld.com/wp-content/files/2022/08/Wright_Anthony_COL.png",
+            "https://gasworld.com/my-account/login/?returl=https://www.gasworld.com/story/shell-baker-hughes-partner-to-hasten-energy-transition/2093035.article",
+            "https://gasworld.com/subscribe/?product-select=product:245989;yearly",
+            "https://gasworld.com/category/energy",
+            "https://gasworld.com/category/north-america-region-signals",
+            "https://gasworld.com/category/other",
+            "https://gasworld.com/category/america-north",
+            "https://gasworld.com/category/united-states",
+            "https://gasworld.com/category/gases",
+            "https://gasworld.com",
+            "https://gasworld.com/latest-news",
+            "https://gasworld.com/cdn-cgi/image/width=264,height=148,fit=cover,quality=90,metadata=none,format=auto,gravity=auto/https://www.gasworld.com/wp-content/files/2026/03/nyk-lines-lng-dual-fuel-pure-car-and-truck-carrier.jpg.img_.1175.medium.jpg",
+            "https://gasworld.com/cdn-cgi/image/width=264,height=148,fit=cover,quality=90,metadata=none,format=auto,gravity=auto/https://www.gasworld.com/wp-content/files/2026/04/shutterstock_2581228697.jpg",
+            "https://gasworld.com/cdn-cgi/image/width=264,height=148,fit=cover,quality=90,metadata=none,format=auto,gravity=auto/https://www.gasworld.com/wp-content/files/2025/07/Image.jpg",
+            "https://gasworld.com/cdn-cgi/image/width=256,height=140,fit=cover,quality=90,metadata=none,format=auto,gravity=auto/https://www.gasworld.com/wp-content/files/2026/04/shutterstock_1058680397-e1777559343141.jpg",
+            "https://gasworld.com/category/news",
+            "https://gasworld.com/cdn-cgi/image/width=256,height=140,fit=cover,quality=90,metadata=none,format=auto,gravity=auto/https://www.gasworld.com/wp-content/files/2026/12/Chlor-Alk-electrolyser-Nobian.jpg",
+            "https://gasworld.com/category/hydrogen",
+            "https://gasworld.com/cdn-cgi/image/width=256,height=140,fit=cover,quality=90,metadata=none,format=auto,gravity=auto/https://www.gasworld.com/wp-content/files/2024/11/versorgung.jpg",
+            "https://gasworld.com/category/air-separation-units-asu",
+            "https://gasworld.com/cdn-cgi/image/width=256,height=140,fit=cover,quality=90,metadata=none,format=auto,gravity=auto/https://www.gasworld.com/wp-content/files/2026/11/Why-financing-is-hydrogen-infrastructures-biggest-bottleneck.jpg",
+            "https://gasworld.com/category/video",
+            "https://gasworld.com/cdn-cgi/image/width=256,height=140,fit=cover,quality=90,metadata=none,format=auto,gravity=auto/https://www.gasworld.com/wp-content/files/2026/12/shutterstock_2306693511-scaled.jpg",
+            "https://gasworld.com/category/oxygen-gas-type-commodity",
+            "https://gasworld.com/cdn-cgi/image/width=256,height=140,fit=cover,quality=90,metadata=none,format=auto,gravity=auto/https://www.gasworld.com/wp-content/files/2026/12/Netherlands-Map-and-Flag-scaled.jpeg",
+            "https://gasworld.com/wp-content/files/2026/04/gasworld-2025-logo-Header.svg",
+            "https://gasworld.com/h2-view",
+            "https://gasworld.tv",
+            "https://gasworld.com/events",
+            "https://gasworld-intelligence.com",
+            "https://gasworld.com/library",
+            "https://gasworlddirectory.com",
+            "https://gasworld.com/terms-conditions",
+            "https://gasworld.com/events-terms-conditions",
+            "https://gasworld.com/privacy-policy",
+            "https://gasworld.com/cookie-policy",
+            "https://gasworld.com/subscribe",
+            "https://gasworld.com/my-account",
+            "https://gasworld.com/advertise",
+            "https://gasworld.com/my-account/preferences",
+            "https://gasworld.com/contact-us",
+            "https://gasworld.com/email-communication-guidance",
+            "https://linkedin.com/company/gasworld-com-ltd",
+            "https://x.com/gasworld",
+            "https://youtube.com/c/gasworldcom",
+            "https://gasworld.com/story/shell-baker-hughes-partner-to-hasten-energy-transition/2093035.article",
+            "https://gasworld.com/wp-content/plugins/webtoffee-gdpr-cookie-consent/public/images/logo-cookieyes.svg",
+            "https://gasworld.com/story/shell-baker-hughes-partner-to-hasten-energy-transition/2093035.article",
+            "https://gasworld.com/the-1895-podcast",
+            "https://gasworld-intelligence.com",
+            "https://gasworld.com/features",
+            "https://gasworld.com/regions/africa",
+            "https://gasworld.com/regions/asia-pacific",
+            "https://gasworld.com/regions/europe",
+            "https://gasworld.com/regions/middle-east",
+            "https://gasworld.com/regions/south-america",
+            "https://gasworld.com/regions/north-america",
+            "https://gasworld.com/topics/zones/co2-zone",
+            "https://gasworld.com/topics/zones/decarbonisation-zone",
+            "https://gasworld.com/topics/zones/digitisation-zone",
+            "https://gasworld.com/topics/zones/distributor-zone",
+            "https://gasworld.com/topics/zones/helium-zone",
+            "https://gasworld.com/topics/zones/medical-oxygen",
+            "https://gasworld.com/topics/zones/safety-zone",
+            "https://gasworld.com/topics/zones/specialty-gas-zone",
+            "https://gasworld.com/topics/gases/air-gases",
+            "https://gasworld.com/topics/energy",
+            "https://gasworld.com/topics/finance",
+            "https://gasworld.com/topics/technology",
+            "https://gasworld.com/topics/all-videos",
+            "https://gasworld.com/riskwatch",
+            "https://gasworld.com/topics/my-news",
+            "https://gasworld.com/wp-content/files/gwml/shutterstock_1896974389_277189.jpg",
+            "https://gasworld.com/contact/anthony-wright",
+            "https://gasworld.com/story/air-products-appoints-ben-hussa-as-chief-financial-officer/2265655.article",
+            "https://gasworld.com/story/why-chlor-alkali-could-kick-start-but-not-sustain-eu-green-hydrogen/2265235.article",
+            "https://gasworld.com/story/messer-expands-capacity-for-chemicals-and-electronics-in-germany/2265646.article",
+            "https://gasworld.com/story/video-why-financing-is-hydrogen-infrastructures-biggest-bottleneck/2263720.article",
+            "https://gasworld.com/feature/how-does-the-middle-east-crisis-impact-lng-shipping-fuel-outlook/2246629.article",
+            "https://gasworld.com/category/lng",
+            "https://gasworld.com/story/top-5-trade-issues-arising-from-gulf-ceasefire/2245566.article",
+            "https://gasworld.com/category/middle-east",
+            "https://gasworld.com/story/world-biogas-summit-biogas-is-climate-critical-no-longer-a-niche-sector/2161441.article",
+            "https://gasworld.com/category/biogas",
+            "https://gasworld.com",
+            "https://gasworld.com/story/china-explores-plasma-based-route-to-oxygen-production-from-co2-on-mars/2265226.article",
+            "https://gasworld.com/story/ec-waves-through-e300m-state-aid-scheme-on-dutch-industrial-hydrogen/2265219.article",
+            "https://cookieyes.com"
+          ],
+          "quotes": [
+            {
+              "text": "As part of a Memorandum of Understanding (MoU), Shell will provide Baker Hughes US facilities with power and renewable energy credits for a two-year period, in addition to negotiating renewable power supply up to 100 GWh (Gigawatt hours) for Baker Hughes European sites and solar solution developments for the company’s Singapore plant.",
+              "polarity": "SUPPORTS"
+            },
+            {
+              "text": "[](https://www.gasworld.com/story/shell-baker-hughes-partner-to-hasten-energy-transition/2093035.article/) Functional - [x] Functional Always Enabled Functional cookies help to perform certain functionalities like sharing the content of the website on social media platforms, collect feedbacks, and other third-party features.",
+              "polarity": "SUPPORTS"
+            },
+            {
+              "text": "| | viewedcookiepolicy | 11 months | The cookie is set by the GDPR Cookie Consent plugin and is used to store whether or not user has consented to the use of cookies.",
+              "polarity": "SUPPORTS"
+            }
+          ]
+        },
+        {
+          "id": "src-5",
+          "url": "https://naturalgasworld.com/baker-hughes-shell-shake-hands-on-low-carbon-work-93834",
+          "canonicalUrl": "https://naturalgasworld.com/baker-hughes-shell-shake-hands-on-low-carbon-work-93834",
+          "publishedAt": null,
+          "sourceClass": "secondary",
+          "markdown": "### Summary\n\n An agreement between the two extends to LNG and renewable power.\n\nby: Daniel Graeber\n\n### Posted in:\n\n[Complimentary](https://www.naturalgasworld.com/category/complimentary), [Natural Gas & LNG News](https://www.naturalgasworld.com/category/news), [Europe](https://www.naturalgasworld.com/category/natural-gas-news/europe), [Liquefied Natural Gas (LNG)](https://www.naturalgasworld.com/category/liquefied-natural-gas), [Energy Transition](https://www.naturalgasworld.com/category/energy-transition), [Hydrogen](https://www.naturalgasworld.com/category/hydrogen), [Renewables](https://www.naturalgasworld.com/category/renewables), [Corporate](https://www.naturalgasworld.com/category/corporate), [Contracts and tenders](https://www.naturalgasworld.com/category/corporate/contracts-and-tenders), [Companies](https://www.naturalgasworld.com/category/companies), [Europe](https://www.naturalgasworld.com/category/company/europe), [Royal Dutch Shell](https://www.naturalgasworld.com/category/europe/royal-dutch-shell), [News By Country](https://www.naturalgasworld.com/category/news-by-country), [Netherlands](https://www.naturalgasworld.com/category/other-countries/netherlands), [United States](https://www.naturalgasworld.com/category/news-by-country/other-countries/united-states)\n\n## Baker Hughes, Shell team for low-carbon work\n\nUS upstream services company Baker Hughes and Anglo-Dutch major Shell agreed November 10 to work together to find ways to decarbonise the energy and industrial sectors.\n\n\"As a first step in the collaboration, the parties seek to finalise Shell’s supply of certain Baker Hughes US facilities with power and renewable energy credits for a two-year period,\" the parties said.\n\n| **Advertisement:** The National Gas Company of Trinidad and Tobago Limited (NGC) NGC’s HSSE strategy is reflective and supportive of the organisational vision to become a leader in the global energy business. |\n|---|\n\n[![S&P 2023](https://www.naturalgasworld.com/content/104723/CI_LinkedIn_1200 x 628_Nat Gas 1.png)](https://bit.ly/SPGlobal2023)\n\nA memorandum of understanding details further potential collaboration in renewable power and LNG.\n\nBaker Hughes so far this year relied on renewable electricity to satisfy 22% of its global demand. The partnership with Shell could see that increase by 2%. Both parties committed to negotiating for as much as 100 GWh of renewable power for Baker Hughes facilities in Europe and the possible deployment of solar power at a chemical plant in Singapore controlled by the upstream company.\n\nFurther opportunities exist to find low-carbon transportation solutions for Baker Hughes, while Shell will search for ways that Baker Hughes can support the energy major’s LNG fleet.\n\nBoth parties are pursuing other low-carbon opportunities. The renewable energy division of Shell [joined forces](https://www.naturalgasworld.com/shell-norsk-hydro-review-green-hydrogen-opportunities-93791) November 9 with Norwegian aluminium and renewable energy company Norsk Hydro to examine potential developments in hydrogen, while Baker Hughes made [a similar move](https://www.naturalgasworld.com/baker-hughes-backs-turquoise-hydrogen-developer-93795) with Canadian hydrogen developer Ekona Power.\n\n“The urgency around the energy transition to meet Paris Agreement goals requires collaboration to accelerate actionable steps to reduce emissions in various ways,” said Lorenzo Simonelli, the CEO at Baker Hughes.",
+          "outboundRoots": [
+            "https://naturalgasworld.com/category/complimentary",
+            "https://naturalgasworld.com/category/news",
+            "https://naturalgasworld.com/category/natural-gas-news/europe",
+            "https://naturalgasworld.com/category/liquefied-natural-gas",
+            "https://naturalgasworld.com/category/energy-transition",
+            "https://naturalgasworld.com/category/hydrogen",
+            "https://naturalgasworld.com/category/renewables",
+            "https://naturalgasworld.com/category/corporate",
+            "https://naturalgasworld.com/category/corporate/contracts-and-tenders",
+            "https://naturalgasworld.com/category/companies",
+            "https://naturalgasworld.com/category/company/europe",
+            "https://naturalgasworld.com/category/europe/royal-dutch-shell",
+            "https://naturalgasworld.com/category/news-by-country",
+            "https://naturalgasworld.com/category/other-countries/netherlands",
+            "https://naturalgasworld.com/category/news-by-country/other-countries/united-states",
+            "https://naturalgasworld.com/shell-norsk-hydro-review-green-hydrogen-opportunities-93791",
+            "https://naturalgasworld.com/baker-hughes-backs-turquoise-hydrogen-developer-93795",
+            "https://naturalgasworld.com/content/104723/CI_LinkedIn_1200",
+            "https://bit.ly/SPGlobal2023"
+          ],
+          "quotes": [
+            {
+              "text": "\"As a first step in the collaboration, the parties seek to finalise Shell’s supply of certain Baker Hughes US facilities with power and renewable energy credits for a two-year period,\" the parties said.",
+              "polarity": "SUPPORTS"
+            },
+            {
+              "text": "| Advertisement: The National Gas Company of Trinidad and Tobago Limited (NGC) NGC’s HSSE strategy is reflective and supportive of the organisational vision to become a leader in the global energy business.",
+              "polarity": "SUPPORTS"
+            },
+            {
+              "text": "Baker Hughes so far this year relied on renewable electricity to satisfy 22% of its global demand.",
+              "polarity": "SUPPORTS"
+            }
+          ]
+        },
+        {
+          "id": "src-6",
+          "url": "https://bakerhughes.com/company/news/technology-deals-and-new-digital-partnerships-show-industry-embracing-new-ways-working",
+          "canonicalUrl": "https://bakerhughes.com/company/news/technology-deals-and-new-digital-partnerships-show-industry-embracing-new-ways-working",
+          "publishedAt": "2018-01-29",
+          "sourceClass": "secondary",
+          "markdown": "News\n\n# Technology deals and new digital partnerships show industry is embracing new ways of working, says BHGE Chairman and CEO\n\n January 29, 2018\n\n![technology deals and new digital partnerships](https://bakerhughes.com/sites/bakerhughes/files/styles/small_2_1_768x380_/public/2019-11/4336_2476_echnology-deals-and-new-digital-partnerships-show-industry-embracing-new-ways-working-says-bhge_1140x475.jpg?h=3fbbbcb6&itok=a73HoH2S)\n\n- ##### Industry leaders gather in Florence, Italy to discuss new technology, digitization and innovative commercial partnerships\n- ##### Digital Partnership: BHGE demonstrates digital expertise through work with Shell to enhance operator’s field planning to enable faster, more cost-effective decisions\n- ##### New Deal: Gas leadership position underlined with cutting-edge rotating equipment contracts from Maersk and Vietsovpetro\n\nFLORENCE, 29 January, 2018: At its Annual Meeting in Florence, Italy, which brings together more than 1,000 senior oil and gas leaders and government leaders for a two-day event, Baker Hughes, a GE company (NYSE: BHGE) announced a series of new, innovative contracts and partnerships.\n\nAs the world’s first and only technology and services company with fullstream capabilities and a holistic view of the oil and gas industry, BHGE’s integrated suite of products, technologies and digital solutions continues to help customers break down siloes and achieve radical improvements in efficiency, productivity, performance and project economics.\n\n“As an industry, we have had to learn some hard lessons and acknowledge the need to embrace new ways of working to reach the levels of optimization, efficiency and productivity required to grow,” said Lorenzo Simonelli, Chairman and CEO of BHGE. “The future of competitiveness in energy will be defined by radical improvements in project economics, significant shifts in the way we do business and the ability to balance energy demand and environmental responsibilities. Our industry will face challenges as it navigates continued market volatility, evolving policy priorities and cost pressure but we cannot forget our focus on productivity or allow old habits to return.\n\n“These deals and partnerships show the value of BHGE’s diversified portfolio, which allows us to partner with our customers and develop innovative solutions across the value chain. Our fullstream and integrated offerings are what differentiate us to compete in every segment and sector – upstream, midstream and downstream, brownfield and greenfield, onshore and offshore.”\n\nModern, digital technologies are changing the way BHGE works with its customers and the outcomes it delivers. The company is helping to re-invent how work gets done and deliver radical efficiencies across the value chain, as demonstrated by a partnership with Shell.\n\nBHGE has jointly developed JewelSuite, which is revolutionizing the way Shell executes field development planning by integrating data and workflows from seismic interpretation all the way through to geological modelling. This allows Shell to reduce uncertainties on well placement, reserves estimation, and production planning.\n\n“Digital Technologies have been an important feature in our industry for years but now the pace of change is increasing dramatically. What used to take years or months to be developed and deployed, can now take only weeks,” said Harry Brekelmans, Director Shell Projects and Technology.\n\nBHGE also announced two deals that further underline the company’s leadership in gas technologies.\n\nA contract with Maersk Oil will see BHGE deliver an integrated scope of turbomachinery equipment for the topside production facility of the Tyra field redevelopment project, in the Danish North Sea, including seven compression trains featuring BCL centrifugal compressors driven by GE Power high speed electric motors; three gas turbine generator sets; and two turbo expanders. The compressor technology uses an active magnetic bearing (AMB) solution for both driver and driven equipment, and BHGE will supply AMB applications through a license-based partnership with SKF, a leading player in the development, manufacture and sale of active magnetic bearings and magnetic bearing control technologies. Adopting an AMB and high-speed electric motor configuration provides Maersk with an optimized, oil-less solution that eliminates lubricant materials and reduces the weight, footprint and maintenance costs for the equipment on the platform’s topside.\n\nOn the power generation side, BHGE will supply the aeroderivative gas turbine, which is derived directly from GE Aviation’s aircraft engines and is a lighter, compact and more efficient option. The equipment will be manufactured, packaged and tested in the BHGE Turbomachinery & Process Solutions centers of excellence of Florence, Italy and Le Creusot, France.\n\nUnderlining its leadership in providing industry-leading gas turbine technology, BHGE is delivering 10 NovaLT16 gas turbines for customers in the APAC region. The latest deal will see BHGE supply the turbine to Vietsovpetro, the first time the proven technology will be deployed in an offshore environment in Vietnam.\n\nThe country continues to have significant levels of oil and gas development both onshore and offshore, with increasing demand from power plants, refineries and petrochemical plants. The NovaLT16 – designed for both onshore and offshore applications – provides an efficient solution with a strong emphasis on high availability and reliability, while reducing operating costs. It will be combined with the gas compression platform’s existing gas engine-driven reciprocating compressors to expand gas compression capacity at Block 09-1. The turbine is designed for both mechanical drive and power generation applications and, for this development, its mechanical drive capabilities are ideally suited to enhance the facility’s gas compression performance, with 89% or higher compressor efficiency.\n\nDeveloped and built in Florence, Italy, the turbine can operate for up to 35,000 hours between maintenance intervals and has been configured to ensure servicing activities can be completed quickly and efficiently, thereby reducing downtime, resulting in high levels of reliability, availability and efficiency, with reduced operating costs for the customer.\n\nVisit [https://www.bhge.com/annual-meeting](https://www.bhge.com/annual-meeting) to learn more about the Florence event including the conference agenda and speakers guide, and where the full proceedings from the Annual Meeting will be shared at the close of the event.\n\nAbout Baker Hughes, a GE company\n Baker Hughes, a GE company (NYSE: BHGE) is the world’s first and only fullstream provider of integrated oilfield products, services and digital solutions. We deploy minds and machines to enhance customer productivity, safety and environmental stewardship, while minimizing costs and risks at every step of the energy value chain. With operations in over 120 countries, we infuse over a century of experience with the spirit of a startup – inventing smarter ways to bring energy to the world. Visit us at BHGE.com.",
+          "outboundRoots": [
+            "https://bakerhughes.com/sites/bakerhughes/files/styles/small_2_1_768x380_/public/2019-11/4336_2476_echnology-deals-and-new-digital-partnerships-show-industry-embracing-new-ways-working-says-bhge_1140x475.jpg?h=3fbbbcb6&itok=a73HoH2S",
+            "https://bhge.com/annual-meeting",
+            "https://bhge.com/annual-meeting](https://www.bhge.com/annual-meeting"
+          ],
+          "quotes": [
+            {
+              "text": "“The future of competitiveness in energy will be defined by radical improvements in project economics, significant shifts in the way we do business and the ability to balance energy demand and environmental responsibilities.",
+              "polarity": "SUPPORTS"
+            },
+            {
+              "text": "“These deals and partnerships show the value of BHGE’s diversified portfolio, which allows us to partner with our customers and develop innovative solutions across the value chain.",
+              "polarity": "SUPPORTS"
+            },
+            {
+              "text": "The company is helping to re-invent how work gets done and deliver radical efficiencies across the value chain, as demonstrated by a partnership with Shell.",
+              "polarity": "SUPPORTS"
+            }
+          ]
+        },
+        {
+          "id": "src-7",
+          "url": "https://linkedin.com/posts/shell-energy_shellenergy-energytransition-ppa-activity-7199733422146170882-31oo",
+          "canonicalUrl": "https://linkedin.com/posts/shell-energy_shellenergy-energytransition-ppa-activity-7199733422146170882-31oo",
+          "publishedAt": null,
+          "sourceClass": "secondary",
+          "markdown": "🌞✨ Shell’s first solar power plant in Italy starts production⚡ We are thrilled to announce that on May 23, the Zamboni photovoltaic park in Taranto started producing renewable electricity, marking Shell's first solar park in Italy. This milestone comes just 8 months after the installation of the first panel. 🌍 Key project details: Capacity: approximately 20 MW; Technology: more than 34,000 solar panels; Annual production: more than 30 GWh (enough to power about 14,000 households); Size: more than 17 hectares, of which 14 hectares have solar panels while the remaining area of more than 3 hectares have been developed with measures to promote biodiversity. 🤝 A portion of the energy produced by the Zamboni plant will be used by Baker Hughes, which has secured a share of renewable energy to contribute to the decarbonisation of its Italian facilities through an 8-year Corporate Power Purchase Agreement (cPPA) with Shell Energy Italia. The commissioning of Zamboni marks a significant milestone in our development plan in Italy, where we are currently active in 11 regions with an additional 48 projects, including 7 with active construction sites. #ShellEnergy #EnergyTransition #PPA",
+          "outboundRoots": [],
+          "quotes": [
+            {
+              "text": "🌞✨ Shell’s first solar power plant in Italy starts production⚡ We are thrilled to announce that on May 23, the Zamboni photovoltaic park in Taranto started producing renewable electricity, marking Shell's first solar park in Italy.",
+              "polarity": "SUPPORTS"
+            },
+            {
+              "text": "🤝 A portion of the energy produced by the Zamboni plant will be used by Baker Hughes, which has secured a share of renewable energy to contribute to the decarbonisation of its Italian facilities through an 8-year Corporate Power Purchase Agreement (cPPA) with Shell Energy Italia.",
+              "polarity": "SUPPORTS"
+            }
+          ]
+        },
+        {
+          "id": "src-8",
+          "url": "https://3printr.com/shell-and-baker-hughes-create-digital-inventory-for-spare-parts-0056034",
+          "canonicalUrl": "https://3printr.com/shell-and-baker-hughes-create-digital-inventory-for-spare-parts-0056034",
+          "publishedAt": null,
+          "sourceClass": "unfetchable",
+          "markdown": "",
+          "outboundRoots": [],
+          "quotes": []
+        }
+      ],
+      "leakageFilteredL1": 0,
+      "leakageFilteredL2": 0,
+      "nFetched": 7
+    },
+    {
+      "assertionIndex": 1,
+      "sources": [
+        {
+          "id": "src-1",
+          "url": "https://bakerhughes.com/company/news/baker-hughes-power-7-italian-sites-renewable-energy-provided-shell-energy-italia",
+          "canonicalUrl": "https://bakerhughes.com/company/news/baker-hughes-power-7-italian-sites-renewable-energy-provided-shell-energy-italia",
+          "publishedAt": "2023-09-20",
+          "sourceClass": "secondary",
+          "markdown": "Press Release\n\n# Baker Hughes to Power 7 Italian Sites with Renewable Energy Provided by Shell Energy Italia\n\n September 20, 2023\n\n![Shell Energy Italia](https://bakerhughes.com/sites/bakerhughes/files/styles/small_2_1_768x380_/public/2023-09/ppa_release_shell.jpg?h=eba8d993&itok=A31UYEjQ)\n\n Photo courtesy of Shell Energy Italia\n\n· *Eight-year power purchase agreement will help to achieve a reduction of 6.8 Kilotonnes of CO2 equivalent per year, in line with the EU’s long-term climate action 2050 strategy*\n\n· *Agreement follows companies’ 2021 memorandum of understanding to help Baker Hughes to meet 2030 target to reduce operational emissions by 50%*\n\n· *The two companies also agreed on measures to preserve and enhance biodiversity*\n\n**FLORENCE, Italy – Sept. 20, 2023 –** Baker Hughes, an energy technology company, announced Wednesday a new agreement with Shell Energy Italia – an eight-year-long power purchase agreement (PPA) that will see Shell Energy Italia supply seven of Baker Hughes’ Industrial & Energy Technology (IET) Italian facilities with renewable energy, sourced from Shell’s solar photovoltaic farm currently under construction in the Apulia region, in southern Italy.\n\nThe agreement aims to achieve a reduction of 6.8 Kilotonnes (Kton) of CO2 equivalent (CO2e) per year across the sites, resulting in 13% less emissions – equivalent to 1,200 fewer light duty gasoline cars on the road per year.\n\nThe announcement follows a [memorandum of understanding (MoU) signed in 2021](https://investors.bakerhughes.com/news-releases/news-release-details/baker-hughes-and-shell-sign-broad-collaboration-agreement) to enhance collaboration between the two companies as they seek to achieve respective commitments for emissions reduction through advancing technology solutions that help to decarbonize the energy and industrial sectors.\n\n“Today’s announcement marks a significant milestone both in Italy and globally. We’re working together with Shell to invest in vital renewable energy projects that will support both the decarbonization of our manufacturing facilities and create a cleaner, more sustainable energy system for the country,” said Davide Marrani, vice president of operations, Industrial & Energy Technology at Baker Hughes. “This agreement sets us on the right path to achieving our commitment to reduce our CO2 emissions by 50 percent by 2030 and achieve net-zero emissions by 2050.”\n\n“Shell Energy Italia is a major energy supplier, capable of responding to market demands by offering advanced energy commodity management solutions to over 700 major industrial customers,” said Gianluca Formenti, CEO of Shell Energy Italia. “The supply contract signed with Baker Hughes for the Zamboni plant is a tangible confirmation of our ability to create a direct link between our production and demand for energy from renewable sources positioning us as an integrated energy company.”\n\nSustainable progress is a major catalyst of the agreement, and several measures were implemented to protect and enhance local biodiversity where the new solar plant will be built, including restoration of a hitherto uncultivated area; designing structures for spawning and ecological corridors of native plant species to attract nesting sedentary birds and pollinating insects, and improve the health and quality of the soil.\n\nThe PPA complements [a previous agreement Baker Hughes signed in 2019](https://www.bakerhughes.com/company/news/baker-hughes-announces-agreement-purchase-100-percent-renewable-energy-its-170-texas) to cover energy needs of its Texas facilities, as well as several other on-site renewable solutions, including the installation of solar across several Italian sites.\n\n[Baker Hughes’ 2022 corporate sustainability report](https://www.bakerhughes.com/company/news/report-baker-hughes-reduces-scope-1-2-greenhouse-gas-emissions-28-track-meet-netzero) showed a 28% reduction in greenhouse gas emissions by its operating facilities in Scope 1 and 2 because of energy efficiency initiatives, which puts it on track to achieving the company’s net-zero commitments by 2050.\n\n**About Baker Hughes**\n\nBaker Hughes (NASDAQ: BKR) is an energy technology company that provides solutions to energy and industrial customers worldwide. Built on a century of experience and conducting business in over 120 countries, our innovative technologies and services are taking energy forward – making it safer, cleaner and more efficient for people and the planet. Visit us at [bakerhughes.com.](https://www.globenewswire.com/Tracker?data=1TMKn-3HMeAX1AzhdHInuk0REOX_vv8t01ECujLvuq9TwGswr5Z0yXyhhfHaNOrsHO9C9nf3Co3p1WPdlUNs1eOWtPcmVw032AXMQY9vtv0=)",
+          "outboundRoots": [
+            "https://bakerhughes.com/sites/bakerhughes/files/styles/small_2_1_768x380_/public/2023-09/ppa_release_shell.jpg?h=eba8d993&itok=A31UYEjQ",
+            "https://investors.bakerhughes.com/news-releases/news-release-details/baker-hughes-and-shell-sign-broad-collaboration-agreement",
+            "https://bakerhughes.com/company/news/baker-hughes-announces-agreement-purchase-100-percent-renewable-energy-its-170-texas",
+            "https://bakerhughes.com/company/news/report-baker-hughes-reduces-scope-1-2-greenhouse-gas-emissions-28-track-meet-netzero",
+            "https://globenewswire.com/Tracker?data=1TMKn-3HMeAX1AzhdHInuk0REOX_vv8t01ECujLvuq9TwGswr5Z0yXyhhfHaNOrsHO9C9nf3Co3p1WPdlUNs1eOWtPcmVw032AXMQY9vtv0="
+          ],
+          "quotes": [
+            {
+              "text": "The announcement follows a memorandum of understanding (MoU) signed in 2021 to enhance collaboration between the two companies as they seek to achieve respective commitments for emissions reduction through advancing technology solutions that help to decarbonize the energy and industrial sectors.",
+              "polarity": "SUPPORTS"
+            },
+            {
+              "text": "“Today’s announcement marks a significant milestone both in Italy and globally.",
+              "polarity": "SUPPORTS"
+            },
+            {
+              "text": "We’re working together with Shell to invest in vital renewable energy projects that will support both the decarbonization of our manufacturing facilities and create a cleaner, more sustainable energy system for the country,” said Davide Marrani, vice president of operations, Industrial & Energy Technology at Baker Hughes.",
+              "polarity": "SUPPORTS"
+            }
+          ]
+        },
+        {
+          "id": "src-2",
+          "url": "https://linkedin.com/posts/shell-energy_shellenergy-energytransition-ppa-activity-7199733422146170882-31oo",
+          "canonicalUrl": "https://linkedin.com/posts/shell-energy_shellenergy-energytransition-ppa-activity-7199733422146170882-31oo",
+          "publishedAt": null,
+          "sourceClass": "secondary",
+          "markdown": "🌞✨ Shell’s first solar power plant in Italy starts production⚡ We are thrilled to announce that on May 23, the Zamboni photovoltaic park in Taranto started producing renewable electricity, marking Shell's first solar park in Italy. This milestone comes just 8 months after the installation of the first panel. 🌍 Key project details: Capacity: approximately 20 MW; Technology: more than 34,000 solar panels; Annual production: more than 30 GWh (enough to power about 14,000 households); Size: more than 17 hectares, of which 14 hectares have solar panels while the remaining area of more than 3 hectares have been developed with measures to promote biodiversity. 🤝 A portion of the energy produced by the Zamboni plant will be used by Baker Hughes, which has secured a share of renewable energy to contribute to the decarbonisation of its Italian facilities through an 8-year Corporate Power Purchase Agreement (cPPA) with Shell Energy Italia. The commissioning of Zamboni marks a significant milestone in our development plan in Italy, where we are currently active in 11 regions with an additional 48 projects, including 7 with active construction sites. #ShellEnergy #EnergyTransition #PPA",
+          "outboundRoots": [],
+          "quotes": [
+            {
+              "text": "🌞✨ Shell’s first solar power plant in Italy starts production⚡ We are thrilled to announce that on May 23, the Zamboni photovoltaic park in Taranto started producing renewable electricity, marking Shell's first solar park in Italy.",
+              "polarity": "SUPPORTS"
+            },
+            {
+              "text": "🤝 A portion of the energy produced by the Zamboni plant will be used by Baker Hughes, which has secured a share of renewable energy to contribute to the decarbonisation of its Italian facilities through an 8-year Corporate Power Purchase Agreement (cPPA) with Shell Energy Italia.",
+              "polarity": "SUPPORTS"
+            },
+            {
+              "text": "The commissioning of Zamboni marks a significant milestone in our development plan in Italy, where we are currently active in 11 regions with an additional 48 projects, including 7 with active construction sites.",
+              "polarity": "SUPPORTS"
+            }
+          ]
+        },
+        {
+          "id": "src-3",
+          "url": "https://gasworld.com/story/baker-hughes-and-snam-reveal-plans-to-decarbonise-italian-gas-network-with-hydrogen-turbines/2108361.article",
+          "canonicalUrl": "https://gasworld.com/story/baker-hughes-and-snam-reveal-plans-to-decarbonise-italian-gas-network-with-hydrogen-turbines/2108361.article",
+          "publishedAt": null,
+          "sourceClass": "unfetchable",
+          "markdown": "",
+          "outboundRoots": [],
+          "quotes": []
+        },
+        {
+          "id": "src-4",
+          "url": "https://finance.yahoo.com/news/baker-hughes-power-7-italian-121000520.html",
+          "canonicalUrl": "https://finance.yahoo.com/news/baker-hughes-power-7-italian-121000520.html",
+          "publishedAt": "2023-09-20",
+          "sourceClass": "secondary",
+          "markdown": "This is a paid press release. Contact the press release distributor directly with any inquiries.\n\n[ ![ACCESS Newswire](https://s.yimg.com/lo/mysterio/api/a4ff058afcedc18f798a186a5253963a4821276d8de308c83e359961b58c69d8/lightyear_networkapi/resizefill_h48%3Bquality_100%3Bformat_webp/https%3A%2F%2Fs.yimg.com%2Fos%2Fcreatr-uploaded-images%2F2025-01%2F88364d00-d410-11ef-beff-b428e6fcfd64) ](https://www.accessnewswire.com/)\n\n# Baker Hughes To Power 7 Italian Sites With Renewable Energy Provided by Shell Energy Italia\n\n- ***Eight-year power purchase agreement will help to achieve a reduction of 6.8 Kilotonnes of CO******2****** equivalent per year, in line with the EU's long-term climate action 2050 strategy***\n- ***Agreement follows companies' 2021 memorandum of understanding to help Baker Hughes to meet 2030 target to reduce operational emissions by 50%***\n- ***The two companies also agreed on measures to preserve and enhance biodiversity***\n**FLORENCE, ITALY / ACCESSWIRE / September 20, 2023 /** Baker Hughes, an energy technology company, announced Wednesday a new agreement with Shell Energy Italia - an eight-year-long power purchase agreement (PPA) that will see Shell Energy Italia supply seven of Baker Hughes' Industrial & Energy Technology (IET) Italian facilities with renewable energy, sourced from Shell's solar photovoltaic farm currently under construction in the Apulia region, in southern Italy.\n\nThe agreement aims to achieve a reduction of 6.8 Kilotonnes (Kton) of CO2 equivalent (CO2e) per year across the sites, resulting in 13% less emissions - equivalent to 1,200 fewer light duty gasoline cars on the road per year.\n\nThe announcement follows a [memorandum of understanding (MoU) signed in 2021](https://pr.report/mKUrxoj6) to enhance collaboration between the two companies as they seek to achieve respective commitments for emissions reduction through advancing technology solutions that help to decarbonize the energy and industrial sectors.\n\n\"Today's announcement marks a significant milestone both in Italy and globally. We're working together with Shell to invest in vital renewable energy projects that will support both the decarbonization of our manufacturing facilities and create a cleaner, more sustainable energy system for the country,\" said Davide Marrani, vice president of operations, Industrial & Energy Technology at Baker Hughes. \"This agreement sets us on the right path to achieving our commitment to reduce our CO2 emissions by 50 percent by 2030 and achieve net-zero emissions by 2050.\"\n\n\"Shell Energy Italia is a major energy supplier, capable of responding to market demands by offering advanced energy commodity management solutions to over 700 major industrial customers,\" said Gianluca Formenti, CEO of Shell Energy Italia. \"The supply contract signed with Baker Hughes for the Zamboni plant is a tangible confirmation of our ability to create a direct link between our production and demand for energy from renewable sources positioning us as an integrated energy company.\"\n\nSustainable progress is a major catalyst of the agreement, and several measures were implemented to protect and enhance local biodiversity where the new solar plant will be built, including restoration of a hitherto uncultivated area; designing structures for spawning and ecological corridors of native plant species to attract nesting sedentary birds and pollinating insects, and improve the health and quality of the soil.",
+          "outboundRoots": [
+            "https://s.yimg.com/lo/mysterio/api/a4ff058afcedc18f798a186a5253963a4821276d8de308c83e359961b58c69d8/lightyear_networkapi/resizefill_h48%3Bquality_100%3Bformat_webp/https%3A%2F%2Fs.yimg.com%2Fos%2Fcreatr-uploaded-images%2F2025-01%2F88364d00-d410-11ef-beff-b428e6fcfd64",
+            "https://pr.report/mKUrxoj6",
+            "https://accessnewswire.com"
+          ],
+          "quotes": [
+            {
+              "text": "The announcement follows a memorandum of understanding (MoU) signed in 2021 to enhance collaboration between the two companies as they seek to achieve respective commitments for emissions reduction through advancing technology solutions that help to decarbonize the energy and industrial sectors.",
+              "polarity": "SUPPORTS"
+            },
+            {
+              "text": "\"Today's announcement marks a significant milestone both in Italy and globally.",
+              "polarity": "SUPPORTS"
+            },
+            {
+              "text": "We're working together with Shell to invest in vital renewable energy projects that will support both the decarbonization of our manufacturing facilities and create a cleaner, more sustainable energy system for the country,\" said Davide Marrani, vice president of operations, Industrial & Energy Technology at Baker Hughes.",
+              "polarity": "SUPPORTS"
+            }
+          ]
+        },
+        {
+          "id": "src-5",
+          "url": "https://streetinsider.com/Corporate+News/Baker+Hughes+Company+(BKR)+To+Power+7+Italian+Sites+With+Renewable+Energy+Provided+by+Shell+Energy+Italia/22182163.html",
+          "canonicalUrl": "https://streetinsider.com/Corporate+News/Baker+Hughes+Company+(BKR)+To+Power+7+Italian+Sites+With+Renewable+Energy+Provided+by+Shell+Energy+Italia/22182163.html",
+          "publishedAt": null,
+          "sourceClass": "secondary",
+          "markdown": "# Baker Hughes Company (BKR) To Power 7 Italian Sites With Renewable Energy Provided by Shell Energy Italia\n\n- ***Eight-year power purchase agreement will help to achieve a reduction of 6.8 Kilotonnes of CO2 equivalent per year, in line with the EU's long-term climate action 2050 strategy***\n- ***Agreement follows companies' 2021 memorandum of understanding to help Baker Hughes to meet 2030 target to reduce operational emissions by 50%***\n- ***The two companies also agreed on measures to preserve and enhance biodiversity***\nBaker Hughes, an energy technology company, announced Wednesday a new agreement with Shell Energy Italia - an eight-year-long power purchase agreement (PPA) that will see Shell Energy Italia supply seven of Baker Hughes' Industrial & Energy Technology (IET) Italian facilities with renewable energy, sourced from Shell's solar photovoltaic farm currently under construction in the Apulia region, in southern Italy.\n\nThe agreement aims to achieve a reduction of 6.8 Kilotonnes (Kton) of CO2 equivalent (CO2e) per year across the sites, resulting in 13% less emissions - equivalent to 1,200 fewer light duty gasoline cars on the road per year.\n\nThe announcement follows a memorandum of understanding (MoU) signed in 2021 to enhance collaboration between the two companies as they seek to achieve respective commitments for emissions reduction through advancing technology solutions that help to decarbonize the energy and industrial sectors.\n\n\"Today's announcement marks a significant milestone both in Italy and globally. We're working together with Shell to invest in vital renewable energy projects that will support both the decarbonization of our manufacturing facilities and create a cleaner, more sustainable energy system for the country,\" said Davide Marrani, vice president of operations, Industrial & Energy Technology at Baker Hughes. \"This agreement sets us on the right path to achieving our commitment to reduce our CO2 emissions by 50 percent by 2030 and achieve net-zero emissions by 2050.\"\n\n\"Shell Energy Italia is a major energy supplier, capable of responding to market demands by offering advanced energy commodity management solutions to over 700 major industrial customers,\" said Gianluca Formenti, CEO of Shell Energy Italia. \"The supply contract signed with Baker Hughes for the Zamboni plant is a tangible confirmation of our ability to create a direct link between our production and demand for energy from renewable sources positioning us as an integrated energy company.\"\n\nSustainable progress is a major catalyst of the agreement, and several measures were implemented to protect and enhance local biodiversity where the new solar plant will be built, including restoration of a hitherto uncultivated area; designing structures for spawning and ecological corridors of native plant species to attract nesting sedentary birds and pollinating insects, and improve the health and quality of the soil.\n\nThe PPA complements a previous agreement Baker Hughes signed in 2019 to cover energy needs of its Texas facilities, as well as several other on-site renewable solutions, including the installation of solar across several Italian sites.\n\nBaker Hughes' 2022 corporate sustainability report showed a 28% reduction in greenhouse gas emissions by its operating facilities in Scope 1 and 2 because of energy efficiency initiatives, which puts it on track to achieving the company's net-zero commitments by 2050.\n\n![](https://www.accesswire.com/img.ashx?id=785871)",
+          "outboundRoots": [
+            "https://accesswire.com/img.ashx?id=785871"
+          ],
+          "quotes": [
+            {
+              "text": "The announcement follows a memorandum of understanding (MoU) signed in 2021 to enhance collaboration between the two companies as they seek to achieve respective commitments for emissions reduction through advancing technology solutions that help to decarbonize the energy and industrial sectors.",
+              "polarity": "SUPPORTS"
+            },
+            {
+              "text": "\"Today's announcement marks a significant milestone both in Italy and globally.",
+              "polarity": "SUPPORTS"
+            },
+            {
+              "text": "We're working together with Shell to invest in vital renewable energy projects that will support both the decarbonization of our manufacturing facilities and create a cleaner, more sustainable energy system for the country,\" said Davide Marrani, vice president of operations, Industrial & Energy Technology at Baker Hughes.",
+              "polarity": "SUPPORTS"
+            }
+          ]
+        },
+        {
+          "id": "src-6",
+          "url": "https://airliquide.com/group/press-releases-news/2022-05-18/air-liquide-and-shell-sign-ten-year-agreement-renewable-electricity-italy",
+          "canonicalUrl": "https://airliquide.com/group/press-releases-news/2022-05-18/air-liquide-and-shell-sign-ten-year-agreement-renewable-electricity-italy",
+          "publishedAt": null,
+          "sourceClass": "secondary",
+          "markdown": "# Air Liquide and Shell sign a ten-year agreement for renewable electricity in Italy\n\n Paris, France,\n\n- Press Releases\n- Sustainability\n\n**Air Liquide has signed a ten-year contract with Shell Energy Europe Limited (SEEL) for the purchase of renewable energy to power industrial and medical gas production operations in the North East of Italy.**\n\nFrom 2023, and for ten years, Air Liquide will purchase 52 gigawatt-hours per year of solar photovoltaic renewable energy from Shell Energy Europe in Italy. The equivalent solar photovoltaic installed capacity necessary to deliver this quantity is 42 megawatt. The purchase of this renewable energy will allow Air Liquide to cover a large part of the electricity consumption for the production of industrial and medicinal gases in the North East of Italy. The agreement will result in around 24,000 tonnes of carbon dioxide emissions being saved a year, comparable to the emissions generated by around 4,000 households.\n\n**Pascal Vinet,** Senior Vice President and a member of the Air Liquide Group’s Executive Committee supervising Europe Industries activities, said:\n\n> « With this new contract, Air Liquide takes another step towards the energy transition, supplying its operations with ever-increasing amounts of renewable electricity. This agreement demonstrates, once again, our ability to provide our customers with solutions contributing to CO2 emissions reduction and illustrates the Group commitment to implement concrete actions to foster a low-carbon society, in line with our Sustainability Objectives. »\n\n**Rupen Tanna**, General Manager for Power at Shell Energy Europe, said:\n\n> « Across Shell Energy Europe, we are focused on delivering a range of clean power solutions to help customers reduce their emissions and we are delighted to help Air Liquide progress their decarbonisation goals. We have a growing portfolio of renewable energy and this supports the expansion of clean energy developments in countries where we operate. »\n\nAir Liquide has previously signed agreements for renewable power in several geographies such as the United States, Spain, the Netherlands and Belgium. This new contract signed in Italy underlines Air Liquide's commitment to play a leading role in the energy transition and reduce its carbon footprint, in line with its sustainability objectives.\n\nShell Energy Europe is present in 14 European power markets, offtakes renewable power from wind farms and solar parks in mainland Europe and the UK, providing business customers with innovative, reliable and cleaner energy solutions and helping them navigate through the energy transition. Shell Energy Europe Limited acts through its agent, Shell Trading and Shipping Company Limited.",
+          "outboundRoots": [],
+          "quotes": [
+            {
+              "text": "The purchase of this renewable energy will allow Air Liquide to cover a large part of the electricity consumption for the production of industrial and medicinal gases in the North East of Italy.",
+              "polarity": "SUPPORTS"
+            },
+            {
+              "text": "Pascal Vinet, Senior Vice President and a member of the Air Liquide Group’s Executive Committee supervising Europe Industries activities, said: > « With this new contract, Air Liquide takes another step towards the energy transition, supplying its operations with ever-increasing amounts of renewable electricity.",
+              "polarity": "SUPPORTS"
+            },
+            {
+              "text": "» Rupen Tanna, General Manager for Power at Shell Energy Europe, said: > « Across Shell Energy Europe, we are focused on delivering a range of clean power solutions to help customers reduce their emissions and we are delighted to help Air Liquide progress their decarbonisation goals.",
+              "polarity": "SUPPORTS"
+            }
+          ]
+        },
+        {
+          "id": "src-7",
+          "url": "https://aristongroup.com/en/news/ariston-group-and-shell-energy-italia-sign-a-power-purchasing-ag.html",
+          "canonicalUrl": "https://aristongroup.com/en/news/ariston-group-and-shell-energy-italia-sign-a-power-purchasing-ag.html",
+          "publishedAt": null,
+          "sourceClass": "unfetchable",
+          "markdown": "",
+          "outboundRoots": [],
+          "quotes": []
+        },
+        {
+          "id": "src-8",
+          "url": "https://airliquide.com/sites/airliquide.com/files/2022-05/air-liquide-and-shell-sign-ten-year-agreement-renewable-electricity-italy_628495601100b.pdf",
+          "canonicalUrl": "https://airliquide.com/sites/airliquide.com/files/2022-05/air-liquide-and-shell-sign-ten-year-agreement-renewable-electricity-italy_628495601100b.pdf",
+          "publishedAt": "2022-05-18",
+          "sourceClass": "secondary",
+          "markdown": "PRESS RELEASE\n\nParis,  May 18, 2022\n\nAir Liquide and Shell sign a ten-year agreement for\nrenewable electricity in Italy\n\nAir Liquide has signed a ten-year contract with Shell Energy Europe Limited (SEEL) for the purchase of\nrenewable energy to power industrial and medical gas production operations in the North East of Italy.\n\nFrom 2023, and for ten years, Air Liquide will purchase 52 gigawatt-hours per year of solar photovoltaic\nrenewable energy from Shell Energy Europe in Italy. The equivalent solar photovoltaic installed capacity\nnecessary to deliver this quantity is 42 megawatt. The purchase of this renewable energy will allow\nAir Liquide to cover a large part of the electricity consumption for the production of industrial and medicinal\ngases in the North East of Italy. The agreement will result in around 24,000 tonnes of carbon dioxide\nemissions being saved a year, comparable to the emissions generated by around 4,000 households.\n\nPascal Vinet, Senior Vice President and a member of the Air Liquide Group’s Executive Committee\nsupervising Europe Industries activities, said: « With this new contract, Air Liquide takes another step towards\nthe energy transition, supplying its operations with ever-increasing amounts of renewable electricity. This\nagreement demonstrates, once again, our ability to provide our customers with solutions contributing to CO2\nemissions reduction and illustrates the Group commitment to implement concrete actions to foster a\nlow-carbon society, in line with our Sustainability Objectives. »\n\nRupen Tanna, General Manager for Power at Shell Energy Europe, said: « Across Shell Energy Europe, we are\nfocused on delivering a range of clean power solutions to help customers reduce their emissions and we are\ndelighted to help Air Liquide progress their decarbonisation goals. We have a growing portfolio of renewable\nenergy and this supports the expansion of clean energy developments in countries where we operate. »\n\nAir Liquide has previously signed agreements for renewable power in several geographies such as the United\nStates, Spain, the Netherlands and Belgium. This new contract signed in Italy underlines Air Liquide's\ncommitment to play a leading role in the energy transition and reduce its carbon footprint, in line with its\nsustainability objectives.\n\nShell Energy Europe is present in 14 European power markets, offtakes renewable power from wind farms\nand solar parks in mainland Europe and the UK, providing business customers with innovative, reliable and\ncleaner energy solutions and helping them navigate through the energy transition. Shell Energy Europe\nLimited acts through its agent, Shell Trading and Shipping Company Limited.\n\nCONTACTS\n\nCorporate Communications\nmedia@airliquide.com\n\nInvestor Relations\nIRTeam@airliquide.com\n\nwww.airliquide.com\nFollow us on Twitter @airliquidegroup\n\n\nA world leader in gases, technologies and services for Industry and Health, Air Liquide is present in 75 countries with approximately\n66,400 employees and serves more than 3.8 million customers and patients. Oxygen, nitrogen and hydrogen are essential small\nmolecules for life, matter and energy. They embody Air Liquide’s scientific territory and have been at the core of the company’s\nactivities since its creation in 1902.\n\nTaking action today while preparing the future is at the heart of Air Liquide’s strategy. With ADVANCE, its strategic plan for 2025,\nAir Liquide is targeting a global performance, combining financial and extra-financial dimensions. Positioned on new markets, the\nGroup benefits from major assets such as its business model combining resilience and strength, its ability to innovate and its\ntechnological expertise. The Group develops solutions contributing to climate and the energy transition—particularly with\nhydrogen—and takes action to progress in areas of healthcare, digital and high technologies.\n\nAir Liquide’s revenue amounted to more than 23 billion euros in 2021. Air Liquide is listed on the Euronext Paris stock exchange\n(compartment A) and belongs to the CAC 40, CAC 40 ESG, EURO STOXX 50 and FTSE4Good indexes.\n\nwww.airliquide.com\nFollow us on Twitter @airliquidegroup\n\n",
+          "outboundRoots": [],
+          "quotes": [
+            {
+              "text": "PRESS RELEASE Paris, May 18, 2022 Air Liquide and Shell sign a ten-year agreement for renewable electricity in Italy Air Liquide has signed a ten-year contract with Shell Energy Europe Limited (SEEL) for the purchase of renewable energy to power industrial and medical gas production operations in the North East of Italy.",
+              "polarity": "SUPPORTS"
+            },
+            {
+              "text": "From 2023, and for ten years, Air Liquide will purchase 52 gigawatt-hours per year of solar photovoltaic renewable energy from Shell Energy Europe in Italy.",
+              "polarity": "SUPPORTS"
+            },
+            {
+              "text": "The purchase of this renewable energy will allow Air Liquide to cover a large part of the electricity consumption for the production of industrial and medicinal gases in the North East of Italy.",
+              "polarity": "SUPPORTS"
+            }
+          ]
+        }
+      ],
+      "leakageFilteredL1": 0,
+      "leakageFilteredL2": 0,
+      "nFetched": 6
+    },
+    {
+      "assertionIndex": 2,
+      "sources": [
+        {
+          "id": "src-1",
+          "url": "https://linkedin.com/company/shell-energy",
+          "canonicalUrl": "https://linkedin.com/company/shell-energy",
+          "publishedAt": null,
+          "sourceClass": "secondary",
+          "markdown": "# Shell Energy\n\nOil and Gas\nEnergy solutions for businesses.\nView all 4,243 employees\n\n## About us\n\nWe help businesses manage energy needs, boost efficiency, control costs and achieve decarbonisation goals for a better energy future. Commission Certifications: CT PURA No. 19-02-38 / DC PSC No. 18853 / DE PSC No. 9179 / IL ICC No. 17-0918 / MA DPU CS-179 / MD PSC IR-3995 / ME PSC No. 2018-00309 / NH PUC No. DM 19-072 / NJ BPU No. ESL-0145 / NY ESCO MP2E / OH 13-763E / PA PUC A-2012-2322668 / RI DPU D-96-6 (M9) / TX PUCT No. 10174 / VA SCC No. E-34 / SENA CPUC ESP No. 1374\n\n- Website: https://www.shell.com/shellenergy\n- Industry: Oil and Gas\n- Company size: 1,001-5,000 employees\n- Headquarters: London\n- Type: Public Company\n\n## Employees at Shell Energy\n\n- Peter Lee Chief Catalyst for Change\n\n## Locations\n\n- Primary · London, GB\n\n## Updates\n\n- Shell Energy · 254,275 followers · 4w\n\n  The energy market is becoming increasingly complex, and strong partnerships are key to accelerating the energy transition.\n  Thank you, Gwenaelle Huet, Vychan Noble, and the wider Schneider Electric team for the open and constructive discussions.\n  By combining Schneider Electric's leadership in industrial automation and digitalisation with Shell Energy's expertise, we can unlock exciting opportunities in energy management, flexibility, and decarbonisation.\n  Looking forward to what we can achieve together.\n\n  Gwenaelle Huet · 1mo · I was delighted to spend two days recently in a joint working session with Shell, bringing their engineering, digital and commercial leaders together with our teams from Schneider Electric and AVEVA to work through where our partnership goes next. Shell and Schneider Electric have worked together for a long time. At one of Shell’s integrated manufacturing complexes, for example, open, software-defined automation is today running on EcoStruxure Automation Expert. And beyond industrial automation, our partnership extends to the energy transition, including a virtual Power Purchase Agreement (vPPA) with Shell Energy that reflects our shared commitment to accelerating decarbonisation. What made the visit so valuable was the willingness on both sides to meaningfully address the questions that will ultimately define industry. How much of a project’s cost and schedule still goes on engineering the same thing twice, instead of designing it once and reusing it? What is lost when the power system and the production process are designed and run as two separate projects, rather than as one architecture? And what does it actually take for AI to stop recommending a decision and start making one, safely, inside a live plant? Thank you to Giorgia Arnaboldi, Gerben De Jong, Andrea Stodieck, Christina Moetsch, Caroline Descazeaud and the wider Shell team for the candour and the energy. And to Astrid Poupart-Lafarge, Chris Dartnell, Hany Fouda, Gary Farrow, Manuela Fumagalli, Vychan Noble and everyone from Schneider Electric and AVEVA who brought such depth to the conversation. The best partnerships are the ones where both sides trust each other enough to be completely open about what is hard, and then get straight on with solving it. #IndustrialAutomation #OpenAutomation #AdvancingEnergyTech · 37 5 Comments\n\n- Shell Energy · 254,275 followers · 2mo\n\n  How do you connect renewable energy generation with the needs of a large energy consumer?\n  The answer lies in having the right integrator to bring both sides together 🤝\n  In the agreement between Makro España, Statkraft and Shell Energy Spain, we act as the bridge between the generator and the customer's energy needs. We do this by integrating long-term renewable electricity procurement into a power supply contract, while managing physical delivery, forecasting, imbalances and any additional energy requirements.\n  This project in Spain demonstrates how collaboration between generators, energy suppliers and customers can help deliver practical and scalable renewable energy solutions for businesses.\n  🎥 Watch the video to discover how collaboration can be transformed into an integrated energy solution: https://lnkd.in/eaaNy849\n  #ShellEnergy #cPPA #cPPASleeving\n\n  Video Player is loading. · Loaded: 0% · Stream Type LIVE · Current Time 0:00 · Duration -:- · 1x · How do you connect renewable energy generation with the needs of a large energy consumer? · 117 7 Comments\n\n- Shell Energy · 254,275 followers · 6mo\n\n  Giorgia Arnaboldi, New Business & Innovation VP at Shell Energy, discussed the importance of co-creating energy strategy for tech sector growth at the Alibaba Cloud Valley Token & Watt Forum (CTWF), held during Shanghai's Climate Week last month.\n  As AI and data infrastructure scale, energy is becoming a defining factor of growth - shaping where it happens, how fast it scales, and how resilient it is. Leading technology players are now prioritising:\n  ⚡reliability for mission‑critical workloads\n  ⚡flexibility across markets and grids\n  ⚡scalable, pragmatic decarbonisation\n  Thanks to Alibaba Group, Zhao Yang Wang and Yuejun Yan for the vibrant and forward-looking dialogue.\n  At Shell Energy, we help customers transform how they use and manage energy into a strategic growth driver.\n  Find out how Shell Energy can support your business https://lnkd.in/efMXn6RW\n  Pictures courtesy of Alibaba Group.\n\n  155 6 Comments\n\n- Shell Energy · 254,275 followers · 6mo\n\n  Powering change in Spain ⚡\n  We’re proud to partner with Makro España and Statkraft in a long-term agreement to supply 85 GWh of renewable electricity annually over 10 years.\n  Through an innovative cPPA (corporate Power Purchase Agreement) sleeving model, we will manage the physical delivery of renewable power, ensuring a continuous, flexible and fully integrated energy supply for Makro’s operations. A strong example of how collaboration helps businesses decarbonise while maintaining energy security and competitiveness.\n  👉 Read more about the agreement: https://lnkd.in/eB2JNk9k\n  #ShellEnergy #EnergyTransition #Renewables #PPA #Decarbonisation #Spain\n\n  Makro, Shell Spain and Statkraft sign electricity agreement | Shell Global shell.com · (https://www.shell.com/shellenergy/shell-energy-europe/news-and-insights/makro-shell-spain-statkraft-electricity-agreement.html) · 98\n\n- Shell Energy · 254,275 followers · 10mo\n\n  Electricity. It’s the power that sparks ambition and progress.\n  It powers our lives in millions of ways and connects us to everyone and everything.\n  At Shell Energy, we do more than just provide businesses with electricity.\n  We give you the power to:\n  ⚡ Build your energy strategy with our integrated capabilities\n  ⚡ Choose from multiple energy options\n  ⚡ Access our global teams to help you navigate a changing energy landscape\n  Learn more 👉 https://lnkd.in/gf_FBGVc\n\n  Video Player is loading. · Loaded: 0% · Stream Type LIVE · Current Time 0:00 · Duration -:- · 1x · Electricity that powers your business · 253 4 Comments\n\n- Shell Energy · 254,275 followers · 11mo\n\n  As AI and data centres drive demand for electricity to unprecedented levels, how can we create a resilient 24/7 renewable energy system to meet this challenge?\n  🎥 Watch our recap video below featuring industry leaders Google, Iron Mountain Data Centers, National Grid and Shell Energy, as we share insights on building resilient, flexible energy systems, that contribute to sustainable growth for AI and industries.\n  Find out more 👉 https://lnkd.in/gu4Nszba\n\n  Video Player is loading. · Loaded: 0% · Stream Type LIVE · Current Time 0:00 · Duration -:- · 1x · Learn how flexibility can power AI's energy future · 205 6 Comments\n\n- Shell Energy · 254,275 followers · 11mo\n\n  Artificial Intelligence and data centres are driving up electricity demand - and renewable sources of energy alone aren't enough to power the AI surge.\n  At Shell Energy, we're helping tech companies and industries to decarbonise their operations affordably and reliably - even when the sun isn’t shining or the wind isn’t blowing.\n  Learn how we’re powering AI's energy future with renewable electricity 24/7 👉 https://lnkd.in/gbY68tYe\n\n  Video Player is loading. · Loaded: 0% · Stream Type LIVE · Current Time 0:00 · Duration -:- · 1x · Learn how we're delivering renewable electricity 24/7 · 195 4 Comments\n\n## Similar pages\n\n- Shell · Oil and Gas · London, England\n\n- bp · Oil and Gas · London, England\n\n- Chevron · Oil and Gas · Houston, Texas\n\n- ExxonMobil · Oil and Gas\n\n- TotalEnergies · Oil and Gas\n\n- YPF · Oil and Gas · Capital Federal, Buenos Aires\n\n- AXION energy · Oil and Gas · Ciudad Autónoma de Buenos Aires, Buenos Aires\n\n- Halliburton · Oil and Gas · Houston, Texas\n\n- Baker Hughes · Energy Technology · Houston, Texas\n\n- aramco · Oil and Gas",
+          "outboundRoots": [
+            "https://shell.com/shellenergy",
+            "https://lnkd.in/eaaNy849",
+            "https://lnkd.in/efMXn6RW",
+            "https://lnkd.in/eB2JNk9k",
+            "https://shell.com/shellenergy/shell-energy-europe/news-and-insights/makro-shell-spain-statkraft-electricity-agreement.html",
+            "https://lnkd.in/gf_FBGVc",
+            "https://lnkd.in/gu4Nszba",
+            "https://lnkd.in/gbY68tYe"
+          ],
+          "quotes": [
+            {
+              "text": "Shell Energy Oil and Gas Energy solutions for businesses.",
+              "polarity": "SUPPORTS"
+            },
+            {
+              "text": "View all 4,243 employees  About us We help businesses manage energy needs, boost efficiency, control costs and achieve decarbonisation goals for a better energy future.",
+              "polarity": "SUPPORTS"
+            },
+            {
+              "text": "By combining Schneider Electric's leadership in industrial automation and digitalisation with Shell Energy's expertise, we can unlock exciting opportunities in energy management, flexibility, and decarbonisation.",
+              "polarity": "SUPPORTS"
+            }
+          ]
+        },
+        {
+          "id": "src-2",
+          "url": "https://edie.net/shell-renewable-energy-advert-wasnt-greenwashing-asa-rules",
+          "canonicalUrl": "https://edie.net/shell-renewable-energy-advert-wasnt-greenwashing-asa-rules",
+          "publishedAt": null,
+          "sourceClass": "unfetchable",
+          "markdown": "",
+          "outboundRoots": [],
+          "quotes": []
+        },
+        {
+          "id": "src-4",
+          "url": "https://inquisitiveminds.bristows.com/post/102ltxj/asa-rules-in-favour-of-shell-again-on-green-claims",
+          "canonicalUrl": "https://inquisitiveminds.bristows.com/post/102ltxj/asa-rules-in-favour-of-shell-again-on-green-claims",
+          "publishedAt": null,
+          "sourceClass": "secondary",
+          "markdown": "# ASA rules in favour of Shell again on green claims\n\nFor the second time in 2025 a greenwashing complaint has not been upheld by the Advertising Standards Authority (ASA) against an entity falling within the Shell corporate umbrella. Earlier this year the ASA sided with Shell UK Ltd in relation to a TV ad that the complainants alleged made misleading environmental claims (see our article [here](https://inquisitiveminds.bristows.com/post/102kaai/asa-sides-with-shell-uk-on-greenwashing-complaints)). Now, a ruling published in October 2025 has gone in Shell Energy UK’s favour, potentially indicating a more permissive approach by the ASA to green claims made by energy companies. See the full ruling [here](https://www.asa.org.uk/rulings/shell-energy-uk-a25-1288971-shell-energy-uk-ltd.html).\n\n### **The Advert**\n\nThis was a paid-for LinkedIn ad consisting of a video depicting imagery of the sun and solar energy, and on-screen text stating *“What connects the Italian sun with bright engineering ideas? Our work with Baker Hughes to help meet their energy needs and decarbonise operations. Discover more at shell.com/progresstogether. Progress together”*.\n\nThe caption stated *“Discover the progress we’re making together with Baker Hughes to help reduce their emissions and decarbonise their operations in Italy. Progress happens together\"*.\n\n### **The ASA’s Ruling**\n\nThe complaint that the ad gave a misleading impression of the overall environmental impact of Shell Energy’s business activities was not upheld by the ASA.\n\nIn their response to the complaint, Shell Energy claimed that, owing to various tags and interest-based targeting tools, the audience seeing the ad on LinkedIn would be *“a sophisticated B2B audience with relevant knowledge and experience to understand the ad and its wider context”*. The ASA disagreed on this point – they found that the audience would comprise both general consumers and a business audience. However, the ASA acknowledged that, since the ad content was focused on business solutions not available to general consumers, the audience would understand the ad as a B2B marketing communication.\n\nSignificantly, the ASA emphasised that readers would be *“unlikely to interpret the message as representative of Shell’s wider consumer-facing brand activity or as a comment on its own carbon transition plans”*. Instead, readers would understand the ad to be a case study which showcased Shell Energy’s efforts to help a specific client, Baker Hughes, in decarbonising their operations. In this context, the ASA found that the ad was unlikely to mislead and the basis of the environmental claims was clear.\n\n### **Comment**\n\nWith this ruling, the trend continues of the ASA taking a more lenient approach towards environmental claims made by companies operating within the oil and gas sector. There is, therefore, understandable speculation that these rulings have come in response to accusations of “green-hushing” and an overly prohibitive approach by the ASA to environmental claims in the past. However, while some businesses in carbon-intensive sectors may feel emboldened by this ruling, it is equally important to remain mindful of the CMA’s enhanced enforcement powers under the [DMCC Act 2024](https://www.bristows.com/expertise/sectors/technology/dmcc/whatschanged/#Environmental) and the attractiveness of environmental claims by energy companies as a target for the CMA.\n\nTwo general learning points can be drawn from the Shell Energy ruling. First, the threshold for establishing that an ad has been targeted to a specific group (rather than consumers generally) is high, and tags and interest-based targeting on platforms like LinkedIn are unlikely to be sufficient. Second, it would appear the ASA is inclined to accept that where an ad is clearly put forward as a case study and the accompanying green claims are narrow and specifically tied to the work with a client, viewers will not consider the claims as representative of the business’s wider environmental activities. However, in view of the fact-specific nature of the decision and the absence of further explanation by the ASA around what qualifies as a case study, energy companies considering similar advertising should proceed with caution.",
+          "outboundRoots": [
+            "https://inquisitiveminds.bristows.com/post/102kaai/asa-sides-with-shell-uk-on-greenwashing-complaints",
+            "https://asa.org.uk/rulings/shell-energy-uk-a25-1288971-shell-energy-uk-ltd.html",
+            "https://bristows.com/expertise/sectors/technology/dmcc/whatschanged"
+          ],
+          "quotes": [
+            {
+              "text": "ASA rules in favour of Shell again on green claims For the second time in 2025 a greenwashing complaint has not been upheld by the Advertising Standards Authority (ASA) against an entity falling within the Shell corporate umbrella.",
+              "polarity": "SUPPORTS"
+            },
+            {
+              "text": "Earlier this year the ASA sided with Shell UK Ltd in relation to a TV ad that the complainants alleged made misleading environmental claims (see our article here).",
+              "polarity": "CONTRADICTS"
+            },
+            {
+              "text": "Now, a ruling published in October 2025 has gone in Shell Energy UK’s favour, potentially indicating a more permissive approach by the ASA to green claims made by energy companies.",
+              "polarity": "SUPPORTS"
+            }
+          ]
+        },
+        {
+          "id": "src-5",
+          "url": "https://shell.com/shellenergy/shell-energy-europe.html",
+          "canonicalUrl": "https://shell.com/shellenergy/shell-energy-europe.html",
+          "publishedAt": null,
+          "sourceClass": "secondary",
+          "markdown": " Shell Energy Europe We are committed to meeting the evolving energy needs of businesses as they navigate the complex decarbonisation landscape, today and in the future Trading operations Active in 20+ European countries and across all major gas and power networks, with Shell Energy sales offices in Germany, Italy, Netherlands, Spain, Turkey and United Kingdom. Natural gas Our natural gas portfolio consists of Shell equity production, long-term third-party offtake agreements, natural gas storage and transportation capacity supplemented with LNG supply giving us unrivalled ability to meet customers’ needs. Power Through our portfolio that includes renewable power and renewable power certificates we offer power supply, corporate Power Purchase Agreements (cPPAs), and investment opportunities over a wide range of tenors as well as battery optimisation solutions helping customers to meet their energy and decarbonisation needs. Serving business customers 2000+ active B2B customers across our 5 European sales offices who have contracted for physical gas, power, certificates, carbon credit and on-site solutions. Renewable natural gas Biomethane We are the largest biomethane business in Europe following Shell’s acquisition of Nature Energy in 2023 which added to an already material European biomethane portfolio. Equity renewable generation We have around 1.7 gigawatts (GW) of generation capacity in operation and under construction/contract, and around 7.9 GW of potential capacity in our pipeline across Europe. Integrated operations working together to deliver value to our customers in Europe Video transcript Title: Shell value chain infographic video Duration: 3.01 minutes Description: The video shows the value chain shell provides using conventional and renewable gas and power, environmental products and on-site solutions Value chain infographic accessibility transcript [Background music plays] The music is played throughout the whole video which is bright and uplifting with the shell mnemonic played when the pecten appears at the end. [Visuals] Shell Energy logo appears in the middle of the screen [Visuals] 3-panel images appear on the screen showing a man in PPE using a tablet, the middle frame showing a stock chart and the final frame showing a handshake. The text appears on the right. [Text displays] Shell Energy in Europe has the strength across the full value chain to provide the right solution for you. [Visuals] An animated infographic appears showing the full value chain starting at Shell equity gas production +3rd party offtake, Shell equity LNG product + 3rd party offtake and Shell equity biomethane production + 3rd party offtake flowing through the many stages of the value chain and the respective outcomes. The infographic pulses and the arrows move in the direction of the value chain. [Text displays] Our extensive European portfolio consists of conventional and renewable gas and power, environmental products and on-site solutions. [Text displays] We have the scale, breadth and depth to offer tailored energy solutions. [Text displays] We offer flexible deal structures and power purchase agreement options [Text displays] to supply the energy your business needs today, while investing in a lower-carbon future. [Visuals] The value chain slowly fades out and a 3-panel images appear on the screen showing in the first screen a construction worker in full orange high vis attire turning a large wheel. The second frame shows a man in a suit looking at multiple screens displaying data. The last frame is a man in a grey boiler suit welding a large silver structure [Text displays] Natural gas [Visuals] The images and text flow off the page to show the gas elements of the value chain starting at Shell equity gas production +3rd party offtake, Shell equity LNG product + 3rd party offtake and Shell equity biomethane production + 3rd party offtake gouging through multiple stages of the value chain and ending at Industrial, tech & commercial customers and Home. [Text displays] We’re active across all major gas networks in Europe [Text displays] with a portfolio made up of Shell’s European production [Text displays] plus long-term offtake agreements with other producers [Text displays] to provide a diverse and reliable supply. [Text displays] We’re one of the world’s largest liquefied natural gas producers [Text displays] and the largest biomethane business in Europe. [Visuals] The text and value chain fade off the screen to show 3-panel images. The 3-panel images show a wind farm in the sea, a woman on the phone at a trading desk and a robotic crane lifting and placing boxes. [Text displays] Power [Visuals] The images and text flow off the page to show part of the value chain greyed out and the Power elements of the value chain starting at CCGT, 3rd party power offtake, Shell equity renewable generation and On-site solutions flowing through to Retailers and Home. [Text displays] We have around 1.6 gigawatts (GW) of generation capacity in operation and under construction/contract, [Text displays] with approximately 8.2 GW of potential capacity in our pipeline across Europe. [Text displays] Our equity and third-party offtake renewable generation projects include solar, wind and hydro. This large and diverse portfolio allows us to offer corporate Power Purchase Agreements (cPPAs). [Text displays] We work with battery investors and developers and offer storage optimisation services to maximise returns. [Visuals] The renewable energy parts of the value chain go from being greyed out to green, feeding into the existing power elements of the value chain [Text displays] We also trade and sell large volumes of renewable energy certificates. [Visuals] The text and value chain fade off the screen to show 3-panel images. The 3-panel images shows the first frame of grass in a field, the second frame a line chart on a grid and a woman pointing at a laptop in a warehouse. [Text displays] Carbon trading and voluntary carbon credits [Visuals] The images and text flow off the page to show part of the value chain greyed out and the carbon credit elements of the value chain starting at Shell equity voluntary carbon projects +3rd party offtake, shell global carbon credits portfolio and EU/UK allowances flowing through to Industrial, tech & commercial customers, retailers and home [Text displays] Our carbon trading desk offers bespoke solutions to help you meet your compliance obligations and optimise your position. [Visuals] Video slightly zooms in on the value chain [Text displays] For emissions that can’t be avoided or reduced, we offer high-quality carbon credits [Text displays] from our diverse portfolio of 70+ rigorously screened projects from 25+ countries, across multiple project types. [Visuals] video zooms out to show the complete value chain animated in multiple colours [Text displays] Our dedicated teams deliver this expertise throughout the full value chain to business customers every day to support industry and communities. [Visuals] The text and value chain fade away to show a project engineer looking at two computer screens [Text displays] So whether you’re looking to build resilience [Visuals] Stock value numbers appear on screen [Text displays] Manage risk [Visuals] A man talking on the phone in front of computer screens appears [Text displays] Maximise the value of your energy portfolio and assets [Visuals] A man walking in front of multiple screens displaying graphs and data [Visuals] A ship which is powered by hydrogen appears moving through the sea [Text displays] Or plan for the future [Visuals] The earth spinning from space appears on screen looking at Europe and North Africa. The light generated from cities can be seen [Text displays] Shell Energy in Europe can help you make the right energy choices for your business. [Text displays] Today. And tomorrow. [Visuals] The screen goes white to show a Pecten and the Shell Energy logo [Text displays] Building a better energy future Shell Energy in Europe has the strength across the full value chain to provide the right solution for you. Our extensive European portfolio consists of conventional and renewable gas and power, environmental products and on-site solutions. We have the scale, breadth and depth to offer tailored energy solutions. We offer flexible deal structures and power purchase agreement options to supply the energy your business needs today, while investing in a lower-carbon future. We’re active across all major gas networks in Europe with a portfolio made up of Shell’s European production plus long-term offtake agreements with other producers to provide a diverse and reliable supply. We’re one of the world’s largest liquefied natural gas producers and the largest biomethane business in Europe. We have around 1.6 GW of generation capacity in operation and under construction/contract with approximately 8.2 GW of potential capacity in our pipeline across Europe. Our equity and third-party offtake renewable generation projects include solar, wind and hydro. This large and diverse portfolio allows us to offer corporate Power Purchase Agreements (cPPAs). We work with battery investors and developers and offer storage optimisation services to maximise returns. We also trade and sell large volumes of renewable energy certificates. Our carbon trading desk offers bespoke solutions to help you meet your compliance obligations and optimise your position. For emissions that can’t be avoided or reduced, we offer high-quality carbon credits from our diverse portfolio of 70+ rigorously screened projects from 25+ countries, across multiple project types. Our dedicated teams deliver this expertise throughout the full value chain to business customers every day to support industry and communities. So whether you’re looking to build resilience Manage risk Maximise the value of your energy portfolio and assets Or plan for the future Shell Energy in Europe can help you make the right energy choices for your business. Today. And tomorrow  Progress. Together. Our new progress together campaign is focused on celebrating the progress that our customers are making towards their energy goals. This is a clear ‘gear change’ from aims, hopes and ambitions to the delivery of actual on the ground solutions today. Discover more about our Progress. Together. campaign  Trading capabilities Today, Shell Energy is one of the largest traders in Europe and has built substantial gas and power portfolios. Our scale, experience and expertise enables us to create bespoke structures to meet the requirements of our customers.* In addition to our gas and power trading activities, we have built large renewable natural gas, renewable power certificates and environmental products desks. *Shell Energy Europe Ltd or Shell Trading International Ltd acting through their agent Shell International Trading and Shipping Company Limited. Shell International Trading and Shipping Company Limited is authorised and regulated by the Financial Conduct Authority (“FCA”).",
+          "outboundRoots": [],
+          "quotes": [
+            {
+              "text": "Shell Energy Europe We are committed to meeting the evolving energy needs of businesses as they navigate the complex decarbonisation landscape, today and in the future Trading operations Active in 20+ European countries and across all major gas and power networks, with Shell Energy sales offices in Germany, Italy, Netherlands, Spain, Turkey and United Kingdom.",
+              "polarity": "SUPPORTS"
+            },
+            {
+              "text": "Natural gas Our natural gas portfolio consists of Shell equity production, long-term third-party offtake agreements, natural gas storage and transportation capacity supplemented with LNG supply giving us unrivalled ability to meet customers’ needs.",
+              "polarity": "SUPPORTS"
+            },
+            {
+              "text": "Power Through our portfolio that includes renewable power and renewable power certificates we offer power supply, corporate Power Purchase Agreements (cPPAs), and investment opportunities over a wide range of tenors as well as battery optimisation solutions helping customers to meet their energy and decarbonisation needs.",
+              "polarity": "SUPPORTS"
+            }
+          ]
+        },
+        {
+          "id": "src-6",
+          "url": "https://shell.com/shellenergy/shell-energy-europe/news-and-insights/shell-energy-signs-renewable-power-agreement-with-ferrari.html?carryForward=1",
+          "canonicalUrl": "https://shell.com/shellenergy/shell-energy-europe/news-and-insights/shell-energy-signs-renewable-power-agreement-with-ferrari.html?carryForward=1",
+          "publishedAt": null,
+          "sourceClass": "unfetchable",
+          "markdown": "",
+          "outboundRoots": [],
+          "quotes": []
+        },
+        {
+          "id": "src-7",
+          "url": "https://shell.com/shellenergy/shell-energy-europe/news-and-insights/shell-and-air-liquide-sign-ten-year-agreement-for-renewable-electricity-in-italy.html",
+          "canonicalUrl": "https://shell.com/shellenergy/shell-energy-europe/news-and-insights/shell-and-air-liquide-sign-ten-year-agreement-for-renewable-electricity-in-italy.html",
+          "publishedAt": null,
+          "sourceClass": "unfetchable",
+          "markdown": "",
+          "outboundRoots": [],
+          "quotes": []
+        },
+        {
+          "id": "src-8",
+          "url": "https://linkedin.com/posts/shell-energy_shellenergy-energytransition-ppa-activity-7199733422146170882-31oo",
+          "canonicalUrl": "https://linkedin.com/posts/shell-energy_shellenergy-energytransition-ppa-activity-7199733422146170882-31oo",
+          "publishedAt": null,
+          "sourceClass": "secondary",
+          "markdown": "🌞✨ Shell’s first solar power plant in Italy starts production⚡ We are thrilled to announce that on May 23, the Zamboni photovoltaic park in Taranto started producing renewable electricity, marking Shell's first solar park in Italy. This milestone comes just 8 months after the installation of the first panel. 🌍 Key project details: Capacity: approximately 20 MW; Technology: more than 34,000 solar panels; Annual production: more than 30 GWh (enough to power about 14,000 households); Size: more than 17 hectares, of which 14 hectares have solar panels while the remaining area of more than 3 hectares have been developed with measures to promote biodiversity. 🤝 A portion of the energy produced by the Zamboni plant will be used by Baker Hughes, which has secured a share of renewable energy to contribute to the decarbonisation of its Italian facilities through an 8-year Corporate Power Purchase Agreement (cPPA) with Shell Energy Italia. The commissioning of Zamboni marks a significant milestone in our development plan in Italy, where we are currently active in 11 regions with an additional 48 projects, including 7 with active construction sites. #ShellEnergy #EnergyTransition #PPA",
+          "outboundRoots": [],
+          "quotes": [
+            {
+              "text": "🌞✨ Shell’s first solar power plant in Italy starts production⚡ We are thrilled to announce that on May 23, the Zamboni photovoltaic park in Taranto started producing renewable electricity, marking Shell's first solar park in Italy.",
+              "polarity": "SUPPORTS"
+            },
+            {
+              "text": "🤝 A portion of the energy produced by the Zamboni plant will be used by Baker Hughes, which has secured a share of renewable energy to contribute to the decarbonisation of its Italian facilities through an 8-year Corporate Power Purchase Agreement (cPPA) with Shell Energy Italia.",
+              "polarity": "SUPPORTS"
+            }
+          ]
+        }
+      ],
+      "leakageFilteredL1": 1,
+      "leakageFilteredL2": 1,
+      "nFetched": 4
+    },
+    {
+      "assertionIndex": 3,
+      "sources": [
+        {
+          "id": "src-3",
+          "url": "https://edie.net/shell-renewable-energy-advert-wasnt-greenwashing-asa-rules",
+          "canonicalUrl": "https://edie.net/shell-renewable-energy-advert-wasnt-greenwashing-asa-rules",
+          "publishedAt": null,
+          "sourceClass": "unfetchable",
+          "markdown": "",
+          "outboundRoots": [],
+          "quotes": []
+        },
+        {
+          "id": "src-4",
+          "url": "https://lexology.com/library/detail.aspx?g=a9fad1cd-a5d0-41a3-81be-64b4e83df3e7",
+          "canonicalUrl": "https://lexology.com/library/detail.aspx?g=a9fad1cd-a5d0-41a3-81be-64b4e83df3e7",
+          "publishedAt": null,
+          "sourceClass": "secondary",
+          "markdown": "For the second time in 2025 a greenwashing complaint has not been upheld by the Advertising Standards Authority (ASA) against an entity falling within the Shell corporate umbrella. Earlier this year the ASA sided with Shell UK Ltd in relation to a TV ad that the complainants alleged made misleading environmental claims (see our article [here](https://inquisitiveminds.bristows.com/post/102kaai/asa-sides-with-shell-uk-on-greenwashing-complaints)). Now, a ruling published in October 2025 has gone in Shell Energy UK’s favour, potentially indicating a more permissive approach by the ASA to green claims made by energy companies. See the full ruling [here](https://www.asa.org.uk/rulings/shell-energy-uk-a25-1288971-shell-energy-uk-ltd.html).\n\n****The Advert****\n\nThis was a paid-for LinkedIn ad consisting of a video depicting imagery of the sun and solar energy, and on-screen text stating *“What connects the Italian sun with bright engineering ideas? Our work with Baker Hughes to help meet their energy needs and decarbonise operations. Discover more at shell.com/progresstogether. Progress together”*.\n\nThe caption stated *“Discover the progress we’re making together with Baker Hughes to help reduce their emissions and decarbonise their operations in Italy. Progress happens together\"*.\n\n****The ASA’s Ruling****\n\nThe complaint that the ad gave a misleading impression of the overall environmental impact of Shell Energy’s business activities was not upheld by the ASA.\n\nIn their response to the complaint, Shell Energy claimed that, owing to various tags and interest-based targeting tools, the audience seeing the ad on LinkedIn would be *“a sophisticated B2B audience with relevant knowledge and experience to understand the ad and its wider context”*. The ASA disagreed on this point – they found that the audience would comprise both general consumers and a business audience. However, the ASA acknowledged that, since the ad content was focused on business solutions not available to general consumers, the audience would understand the ad as a B2B marketing communication.\n\nSignificantly, the ASA emphasised that readers would be *“unlikely to interpret the message as representative of Shell’s wider consumer-facing brand activity or as a comment on its own carbon transition plans”*. Instead, readers would understand the ad to be a case study which showcased Shell Energy’s efforts to help a specific client, Baker Hughes, in decarbonising their operations. In this context, the ASA found that the ad was unlikely to mislead and the basis of the environmental claims was clear.\n\n**Comment**\n\nWith this ruling, the trend continues of the ASA taking a more lenient approach towards environmental claims made by companies operating within the oil and gas sector. There is, therefore, understandable speculation that these rulings have come in response to accusations of “green-hushing” and an overly prohibitive approach by the ASA to environmental claims in the past. However, while some businesses in carbon-intensive sectors may feel emboldened by this ruling, it is equally important to remain mindful of the CMA’s enhanced enforcement powers under the [DMCC Act 2024](https://www.bristows.com/expertise/sectors/technology/dmcc/whatschanged/#Environmental) and the attractiveness of environmental claims by energy companies as a target for the CMA.\n\nTwo general learning points can be drawn from the Shell Energy ruling. First, the threshold for establishing that an ad has been targeted to a specific group (rather than consumers generally) is high, and tags and interest-based targeting on platforms like LinkedIn are unlikely to be sufficient. Second, it would appear the ASA is inclined to accept that where an ad is clearly put forward as a case study and the accompanying green claims are narrow and specifically tied to the work with a client, viewers will not consider the claims as representative of the business’s wider environmental activities. However, in view of the fact-specific nature of the decision and the absence of further explanation by the ASA around what qualifies as a case study, energy companies considering similar advertising should proceed with caution.",
+          "outboundRoots": [
+            "https://inquisitiveminds.bristows.com/post/102kaai/asa-sides-with-shell-uk-on-greenwashing-complaints",
+            "https://asa.org.uk/rulings/shell-energy-uk-a25-1288971-shell-energy-uk-ltd.html",
+            "https://bristows.com/expertise/sectors/technology/dmcc/whatschanged"
+          ],
+          "quotes": [
+            {
+              "text": "The Advert This was a paid-for LinkedIn ad consisting of a video depicting imagery of the sun and solar energy, and on-screen text stating “What connects the Italian sun with bright engineering ideas?",
+              "polarity": "SUPPORTS"
+            },
+            {
+              "text": "Our work with Baker Hughes to help meet their energy needs and decarbonise operations.",
+              "polarity": "SUPPORTS"
+            },
+            {
+              "text": "The caption stated “Discover the progress we’re making together with Baker Hughes to help reduce their emissions and decarbonise their operations in Italy.",
+              "polarity": "SUPPORTS"
+            }
+          ]
+        }
+      ],
+      "leakageFilteredL1": 1,
+      "leakageFilteredL2": 3,
+      "nFetched": 1
+    }
+  ]
+}
